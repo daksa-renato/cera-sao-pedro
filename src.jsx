@@ -195,6 +195,39 @@ function Home() {
     <BetaContact /></>;
 }
 
+function FooterPortals() {
+  const portals = [
+    {
+      title: 'Pedidos Vendedor',
+      href: 'https://ceramicacenterart.com.br/pedidos/',
+      icon: 'M8 5H5v16h14V5h-3M8 3h8v4H8zM8 12h8M8 16h5',
+    },
+    {
+      title: 'CRM',
+      href: 'https://ceramicacenterart.com.br/crm',
+      icon: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M17 3a4 4 0 0 1 0 8m5 10v-2a4 4 0 0 0-3-3.87',
+    },
+    {
+      title: 'Produção',
+      href: 'https://ceramicacenterart.com.br/producao',
+      icon: 'M3 21V10l6 3V9l6 4V3h4l2 18H3ZM7 17h1m4 0h1m4 0h1',
+    },
+  ];
+
+  return (
+    <nav className="footer-portals" aria-label="Sistemas da Cerâmica Center Art">
+      {portals.map(({ title, href, icon }) => (
+        <a key={href} href={href} target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d={icon} />
+          </svg>
+          <span>{title}</span>
+        </a>
+      ))}
+    </nav>
+  );
+}
+
 function App() {
   useEffect(() => {
     document.title = 'São Pedro Cerâmica · Filtros de barro e produtos cerâmicos';
@@ -203,7 +236,7 @@ function App() {
     document.documentElement.classList.add('motion-ready');
     return () => { observer.disconnect(); document.documentElement.classList.remove('motion-ready'); };
   }, []);
-  return <><BetaHeader /><main id="conteudo"><Home /></main><footer><a className="wordmark" href="#conteudo">São Pedro<span>CERÂMICA · DESDE 1985</span></a><div className="beta-footer-contacts"><a href="tel:+551632025251">(16) 3202-5251</a><a href="mailto:contato@saopedroceramica.com.br">contato@saopedroceramica.com.br</a></div><p>Center Art Cerâmica Ltda. · Filtros São Pedro<br />Jaboticabal, São Paulo · Atendimento B2B<br />Fabricado no Maior Polo Industrial<br />de Filtros de Cerâmica (Barro) do Mundo</p><div className="footer-end">
+  return <><BetaHeader /><main id="conteudo"><Home /></main><footer><a className="wordmark" href="#conteudo">São Pedro<span>CERÂMICA · DESDE 1985</span></a><div className="beta-footer-contacts"><a href="tel:+551632025251">(16) 3202-5251</a><a href="mailto:contato@saopedroceramica.com.br">contato@saopedroceramica.com.br</a></div><p>Center Art Cerâmica Ltda. · Filtros São Pedro<br />Jaboticabal, São Paulo · Atendimento B2B<br />Fabricado no Maior Polo Industrial<br />de Filtros de Cerâmica (Barro) do Mundo</p><FooterPortals /><div className="footer-end">
     <span>Desenvolvido por Agência Daksa</span>
     <a href="#conteudo">Voltar ao topo ↑</a>
   </div></footer>
