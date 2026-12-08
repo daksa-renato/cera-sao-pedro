@@ -1,0 +1,16 @@
+.git
+.github
+node_modules
+dist
+.env
+.env.*
+**/.env
+**/.env.*
+**/sao-pedro-private
+**/config.php
+**/*.log
+**/__pycache__
+.DS_Store
+tmp
+output
+outputs
