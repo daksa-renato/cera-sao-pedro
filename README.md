@@ -9,6 +9,10 @@ npm run local
 
 Site: http://localhost:5173/ · Painel: http://localhost:5173/admin
 
+Para produção no Coolify, utilize o **Dockerfile** com nginx e PHP-FPM.
+O checklist de variáveis, volumes, migração e healthcheck está em
+[deployment/COOLIFY.md](deployment/COOLIFY.md).
+
 Consulte **[PAINEL-LEIA-ME.md](PAINEL-LEIA-ME.md)** para os campos de cada página,
 instalação, banco, publicação e configuração do Resend.
 

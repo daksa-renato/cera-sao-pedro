@@ -5,7 +5,18 @@ date_default_timezone_set('America/Sao_Paulo');
 ini_set('display_errors', '0');
 const MODULES = ['home','products','health','institutional','catalog','quality','shop','blog','architecture','settings'];
 function fail(string $message, int $status=400): never { http_response_code($status); echo json_encode(['message'=>$message],JSON_UNESCAPED_UNICODE); exit; }
-function respond(mixed $value, int $status=200): never { http_response_code($status); echo json_encode($value,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES); exit; }
+function respond(mixed $value, int $status=200): never { header('Content-Type: application/json; charset=utf-8');http_response_code($status); echo json_encode($value,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES); exit; }
+$renderPage=!defined('CMS_CLI')&&!defined('CMS_RENDER')&&($_SERVER['CMS_RENDER_PAGE']??'')==='1';
+if($renderPage)define('CMS_RENDER',true);
+$healthRequest=!defined('CMS_CLI')&&!defined('CMS_RENDER')&&($_SERVER['REQUEST_METHOD']??'')==='GET'&&'/'.trim((string)($_GET['route']??''),'/')==='/health';
+if(!defined('CMS_CLI')&&!defined('CMS_RENDER')){header('Content-Type: application/json; charset=utf-8');header('X-Content-Type-Options: nosniff');header('Cache-Control: no-store');}
+set_exception_handler(function(Throwable $e)use($healthRequest){
+ error_log('São Pedro CMS: '.$e->getMessage());
+ if(defined('CMS_CLI')){fwrite(STDERR,"Não foi possível preparar a aplicação. Confira a configuração e os logs privados.\n");exit(1);}
+ if($healthRequest)respond(['ok'=>false],503);
+ if(defined('CMS_RENDER')){$file=dirname(__DIR__).'/index.html';if(!is_file($file))$file=dirname(__DIR__,2).'/dist/index.html';if(is_file($file)){http_response_code(503);header('Content-Type: text/html; charset=utf-8');header('Cache-Control: no-store');readfile($file);exit;}}
+ fail('Não foi possível concluir a operação. Verifique a conexão do servidor e tente novamente.',500);
+});
 $storage = getenv('CMS_STORAGE_DIR') ?: dirname(__DIR__,3).'/sao-pedro-private';
 if (!is_dir($storage)) mkdir($storage,0700,true);
 $storage = realpath($storage);
@@ -16,10 +27,10 @@ $config = is_file(STORAGE.'/config.php') ? require STORAGE.'/config.php' : [];
 if (!is_array($config)) $config=[];
 function setting(string $key, string $fallback=''): string { global $config; return (string)(getenv($key) ?: ($config[$key] ?? $fallback)); }
 define('CMS_BOOTSTRAP',true);
-set_exception_handler(function(Throwable $e){error_log('São Pedro CMS: '.$e->getMessage());if(!headers_sent())header('Content-Type: application/json; charset=utf-8');fail('Não foi possível concluir a operação. Verifique a conexão do servidor e tente novamente.',500);});
 $dsn=setting('CMS_DATABASE_DSN');
-if(!$dsn||!str_starts_with($dsn,'pgsql:')){if(defined('CMS_CLI'))throw new RuntimeException('Configure CMS_DATABASE_DSN com uma conexão PostgreSQL.');fail('O painel aguarda a configuração do banco de dados.',503);}
-$db=new PDO($dsn,setting('CMS_DATABASE_USER'),setting('CMS_DATABASE_PASSWORD'),[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC,PDO::ATTR_EMULATE_PREPARES=>false]);
+if(!$dsn||!str_starts_with($dsn,'pgsql:')){if($healthRequest)respond(['ok'=>false],503);if(defined('CMS_CLI'))throw new RuntimeException('Configure CMS_DATABASE_DSN com uma conexão PostgreSQL.');fail('O painel aguarda a configuração do banco de dados.',503);}
+$db=new PDO($dsn,setting('CMS_DATABASE_USER'),setting('CMS_DATABASE_PASSWORD'),[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC,PDO::ATTR_EMULATE_PREPARES=>false,PDO::ATTR_TIMEOUT=>$healthRequest?3:5]);
+if($healthRequest){$db->query('SELECT 1');respond(['ok'=>true]);}
 function sql(string $query,array $args=[]): PDOStatement { global $db; $s=$db->prepare($query);foreach(array_values($args) as $i=>$v)$s->bindValue($i+1,$v,is_bool($v)?PDO::PARAM_BOOL:(is_int($v)?PDO::PARAM_INT:($v===null?PDO::PARAM_NULL:PDO::PARAM_STR)));$s->execute();return $s; }
 function now(): string {return gmdate('c');}
 function uid(): string {return bin2hex(random_bytes(12));}
@@ -33,7 +44,11 @@ require __DIR__.'/company-seo.php';
 require __DIR__.'/discovery.php';
 require __DIR__.'/product-variants.php';
 require __DIR__.'/seed-media.php';
-if(defined('CMS_CLI')){$db->exec(require __DIR__.'/schema.php');initializeSeedMedia();initializePages();initializeCompanySettings();}
+if(defined('CMS_CLI')){
+ $db->query("SELECT pg_advisory_lock(hashtext('sao-pedro-schema'))");
+ try{$db->exec(require __DIR__.'/schema.php');initializeSeedMedia();initializePages();initializeCompanySettings();}
+ finally{$db->query("SELECT pg_advisory_unlock(hashtext('sao-pedro-schema'))");}
+}
 function input(): array { $raw=file_get_contents('php://input'); if(strlen($raw)>1500000) fail('Conteúdo acima do limite.',413); $data=json_decode($raw,true); if(!is_array($data)) fail('Envie um objeto JSON válido.');
  global $route;
  $allowed=match(true){
@@ -124,12 +139,12 @@ function resend(array $payload,string $eventId): array {
  if($status>=200&&$status<300&&!empty($data['id']))return ['status'=>'accepted','id'=>$data['id']];
  return ['status'=>'failed','error'=>'Resend HTTP '.$status.': '.mb_substr($data['message']??$error?:'Falha na comunicação.',0,300)];
 }
+if($renderPage){require __DIR__.'/render-page.php';return;}
 if(defined('CMS_CLI')||defined('CMS_RENDER'))return;
 header('Content-Type: application/json; charset=utf-8');header('X-Content-Type-Options: nosniff');header('Cache-Control: no-store');header('Referrer-Policy: same-origin');
 $route='/'.trim((string)($_GET['route']??''),'/');$method=$_SERVER['REQUEST_METHOD'];
 set_exception_handler(function(Throwable $e){error_log('São Pedro CMS: '.$e->getMessage());fail('Não foi possível concluir a operação. Tente novamente.',500);});
 $ip=$_SERVER['REMOTE_ADDR']??'unknown';
-if($route==='/health')respond(['ok'=>true]);
 if(str_starts_with($route,'/media/')&&$method==='GET'){$id=substr($route,7);$r=sql('SELECT * FROM media WHERE id=?',[$id])->fetch();if(!$r)fail('Arquivo não encontrado.',404);if($r['mime']==='application/pdf'){startAdminSession();user();}deliver(STORAGE.'/uploads/'.$r['filename'],$r['mime']);}
 if(str_starts_with($route,'/images/')&&$method==='GET'){
  $filename=substr($route,8);
