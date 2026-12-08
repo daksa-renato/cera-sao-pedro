@@ -14,6 +14,12 @@ try{
  globalThis.fetch=async()=>{throw new TypeError('Failed to fetch');};
  await assert.rejects(api('/public'),/Não foi possível conectar ao servidor/);
  assert.equal(invalidations,1);
+ for(const [body,contentType] of [['<?php echo "fonte";', 'application/octet-stream'],['<html>Erro</html>','text/html'],['{"settings":','application/json']]){
+  globalThis.fetch=async()=>new Response(body,{headers:{'Content-Type':contentType}});
+  await assert.rejects(api('/public'),/O servidor não respondeu corretamente/);
+ }
+ globalThis.fetch=async()=>new Response('null',{status:503,headers:{'Content-Type':'application/json'}});
+ await assert.rejects(api('/public'),error=>error.status===503&&error.message==='Não foi possível concluir a operação.');
  globalThis.fetch=async()=>new Response(JSON.stringify({message:'Revise o conteúdo.'}),{status:422,headers:{'Content-Type':'application/json'}});
  await assert.rejects(api('/content/home',{method:'PUT',body:{}}),error=>error.status===422&&error.message==='Revise o conteúdo.');
  assert.equal(invalidations,1);

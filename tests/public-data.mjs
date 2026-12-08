@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {requirePublicData,readPublicSnapshot} from '../cms/public-data.js';
+const data=JSON.parse(readFileSync(new URL('../public/api/seed.json',import.meta.url)));
+data.settings.company=JSON.parse(readFileSync(new URL('../public/api/seed-company.json',import.meta.url)));
+assert.equal(requirePublicData(data),data);
+for(const value of [null,undefined,[],{}, {message:'Falha no servidor'}, {...data,settings:{}}, {...data,home:{}}])assert.throws(()=>requirePublicData(value),/carregar os dados do site/);
+for(const text of ['<?php fonte', 'null', '{}', '{"settings":'])assert.equal(readPublicSnapshot({getElementById:()=>({textContent:text})}),null);
+assert.equal(readPublicSnapshot({getElementById:()=>null}),null);
+assert.deepEqual(readPublicSnapshot({getElementById:()=>({textContent:JSON.stringify(data)})}),data);
+console.log('✓ Conteúdo público: contrato completo aceito; resposta incompleta e snapshot inválido rejeitados antes da renderização.');

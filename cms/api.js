@@ -1,5 +1,6 @@
 import {notifyContentChanged} from './content-sync';
 let csrf = '';
+class InvalidApiResponse extends Error {}
 export function apiUrl(route) { return `/api/index.php?route=${route}`; }
 export async function api(route, options = {}) {
   const headers = { ...(options.body && !(options.body instanceof FormData) ? {'Content-Type':'application/json'} : {}), ...(csrf ? {'X-CSRF-Token':csrf} : {}), ...options.headers };
@@ -11,17 +12,19 @@ export async function api(route, options = {}) {
   let response,data;
   try {
     response = await fetch(apiUrl(route), {cache:'no-store', ...options, signal:controller.signal, headers, credentials:'same-origin', body:options.body instanceof FormData ? options.body : options.body ? JSON.stringify(options.body) : undefined});
-    data = await response.json().catch(error=>{if(error.name==='AbortError')throw error;return {message:'O servidor não respondeu corretamente.'};});
+    const contentType=response.headers.get('Content-Type')?.split(';')[0].trim()||'';
+    if(!/^application\/(?:[\w.-]+\+)?json$/i.test(contentType))throw new InvalidApiResponse('O servidor não respondeu corretamente. Tente novamente em instantes.');
+    try{data=await response.json();}catch(error){if(error.name==='AbortError')throw error;throw new InvalidApiResponse('O servidor não respondeu corretamente. Tente novamente em instantes.',{cause:error});}
   } catch(error) {
-    if(options.signal?.aborted) throw error;
+    if(options.signal?.aborted||error instanceof InvalidApiResponse) throw error;
     const message=controller.signal.aborted?'A resposta demorou mais que o esperado. Tente novamente.':'Não foi possível conectar ao servidor. Confira a conexão e tente novamente.';
     throw new Error(message,{cause:error});
   } finally {
     clearTimeout(timer);
     options.signal?.removeEventListener('abort',abort);
   }
-  if(!response.ok) { const error = new Error(data.message || 'Não foi possível concluir a operação.'); error.status=response.status; error.fields=data.errors||{}; if(response.status===401 && !route.startsWith('/auth/login')) window.dispatchEvent(new Event('cms-session-expired')); throw error; }
-  if(data.csrf) csrf=data.csrf;
+  if(!response.ok) { const error = new Error(data?.message || 'Não foi possível concluir a operação.'); error.status=response.status; error.fields=data?.errors||{}; if(response.status===401 && !route.startsWith('/auth/login')) window.dispatchEvent(new Event('cms-session-expired')); throw error; }
+  if(data?.csrf) csrf=data.csrf;
   if(options.method==='PUT' && /^\/(?:content|settings)\//.test(route)) notifyContentChanged();
   return data;
 }
