@@ -1,0 +1,204 @@
+{
+  "source": "Catálogo fornecido pelo cliente, 34 páginas",
+  "products": [
+    {
+      "id": "6bda3f58d7a5b29ef8a8151a",
+      "name": "Filtro de Cerâmica Tradicional",
+      "pages": [
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "4a2a7027d9b333427723ce28",
+      "name": "Filtro com Cabeça Acrílica e Base de Barro",
+      "pages": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "b9b92ef55c55fab7cce92791",
+      "name": "Mini Talha Paulista",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "id": "903b913082fc61e313a577ca",
+      "name": "Talha Paulista",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "id": "58bec0cd63416899b203552a",
+      "name": "Moringa Tradicional",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "id": "750e3cbbf8233840b3d98979",
+      "name": "Vaso de Orquídea Tradicional",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "id": "b2f2ab01f3158fb902a27bf5",
+      "name": "Vaso de Orquídea Tipo Cuia",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "id": "10188fe06937742dab1bfcf3",
+      "name": "Vaso de Orquídea de Parede",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "id": "f6b0253dd229a839751d6d42",
+      "name": "Vaso de Orquídea de Parede Liso",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "id": "62d32d6519413c8fe3c0a9e3",
+      "name": "Vaso de Parede Riscado",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "id": "c29ab9f691625962146c3a4f",
+      "name": "Vaso Tradicional",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "id": "f72f380456f42269c37d8b30",
+      "name": "Vaso Índio",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "id": "8686fffcc33744c7720f9222",
+      "name": "Vaso Gominho",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "id": "947d9d74700e90c16f2ce456",
+      "name": "Vaso Canudo",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "id": "b11cf01ae110cce00c1d6c70",
+      "name": "Vaso Cachepô",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "id": "e7e08edc7cc43203603444a8",
+      "name": "Vaso Pilão Marajoara",
+      "pages": [
+        30
+      ]
+    },
+    {
+      "id": "2c7e50783c956c23ab097014",
+      "name": "Cálice Marajoara",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "id": "63ddc529b84d524efe4e06c7",
+      "name": "Vaso Pilão Riscado",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "38668eb2d0da6d2bccf04713",
+      "name": "Bacia de Barro",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "dead4fcd6742aa82f8cfdbf1",
+      "name": "Vaso de Mesa",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "id": "2509e65e977becfe2b3dc21c",
+      "name": "Comedouro e Bebedouro de Barro",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "id": "f21343873f6f81fd3a6a988e",
+      "name": "Suporte para Galão em Cerâmica",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "id": "2bf55b0daf74b7f78af1d157",
+      "name": "Suporte Plástico com Cuba de Cerâmica",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "id": "d100770d3e753d7313df9617",
+      "name": "Vela Tradicional",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "id": "2612f96dc277b9c714b24c2d",
+      "name": "Vela com Carvão Ativado",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "id": "0a76bfa27fb98cc0ea799d00",
+      "name": "Vela Tripla Ação",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "id": "b06cbdd488b49c2a6e1dcf0e",
+      "name": "Vela Tripla Ação com Magnésio",
+      "pages": [
+        13
+      ]
+    }
+  ],
+  "notes": [
+    "Premium Elegance: subcategoria aprovada, sem ficha neste PDF; mantida como Em breve.",
+    "Peças de Reposição: categoria aprovada, sem modelos cadastrados por falta de fichas no PDF.",
+    "Linha Tradicional: capacidade total soma os dois reservatórios (página 9); o material de apresentação da página 3 usa o volume de um reservatório.",
+    "Imagens: recortes provisórios do catálogo, em WebP, substituíveis pelo painel."
+  ]
+}

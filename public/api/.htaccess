@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(seed\.json|fields\.json|schema\.php|repository\.php)$">
+ Require all denied
+</FilesMatch>

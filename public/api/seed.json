@@ -1,0 +1,2055 @@
+{
+    "home": {
+        "hero": {
+            "alt": "garoto-bebendo-agua-filtro-de-barro-sao-pedro",
+            "title": "Em cada copo,\nmuita saúde e\nlembranças.",
+            "mobile": "/imagens/sao-pedro-ceramica-610123-d159a0aa40cc4167a5ebd5ad.webp",
+            "slides": [
+                {
+                    "id": "2da9dab4a0b342d691ad67c78ba35f0f",
+                    "alt": "garoto-bebendo-agua-filtro-de-barro-sao-pedro",
+                    "title": "Em cada copo,\nmuita saúde e\nlembranças.",
+                    "mobile": "/imagens/sao-pedro-ceramica-610123-d159a0aa40cc4167a5ebd5ad.webp",
+                    "desktop": "/imagens/sao-pedro-ceramica-795144-fae1378ee4c1046f634e0723.webp",
+                    "subtitle": "Tem água com gosto de infância, de nostalgia e de saúde.\nLeve os filtros São Pedro à sua loja e crie novas histórias.",
+                    "primaryUrl": "/produtos/filtros",
+                    "primaryLabel": "Conheça nossos Filtros"
+                },
+                {
+                    "id": "home-banner-original",
+                    "alt": "Oleiro São Pedro moldando um filtro de barro",
+                    "title": "O valor\nde ser feito\nà mão.",
+                    "mobile": "/imagens/sao-pedro-ceramica-943708-c9296400726951b090a9f2ea.webp",
+                    "desktop": "/imagens/sao-pedro-ceramica-663856-aef138f256471c6125af7bfe.webp",
+                    "subtitle": "Líder na fabricação de filtros de barro 100% artesanais.\nDe Jaboticabal para lojas de todo o Brasil.",
+                    "primaryUrl": "/catalogo",
+                    "primaryLabel": "Solicitar catálogo"
+                }
+            ],
+            "caption": "",
+            "desktop": "/imagens/sao-pedro-ceramica-795144-fae1378ee4c1046f634e0723.webp",
+            "subtitle": "Tem água com gosto de infância, de nostalgia e de saúde.\nLeve os filtros São Pedro à sua loja e crie novas histórias.",
+            "primaryUrl": "/produtos/filtros",
+            "primaryLabel": "Conheça nossos Filtros",
+            "secondaryUrl": "#comercial",
+            "secondaryLabel": "Falar com o comercial"
+        },
+        "reach": {
+            "items": [
+                {
+                    "kicker": "01 / A TERRA",
+                    "description": "Em Jaboticabal, a argila e o ofício se encontram em um polo de produção de filtros de barro.",
+                    "id": "terra",
+                    "title": "A origem faz parte da peça.",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "kicker": "02 / O TEMPO",
+                    "description": "O clima da região favorece a secagem natural, uma etapa importante antes da queima.",
+                    "id": "tempo",
+                    "title": "Secar também é fabricar.",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "kicker": "03 / O ALCANCE",
+                    "description": "Abastecimento para todos os estados brasileiros e exportação. Converse sobre a operação para a sua região.",
+                    "id": "alcance",
+                    "title": "Artesanal, com escala.",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                }
+            ],
+            "title": "De Jaboticabal\npara o Brasil.\nE para o mundo.",
+            "eyebrow": "DA NOSSA TERRA, PARA MAIS LONGE"
+        },
+        "others": {
+            "cards": [
+                {
+                    "kicker": "01 / CERÂMICA SÃO PEDRO",
+                    "render": "/brand/vitrine/moringa-render.webp",
+                    "sketch": "/brand/vitrine/moringa-sketch.webp",
+                    "buttonLabel": "Explorar a categoria",
+                    "description": "Peças que unem o uso cotidiano da água à presença acolhedora da cerâmica artesanal.",
+                    "destination": "/produtos/talhas-e-moringas",
+                    "id": "talhas-e-moringas",
+                    "title": "Talhas e Moringas",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "kicker": "02 / CERÂMICA SÃO PEDRO",
+                    "render": "/brand/vitrine/vaso-render.webp",
+                    "sketch": "/brand/vitrine/vaso-sketch.webp",
+                    "buttonLabel": "Explorar a categoria",
+                    "description": "Da orquídea ao arranjo de mesa, a cerâmica encontra diferentes formas de fazer parte do ambiente.",
+                    "destination": "/produtos/vasos-e-decoracao",
+                    "id": "vasos-e-decoracao",
+                    "title": "Vasos e Decoração",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "kicker": "03 / CERÂMICA SÃO PEDRO",
+                    "render": "/brand/vitrine/pet-render.webp",
+                    "sketch": "/brand/vitrine/pet-sketch.webp",
+                    "buttonLabel": "Explorar a categoria",
+                    "description": "Comedouros e bebedouros de barro para compor o cuidado diário com cães e gatos.",
+                    "destination": "/produtos/pet",
+                    "id": "pet",
+                    "title": "Linha Pet",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "kicker": "04 / CERÂMICA SÃO PEDRO",
+                    "render": "/brand/vitrine/suporte-render.webp",
+                    "sketch": "/brand/vitrine/suporte-sketch.webp",
+                    "buttonLabel": "Explorar a categoria",
+                    "description": "Organização para a água, com opções que combinam com a casa e com o ambiente de trabalho.",
+                    "destination": "/produtos/suportes",
+                    "id": "suportes",
+                    "title": "Suporte para Galão",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "kicker": "05 / CERÂMICA SÃO PEDRO",
+                    "render": "/brand/vitrine/vela-render.webp",
+                    "sketch": "/brand/vitrine/vela-sketch.webp",
+                    "buttonLabel": "Explorar a categoria",
+                    "description": "A escolha do elemento filtrante faz parte do cuidado com o filtro.",
+                    "destination": "/produtos/velas-e-acessorios",
+                    "id": "velas-e-acessorios",
+                    "title": "Velas e Acessórios",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "kicker": "06 / CERÂMICA SÃO PEDRO",
+                    "render": "/brand/vitrine/torneira-render.webp",
+                    "sketch": "/brand/vitrine/torneira-sketch.webp",
+                    "buttonLabel": "Explorar a categoria",
+                    "description": "O primeiro passo para repor um componente é identificar corretamente o produto.",
+                    "destination": "/produtos/reposicao",
+                    "id": "reposicao",
+                    "title": "Peças de Reposição",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                }
+            ],
+            "title": "Além do filtro.",
+            "eyebrow": "UM FORNECEDOR. MUITAS POSSIBILIDADES.",
+            "description": "Cerâmica para servir, cultivar, decorar e fazer parte do dia a dia."
+        },
+        "contact": {
+            "title": "Vamos conversar\nsobre sua empresa.",
+            "notice": "Vendas exclusivamente para empresas com CNPJ.",
+            "eyebrow": "ATENDIMENTO COMERCIAL",
+            "buttonLabel": "Enviar Mensagem",
+            "description": "Preencha os dados da sua empresa e conte o que você procura."
+        },
+        "filters": {
+            "link": "/produtos/filtros",
+            "cards": [
+                {
+                    "kicker": "01 / FILTROS",
+                    "render": "/imagens/sao-pedro-ceramica-941656-754eabd0d556b746375fed27.webp",
+                    "sketch": "/imagens/sao-pedro-ceramica-828590-229f9559236f1cbfb01cd830.webp",
+                    "buttonLabel": "Conhecer a linha",
+                    "description": "Dez configurações, do nº 00 ao nº 6. A identidade do filtro de barro em diferentes tamanhos.",
+                    "destination": "/produtos/filtros/tradicional",
+                    "id": "tradicional",
+                    "title": "Linha Tradicional",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "kicker": "02 / FILTROS",
+                    "render": "/imagens/sao-pedro-ceramica-280999-5bab4582bd47615c9fdf12fa.webp",
+                    "sketch": "/imagens/sao-pedro-ceramica-497914-9236cc22ca881539fd96a70a.webp",
+                    "buttonLabel": "Conhecer a linha",
+                    "description": "Cabeça transparente e base cerâmica, com cinco configurações apresentadas no catálogo.",
+                    "destination": "/produtos/filtros/acrilico",
+                    "id": "acrilico",
+                    "title": "Linha Acrílica",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "kicker": "03 / EM BREVE",
+                    "render": "/imagens/sao-pedro-ceramica-filtro-elegance-20l-dc741f1a158700d1f2e229a6.webp",
+                    "sketch": "/api/index.php?route=/media/217ca5214920818214ebb69e",
+                    "buttonLabel": "Acompanhar as novidades",
+                    "description": "Novidade. Aguarde, em breve uma linha premium.",
+                    "destination": "/produtos/filtros/premium-elegance",
+                    "id": "elegance",
+                    "title": "Linha Premium Elegance",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                }
+            ],
+            "title": "Nossos filtros",
+            "eyebrow": "O FILTRO DE CERÂMICA, EM DIFERENTES LINHAS",
+            "linkLabel": "Conhecer as linhas",
+            "description": "Conheça o desenho tradicional, a combinação com acrílico e a próxima linha premium."
+        },
+        "quality": {
+            "image": "/brand/menina-bebendo-agua.webp",
+            "items": [
+                {
+                    "description": "Certificação para os filtros",
+                    "id": "0",
+                    "title": "INMETRO",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "description": "Cerâmica para filtros e pet",
+                    "id": "1",
+                    "title": "Atóxica",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "description": "Linha acrílica",
+                    "id": "2",
+                    "title": "BPA Free",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "description": "Modelagem artesanal",
+                    "id": "3",
+                    "title": "Feito à mão",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "description": "A origem da cerâmica",
+                    "id": "4",
+                    "title": "Natural",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                },
+                {
+                    "description": "Cuidado no transporte",
+                    "id": "5",
+                    "title": "Bem embalada",
+                    "body": "",
+                    "image": "",
+                    "active": true
+                }
+            ],
+            "title": "Qualidade comprovada.",
+            "eyebrow": "CONFIANÇA PARA COMPRAR. SEGURANÇA PARA REVENDER."
+        },
+        "editorial": [
+            {
+                "callout": "Antes de ser filtro, é terra.\nAntes de ser forma, é mão.",
+                "eyebrow": "O DIFERENCIAL QUE CHEGA AO SEU BALCÃO",
+                "imageSide": "left",
+                "buttonLabel": "Entre no nosso processo",
+                "destination": "/feito-a-mao",
+                "id": "artesanal",
+                "title": "Feito à mão.\nPeça por peça.",
+                "body": "Desde 1985, mantemos o torno e o trabalho de quem conhece a argila. Cada peça guarda o gesto de quem a fez.\n\nPara a sua loja, uma origem para contar e um produto com identidade própria.",
+                "image": "/brand/maos.webp",
+                "active": true
+            },
+            {
+                "callout": "O cuidado continua no PDV.",
+                "eyebrow": "DA EMBALAGEM À EXPOSIÇÃO",
+                "imageSide": "right",
+                "buttonLabel": "Vamos planejar seu espaço",
+                "destination": "/para-sua-loja",
+                "id": "pdv",
+                "title": "Um espaço São Pedro.\nDentro da sua loja.",
+                "body": "Gôndolas e displays personalizados ajudam a organizar o mix e dar presença à marca no ponto de venda.\n\nDa embalagem de embarque ao produto exposto, converse com a equipe sobre as possibilidades para a sua loja.",
+                "image": "/brand/display-pdv.webp",
+                "active": true
+            }
+        ],
+        "highlights": [
+            {
+                "iconPath": "M7 12V6a1.5 1.5 0 0 1 3 0v4-6a1.5 1.5 0 0 1 3 0v6-5a1.5 1.5 0 0 1 3 0v6-3a1.5 1.5 0 0 1 3 0v6a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L3.2 14a1.5 1.5 0 0 1 2.4-1.8L7 14",
+                "id": "icon-1",
+                "title": "Feito à mão, peça por peça",
+                "body": "",
+                "image": "",
+                "active": true
+            },
+            {
+                "iconPath": "M12 3c-2 3.5-6 7.6-6 11a6 6 0 0 0 12 0c0-3.4-4-7.5-6-11ZM9 15a3 3 0 0 0 3 3",
+                "id": "icon-2",
+                "title": "Água naturalmente fresca",
+                "body": "",
+                "image": "",
+                "active": true
+            },
+            {
+                "iconPath": "M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1ZM8 3v4m8-4v4M4 10h16m-11 5 2 2 4-4",
+                "id": "icon-3",
+                "title": "Tradição desde 1985",
+                "body": "",
+                "image": "",
+                "active": true
+            },
+            {
+                "iconPath": "M12 3 5 6v5c0 4.4 2.8 7.4 7 10 4.2-2.6 7-5.6 7-10V6l-7-3Zm-3 9 2 2 4-4",
+                "id": "icon-4",
+                "title": "Certificação INMETRO",
+                "body": "",
+                "image": "",
+                "active": true
+            },
+            {
+                "iconPath": "M19 10c0 5-7 11-7 11s-7-6-7-11a7 7 0 0 1 14 0Zm-4 0a3 3 0 1 0-6 0 3 3 0 0 0 6 0Z",
+                "id": "icon-5",
+                "title": "Capital do Filtro de Barro",
+                "body": "",
+                "image": "",
+                "active": true
+            },
+            {
+                "iconPath": "M4 11v9h16v-9M3 10l2-6h14l2 6a2.5 2.5 0 0 1-4.5 1.5 2.5 2.5 0 0 1-4.5 0 2.5 2.5 0 0 1-4.5 0A2.5 2.5 0 0 1 3 10Zm6 10v-5h6v5",
+                "id": "icon-6",
+                "title": "Atendemos LOJAS em todo o Brasil",
+                "body": "",
+                "image": "",
+                "active": true
+            }
+        ]
+    },
+    "products": {
+        "products": [
+            {
+                "id": "6bda3f58d7a5b29ef8a8151a",
+                "name": "Filtro de Cerâmica Tradicional",
+                "slug": "filtro-tradicional-sao-pedro",
+                "categoryId": "tradicional",
+                "seoTitle": "Filtro de Barro Tradicional São Pedro | 10 modelos",
+                "seoDescription": "Compare os 10 modelos de filtros de barro São Pedro: capacidade total de 4 a 25 litros, medidas e quantidade de velas. Atendimento comercial para lojistas.",
+                "description": "O desenho clássico do filtro de barro, em dez configurações de tamanho e quantidade de velas.",
+                "body": "O filtro Tradicional São Pedro utiliza a gravidade para conduzir a água do reservatório superior ao inferior através da vela. Seu corpo de cerâmica e o acabamento em tons de barro mantêm a identidade da linha.\n\nOs tamanhos ficam reunidos nesta família para facilitar a escolha do mix. Na apresentação ao cliente, diferencie o volume de um reservatório da soma dos dois: o nº 2, por exemplo, possui 6 litros em cada compartimento e 12 litros de capacidade total.",
+                "images": [
+                    "/brand/catalogo/filtro-tradicional.webp",
+                    "/brand/catalogo/filtros-tradicionais.webp"
+                ],
+                "capacity": "Capacidade total = reservatório superior + reservatório inferior.\nNº 00: 4 L (2 + 2 L)\nNº 0: 6 L (3 + 3 L)\nNº 0X: 8 L (4 + 4 L)\nNº 1: 10 L (5 + 5 L)\nNº 2 e 2X: 12 L (6 + 6 L)\nNº 3: 16 L (8 + 8 L)\nNº 4 e 5: 20 L (10 + 10 L)\nNº 6: 25 L (12,5 + 12,5 L)",
+                "dimensions": "Altura × comprimento × largura, em cm:\nNº 00: 40 × 17 × 17\nNº 0: 43 × 19 × 19\nNº 0X: 47 × 21 × 21\nNº 1: 50 × 21 × 21\nNº 2 e 2X: 53 × 23 × 23\nNº 3: 60 × 24 × 24\nNº 4 e 5: 61 × 26 × 26\nNº 6: 65 × 28 × 28",
+                "materials": "Cerâmica artesanal",
+                "specifications": "Quantidade de velas por modelo:\nNº 00, 0, 0X, 1 e 2: 1 vela\nNº 2X, 3 e 4: 2 velas\nNº 5: 3 velas\nNº 6: 4 velas",
+                "launch": false,
+                "featured": true,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "6d357517c897f931abf78a5b",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-tradicional-00-892b2e57acd5b65f1cbd2092.webp",
+                            "subtitle": "Nº 00",
+                            "liters": "4",
+                            "description": "Reservatórios: 2 + 2 L\nMedidas: 40 × 17 × 17 cm\n1 vela"
+                        },
+                        {
+                            "id": "a9c855412042a56192c26a41",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-tradicional-0-debb4ed353e8e48816294fcf.webp",
+                            "subtitle": "Nº 0",
+                            "liters": "6",
+                            "description": "Reservatórios: 3 + 3 L\nMedidas: 43 × 19 × 19 cm\n1 vela"
+                        },
+                        {
+                            "id": "21c1a2485203f410201902e1",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-tradicional-0x-d6130b2d6c50e9f95ff36983.webp",
+                            "subtitle": "Nº 0X",
+                            "liters": "8",
+                            "description": "Reservatórios: 4 + 4 L\nMedidas: 47 × 21 × 21 cm\n1 vela"
+                        },
+                        {
+                            "id": "dfdaf4f23eccf584665db493",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-tradicional-1-d359c3d34f5f9a74b5b49173.webp",
+                            "subtitle": "Nº 1",
+                            "liters": "10",
+                            "description": "Reservatórios: 5 + 5 L\nMedidas: 50 × 21 × 21 cm\n1 vela"
+                        },
+                        {
+                            "id": "631e2a289eb25fb6ba8bcd1b",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-tradicional-2-ecd7fb2a1433ccbd14c96b4a.webp",
+                            "subtitle": "Nº 2",
+                            "liters": "12",
+                            "description": "Reservatórios: 6 + 6 L\nMedidas: 53 × 23 × 23 cm\n1 vela"
+                        },
+                        {
+                            "id": "3c500aa1eb4ab9370879a5b4",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-tradicional-2x-2480ceac47e7792787de03bd.webp",
+                            "subtitle": "Nº 2X",
+                            "liters": "12",
+                            "description": "Reservatórios: 6 + 6 L\nMedidas: 53 × 23 × 23 cm\n2 velas"
+                        },
+                        {
+                            "id": "8683d329e05674a07d235e81",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-tradicional-3-65d85fa061ab23c1afeacc69.webp",
+                            "subtitle": "Nº 3",
+                            "liters": "16",
+                            "description": "Reservatórios: 8 + 8 L\nMedidas: 60 × 24 × 24 cm\n2 velas"
+                        },
+                        {
+                            "id": "7a9d6638c933de44931c72dc",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-tradicional-4-c249230cba7c8e56625c6a1d.webp",
+                            "subtitle": "Nº 4",
+                            "liters": "20",
+                            "description": "Reservatórios: 10 + 10 L\nMedidas: 61 × 26 × 26 cm\n2 velas"
+                        },
+                        {
+                            "id": "35add69bcd6cfa5dcd80d59a",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-tradicional-5-5bc0978318d4bf9033862c15.webp",
+                            "subtitle": "Nº 5",
+                            "liters": "20",
+                            "description": "Reservatórios: 10 + 10 L\nMedidas: 61 × 26 × 26 cm\n3 velas"
+                        },
+                        {
+                            "id": "5966d566ae1e4264af679e93",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-tradicional-6-4b9637aae55069aa0f8c1902.webp",
+                            "subtitle": "Nº 6",
+                            "liters": "25",
+                            "description": "Reservatórios: 12,5 + 12,5 L\nMedidas: 65 × 28 × 28 cm\n4 velas"
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "4a2a7027d9b333427723ce28",
+                "name": "Filtro com Cabeça Acrílica e Base de Barro",
+                "slug": "filtro-cabeca-acrilica",
+                "categoryId": "acrilico",
+                "seoTitle": "Filtro Acrílico São Pedro | 5 modelos e configurações",
+                "seoDescription": "Conheça os 5 modelos de filtros São Pedro com cabeça acrílica e base de barro, capacidades indicadas de 4, 5 e 8 litros e opções de 1 a 3 velas.",
+                "description": "Reservatório superior transparente, base cerâmica e cinco configurações apresentadas no catálogo.",
+                "body": "A combinação de acrílico e cerâmica permite visualizar o reservatório superior e as velas, preservando a base de barro na composição do filtro. Uma opção para quem procura uma apresentação diferente para a água na bancada.\n\nA linha reúne modelos com uma, duas ou três velas. Consulte as versões abaixo para organizar o pedido por capacidade e configuração.",
+                "images": [
+                    "/brand/catalogo/filtro-acrilico.webp",
+                    "/brand/catalogo/filtros-acrilicos.webp"
+                ],
+                "capacity": "Capacidades e configurações indicadas no catálogo:\nNº 1: 4 L · 1 vela\nNº 2: 5 L · 1 vela\nNº 3: 5 L · 2 velas\nNº 4: 8 L · 2 velas\nNº 5: 8 L · 3 velas",
+                "dimensions": "",
+                "materials": "Reservatório superior de acrílico e base de cerâmica",
+                "specifications": "Componentes acrílicos apresentados como BPA Free no catálogo.\nConfirme a configuração e a disponibilidade do modelo com o comercial.",
+                "launch": false,
+                "featured": true,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "47e7d1713b5b45a577725e46",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-acrilica-1-073ed0cc5f5b4a71c9ecb238.webp",
+                            "subtitle": "Nº 1",
+                            "liters": "4",
+                            "description": "Capacidade indicada no catálogo\n1 vela"
+                        },
+                        {
+                            "id": "5a8e28e89e497cf04b0b20c7",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-acrilica-2-95556fe8a0d6d834fd50d070.webp",
+                            "subtitle": "Nº 2",
+                            "liters": "5",
+                            "description": "Capacidade indicada no catálogo\n1 vela"
+                        },
+                        {
+                            "id": "55d8873fadc6a8e89a0641b6",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-acrilica-3-d5b05cbad3b1b8cec8279626.webp",
+                            "subtitle": "Nº 3",
+                            "liters": "5",
+                            "description": "Capacidade indicada no catálogo\n2 velas"
+                        },
+                        {
+                            "id": "db387bc1c75ec26e814671a2",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-acrilica-4-a8c828298ad246c35a667188.webp",
+                            "subtitle": "Nº 4",
+                            "liters": "8",
+                            "description": "Capacidade indicada no catálogo\n2 velas"
+                        },
+                        {
+                            "id": "70be7696da9bbcec48b98364",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-acrilica-5-74471277582d730be89da49a.webp",
+                            "subtitle": "Nº 5",
+                            "liters": "8",
+                            "description": "Capacidade indicada no catálogo\n3 velas"
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "b9b92ef55c55fab7cce92791",
+                "name": "Mini Talha Paulista",
+                "slug": "mini-talha-paulista",
+                "categoryId": "talhas-e-moringas",
+                "seoTitle": "Mini Talha Paulista em cerâmica",
+                "seoDescription": "O formato tradicional da talha em uma peça compacta de 2 litros. Veja imagens e informações do produto. Consulte o comercial São Pedro para sua loja.",
+                "description": "O formato tradicional da talha em uma peça compacta de 2 litros.",
+                "body": "A Mini Talha Paulista leva o desenho clássico da cerâmica para mesas, aparadores, nichos e prateleiras. O corpo de barro, a tampa e a torneira compõem a apresentação da peça.\n\nUma opção compacta de 2 litros para o mix de utilidades domésticas. Na apresentação em loja, destaque o formato da talha e o espaço necessário para acomodar a peça.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-mini-talha-paulista-capa-81d622817755f2f52b370375.webp",
+                    "/imagens/sao-pedro-ceramica-mini-talha-paulista-modelo-unico-individual-56af4f8983a12b2c359aaefb.webp"
+                ],
+                "capacity": "2 litros",
+                "dimensions": "",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": true,
+                "active": true,
+                "staircase": {
+                    "enabled": false,
+                    "items": [
+                        {
+                            "id": "308234bc7ce43fdab6229d76",
+                            "image": "/imagens/sao-pedro-ceramica-mini-talha-paulista-modelo-unico-individual-56af4f8983a12b2c359aaefb.webp",
+                            "subtitle": "Modelo único",
+                            "liters": "2",
+                            "description": "2 litros. Uma opção compacta de 2 litros para o mix de utilidades domésticas. Na apresentação em loja, destaque o formato da talha e o espaço necessário para acomodar a peça."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "903b913082fc61e313a577ca",
+                "name": "Talha Paulista",
+                "slug": "talha-paulista",
+                "categoryId": "talhas-e-moringas",
+                "seoTitle": "Talha Paulista em cerâmica",
+                "seoDescription": "Uma peça de presença, com corpo cerâmico e capacidade de 8 litros. Veja imagens e informações do produto. Consulte o comercial São Pedro para sua loja.",
+                "description": "Uma peça de presença, com corpo cerâmico e capacidade de 8 litros.",
+                "body": "A Talha Paulista reúne o formato tradicional, o acabamento artesanal e os tons naturais do barro. É uma peça que pode fazer parte da composição de varandas, espaços gourmet, entradas e ambientes comerciais.\n\nA versão de 8 litros atende à composição de uma linha de utilidades com peças de maior presença. Compare a capacidade e o espaço de exposição ao planejar o mix da loja.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-talha-paulista-capa-59c00889903532ca407bb138.webp",
+                    "/imagens/sao-pedro-ceramica-talha-paulista-modelo-unico-individual-0485657bdd6d4eea647d9f93.webp"
+                ],
+                "capacity": "8 litros",
+                "dimensions": "",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": false,
+                    "items": [
+                        {
+                            "id": "e678a371f854ad7fb3ba0d3d",
+                            "image": "/imagens/sao-pedro-ceramica-talha-paulista-modelo-unico-individual-0485657bdd6d4eea647d9f93.webp",
+                            "subtitle": "Modelo único",
+                            "liters": "8",
+                            "description": "8 litros. A versão de 8 litros atende à composição de uma linha de utilidades com peças de maior presença. Compare a capacidade e o espaço de exposição ao planejar o mix da loja."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "58bec0cd63416899b203552a",
+                "name": "Moringa Tradicional",
+                "slug": "moringa-tradicional",
+                "categoryId": "talhas-e-moringas",
+                "seoTitle": "Moringa Tradicional em cerâmica",
+                "seoDescription": "Corpo de cerâmica, base e tampa plásticas, em versões de 1 e 2 litros. Compare os 2 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Corpo de cerâmica, base e tampa plásticas, em versões de 1 e 2 litros.",
+                "body": "A Moringa Tradicional aproxima a cerâmica da rotina de servir água. O corpo de barro recebe acabamento artesanal e é acompanhado por base e tampa de plástico, conforme a apresentação do catálogo.\n\nAs versões de 1 e 2 litros permitem oferecer duas opções para a rotina de servir água. Apresente as diferenças de capacidade e os componentes de cada modelo ao orientar a escolha.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-moringa-tradicional-capa-72664b0a71328ab60dd834bc.webp",
+                    "/imagens/sao-pedro-ceramica-moringa-tradicional-n01-individual-bfe5583ae94299747a047026.webp",
+                    "/imagens/sao-pedro-ceramica-moringa-tradicional-n02-individual-9d8470e60ba1bcc606875292.webp"
+                ],
+                "capacity": "Nº 1: 1 litro\nNº 2: 2 litros",
+                "dimensions": "",
+                "materials": "Corpo cerâmico, com base e tampa de plástico",
+                "specifications": "",
+                "launch": false,
+                "featured": true,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "a28b68cd85344f7771313593",
+                            "image": "/imagens/sao-pedro-ceramica-moringa-tradicional-n01-individual-bfe5583ae94299747a047026.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "1",
+                            "description": "Nº 1: 1 litro. Modelo 1 desta família. Compare a configuração com as demais opções da família."
+                        },
+                        {
+                            "id": "d933ad4a38e1de68b71e08ad",
+                            "image": "/imagens/sao-pedro-ceramica-moringa-tradicional-n02-individual-9d8470e60ba1bcc606875292.webp",
+                            "subtitle": "Nº 2 · Grande",
+                            "liters": "2",
+                            "description": "Nº 2: 2 litros. Modelo 2 desta família. Compare a configuração com as demais opções da família."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "750e3cbbf8233840b3d98979",
+                "name": "Vaso de Orquídea Tradicional",
+                "slug": "vaso-orquidea-tradicional",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso de Orquídea Tradicional em cerâmica",
+                "seoDescription": "Furos, formato clássico e três tamanhos para compor a linha de orquídeas. Compare os 3 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Furos, formato clássico e três tamanhos para compor a linha de orquídeas.",
+                "body": "O Vaso de Orquídea Tradicional reúne a textura do barro e as aberturas características dessa família. O formato é apresentado no catálogo para cultivo de orquídeas e composição de jardins e varandas.\n\nOs três tamanhos permitem montar uma exposição em sequência e oferecer diferentes possibilidades de composição com orquídeas. Compare a boca, a altura e o fundo de cada modelo antes de definir o mix.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-tradicional-capa-e72dc09b26f949495cc1be40.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-tradicional-n01-individual-01b2c53aa0c7388f56a39998.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-tradicional-n02-individual-ff4bcfa06a098fdcfe3dd174.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-tradicional-n03-individual-9cdab5ba5eeac8341ea12497.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 11 cm · boca 18 cm · fundo 16 cm\nNº 2: altura 14 cm · boca 22 cm · fundo 21 cm\nNº 3: altura 17 cm · boca 27 cm · fundo 25 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": true,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "acd8f6995157f70303b2422f",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-orquidea-tradicional-n01-individual-01b2c53aa0c7388f56a39998.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "",
+                            "description": "Nº 1: altura 11 cm · boca 18 cm · fundo 16 cm. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "a34d0dc479caa10d61eefaec",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-orquidea-tradicional-n02-individual-ff4bcfa06a098fdcfe3dd174.webp",
+                            "subtitle": "Nº 2 · Médio",
+                            "liters": "",
+                            "description": "Nº 2: altura 14 cm · boca 22 cm · fundo 21 cm. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "3fdfd33e918f4faa3467dcb6",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-orquidea-tradicional-n03-individual-9cdab5ba5eeac8341ea12497.webp",
+                            "subtitle": "Nº 3 · Grande",
+                            "liters": "",
+                            "description": "Nº 3: altura 17 cm · boca 27 cm · fundo 25 cm. Modelo 3 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "b2f2ab01f3158fb902a27bf5",
+                "name": "Vaso de Orquídea Tipo Cuia",
+                "slug": "vaso-orquidea-cuia",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso de Orquídea Tipo Cuia em cerâmica",
+                "seoDescription": "Formato baixo e arredondado, com duas opções de boca. Compare os 2 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Formato baixo e arredondado, com duas opções de boca.",
+                "body": "O desenho tipo cuia cria uma composição mais aberta para orquídeas e plantas ornamentais. A cerâmica artesanal e o perfil arredondado dão à peça uma presença própria na bancada, na varanda ou no jardim.\n\nO formato baixo e aberto favorece composições de mesa. Os dois modelos têm 12 cm de altura e diferem no diâmetro da boca: 19 e 24 cm. Essa diferença ajuda a selecionar a proporção do arranjo.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-cuia-capa-f0e420b15b38c5e488623a99.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-cuia-n01-individual-dfb73188c7e225bcbe21c80f.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-cuia-n02-individual-8c97ff049053dc81b1092da1.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 12 cm · boca 19 cm · fundo 10 cm\nNº 2: altura 12 cm · boca 24 cm · fundo 12 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "04cbca94d26d544b92d7431a",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-orquidea-cuia-n01-individual-dfb73188c7e225bcbe21c80f.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "",
+                            "description": "Nº 1: altura 12 cm · boca 19 cm · fundo 10 cm. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "157159b913daf22d1493907b",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-orquidea-cuia-n02-individual-8c97ff049053dc81b1092da1.webp",
+                            "subtitle": "Nº 2 · Grande",
+                            "liters": "",
+                            "description": "Nº 2: altura 12 cm · boca 24 cm · fundo 12 cm. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "10188fe06937742dab1bfcf3",
+                "name": "Vaso de Orquídea de Parede",
+                "slug": "vaso-orquidea-parede",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso de Orquídea de Parede em cerâmica",
+                "seoDescription": "Cerâmica para levar a composição com plantas aos planos verticais. Compare os 2 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Cerâmica para levar a composição com plantas aos planos verticais.",
+                "body": "O formato de parede permite criar conjuntos em varandas, jardins verticais e áreas gourmet. As aberturas fazem parte do desenho dessa família de vasos para orquídeas.\n\nUma família para compor a oferta de vasos de parede e projetos com plantas. Compare os dois tamanhos e avalie o local de instalação e a adequação do suporte com o responsável pelo projeto.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-parede-capa-f8ed755fe7edfbdf5ca50a1e.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-parede-n01-individual-f0d92a79c04d8cb4041453ca.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-parede-n02-individual-aabcf6e25a3e39e70f2364fd.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 12 cm · boca 15 cm · fundo 9 cm\nNº 2: altura 15 cm · boca 16 cm · fundo 10 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "30eb839e6959200b51b68614",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-orquidea-parede-n01-individual-f0d92a79c04d8cb4041453ca.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "",
+                            "description": "Nº 1: altura 12 cm · boca 15 cm · fundo 9 cm. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "e93f2a3894fa99b9abcc32f7",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-orquidea-parede-n02-individual-aabcf6e25a3e39e70f2364fd.webp",
+                            "subtitle": "Nº 2 · Grande",
+                            "liters": "",
+                            "description": "Nº 2: altura 15 cm · boca 16 cm · fundo 10 cm. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "f6b0253dd229a839751d6d42",
+                "name": "Vaso de Orquídea de Parede Liso",
+                "slug": "vaso-orquidea-parede-liso",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso de Orquídea de Parede Liso em cerâmica",
+                "seoDescription": "Superfície lisa e linhas simples para compor paredes e jardins verticais. Compare os 2 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Superfície lisa e linhas simples para compor paredes e jardins verticais.",
+                "body": "A versão lisa dá outra leitura ao vaso de parede, com acabamento que destaca a cor e o contorno da cerâmica. É apresentada para composições com orquídeas e plantas ornamentais.\n\nO acabamento liso facilita a combinação com diferentes estilos de ambiente. A família oferece dois tamanhos para a seleção do mix de jardinagem e decoração; confira as medidas de cada opção.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-parede-liso-capa-8e741de495c57f24e32cb5c2.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-parede-liso-n01-individual-026e7137d70346b3d053e299.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-parede-liso-n02-individual-11365aaf372cd33f1f6a4d2f.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 16 cm · boca 16 cm · fundo 10 cm\nNº 2: altura 20 cm · boca 19 cm · fundo 11 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "0499f95b2ecc011534a491be",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-orquidea-parede-liso-n01-individual-026e7137d70346b3d053e299.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "",
+                            "description": "Nº 1: altura 16 cm · boca 16 cm · fundo 10 cm. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "12d5b01cd59c066c0e69f341",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-orquidea-parede-liso-n02-individual-11365aaf372cd33f1f6a4d2f.webp",
+                            "subtitle": "Nº 2 · Grande",
+                            "liters": "",
+                            "description": "Nº 2: altura 20 cm · boca 19 cm · fundo 11 cm. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "62d32d6519413c8fe3c0a9e3",
+                "name": "Vaso de Parede Riscado",
+                "slug": "vaso-parede-riscado",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso de Parede Riscado em cerâmica",
+                "seoDescription": "Textura marcada e formato para composições verticais. Veja imagens e informações do produto. Consulte o comercial São Pedro para sua loja.",
+                "description": "Textura marcada e formato para composições verticais.",
+                "body": "Os detalhes riscados diferenciam esta versão de vaso de parede. O desenho combina a cor natural da cerâmica com uma superfície que ganha presença em jardins verticais, varandas e espaços gourmet.\n\nO relevo riscado acrescenta textura à exposição de vasos de parede. A peça reúne 14 cm de altura, boca de 18 cm e fundo de 10 cm, conforme as medidas apresentadas no catálogo.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-parede-riscado-capa-325156d37791110143ef57ee.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-parede-riscado-modelo-unico-individual-e175b5f351378430340ce770.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 14 cm · boca 18 cm · fundo 10 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": false,
+                    "items": [
+                        {
+                            "id": "05e6b49b8cdb0cf54d4ad082",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-parede-riscado-modelo-unico-individual-e175b5f351378430340ce770.webp",
+                            "subtitle": "Modelo único",
+                            "liters": "",
+                            "description": "Nº 1: altura 14 cm · boca 18 cm · fundo 10 cm. O relevo riscado acrescenta textura à exposição de vasos de parede. A peça reúne 14 cm de altura, boca de 18 cm e fundo de 10 cm, conforme as medidas apresentadas no catálogo."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "c29ab9f691625962146c3a4f",
+                "name": "Vaso Tradicional",
+                "slug": "vaso-tradicional",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso Tradicional em cerâmica",
+                "seoDescription": "Uma família de cinco tamanhos para flores, folhagens e composições decorativas. Compare os 5 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Uma família de cinco tamanhos para flores, folhagens e composições decorativas.",
+                "body": "O Vaso Tradicional trabalha com um desenho simples e reconhecível. A linha reúne cinco numerações, facilitando a montagem de conjuntos por tamanho e a composição de diferentes propostas de jardinagem.\n\nOs cinco tamanhos formam uma sequência para apresentar a linha de vasos em loja. Compare as medidas de boca e fundo para orientar a escolha e organizar uma exposição com proporções variadas.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-tradicional-capa-2ccdeee1afb7cff580c34a0e.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-tradicional-n01-individual-e5b38a3fd6e6b19db86dafaf.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-tradicional-n02-individual-e622b2fdd200bac7c17ce699.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-tradicional-n03-individual-9712f02ba4eca4beed971178.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-tradicional-n04-individual-1159ba6e68b06c87b14a3bc2.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-tradicional-n05-individual-ce4b2ac07a7dedced084663f.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 12 cm · boca 13 cm · fundo 9 cm\nNº 2: altura 14 cm · boca 19 cm · fundo 15 cm\nNº 3: altura 18 cm · boca 23 cm · fundo 15 cm\nNº 4: altura 22 cm · boca 28 cm · fundo 24 cm\nNº 5: altura 25 cm · boca 33 cm · fundo 29 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "749fdb1739145bed75ef5559",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-tradicional-n01-individual-e5b38a3fd6e6b19db86dafaf.webp",
+                            "subtitle": "Nº 1",
+                            "liters": "",
+                            "description": "Nº 1: altura 12 cm · boca 13 cm · fundo 9 cm. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "c3a1ee545a79546b0162e2bf",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-tradicional-n02-individual-e622b2fdd200bac7c17ce699.webp",
+                            "subtitle": "Nº 2",
+                            "liters": "",
+                            "description": "Nº 2: altura 14 cm · boca 19 cm · fundo 15 cm. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "79d47ceb84daba815bee4737",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-tradicional-n03-individual-9712f02ba4eca4beed971178.webp",
+                            "subtitle": "Nº 3",
+                            "liters": "",
+                            "description": "Nº 3: altura 18 cm · boca 23 cm · fundo 15 cm. Modelo 3 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "2819b4157234cc8cf92eeb80",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-tradicional-n04-individual-1159ba6e68b06c87b14a3bc2.webp",
+                            "subtitle": "Nº 4",
+                            "liters": "",
+                            "description": "Nº 4: altura 22 cm · boca 28 cm · fundo 24 cm. Modelo 4 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "e9677ee8e29b480f60f40d5c",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-tradicional-n05-individual-ce4b2ac07a7dedced084663f.webp",
+                            "subtitle": "Nº 5",
+                            "liters": "",
+                            "description": "Nº 5: altura 25 cm · boca 33 cm · fundo 29 cm. Modelo 5 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "f72f380456f42269c37d8b30",
+                "name": "Vaso Índio",
+                "slug": "vaso-indio",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso Índio em cerâmica",
+                "seoDescription": "Um contorno marcante para plantas, flores e pontos de destaque. Compare os 2 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Um contorno marcante para plantas, flores e pontos de destaque.",
+                "body": "O Vaso Índio aparece no catálogo como uma peça de desenho artesanal e presença decorativa. A borda e o corpo criam um conjunto que combina com plantas ornamentais e composições de estilo natural.\n\nOs dois tamanhos permitem combinar peças de diferentes proporções em uma mesma exposição. O contorno da família valoriza a presença da cerâmica em composições com plantas e flores.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-indio-capa-dd2d4535ea49860efb110df4.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-indio-n01-individual-6486417873d0ba39f5a3d989.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-indio-n02-individual-e8d76e7b894e47db70744533.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 24 cm · boca 26 cm · fundo 21 cm\nNº 2: altura 28 cm · boca 30 cm · fundo 25 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "ddde7f20123d6b1687574e58",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-indio-n01-individual-6486417873d0ba39f5a3d989.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "",
+                            "description": "Nº 1: altura 24 cm · boca 26 cm · fundo 21 cm. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "a0f6a5cf000f18495089feb3",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-indio-n02-individual-e8d76e7b894e47db70744533.webp",
+                            "subtitle": "Nº 2 · Grande",
+                            "liters": "",
+                            "description": "Nº 2: altura 28 cm · boca 30 cm · fundo 25 cm. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "8686fffcc33744c7720f9222",
+                "name": "Vaso Gominho",
+                "slug": "vaso-gominho",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso Gominho em cerâmica",
+                "seoDescription": "Gomos e textura em três tamanhos de cerâmica artesanal. Compare os 3 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Gomos e textura em três tamanhos de cerâmica artesanal.",
+                "body": "O relevo do Vaso Gominho cria movimento na superfície da peça e destaca o acabamento artesanal. O formato pode compor tanto propostas de jardinagem quanto ambientes decorativos.\n\nOs três tamanhos e a textura em gomos criam uma leitura de família na exposição. Uma opção para complementar o mix de floriculturas, lojas de jardinagem e decoração.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-gominho-capa-b9606b009a30753d879707a5.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-gominho-n01-individual-e775875e8032f82ae4cc4a4a.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-gominho-n02-individual-973099b0f92fc23be73976bf.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-gominho-n03-individual-d5abbbc6a37af935240339d7.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 10 cm · boca 13 cm · fundo 9 cm\nNº 2: altura 15 cm · boca 19 cm · fundo 14 cm\nNº 3: altura 20 cm · boca 26 cm · fundo 18 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "1e0963c9281dd786e3cdb55a",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-gominho-n01-individual-e775875e8032f82ae4cc4a4a.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "",
+                            "description": "Nº 1: altura 10 cm · boca 13 cm · fundo 9 cm. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "a583d63eaa11ab3d572cc4e1",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-gominho-n02-individual-973099b0f92fc23be73976bf.webp",
+                            "subtitle": "Nº 2 · Médio",
+                            "liters": "",
+                            "description": "Nº 2: altura 15 cm · boca 19 cm · fundo 14 cm. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "655bdf0bc1bd7d3163251a86",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-gominho-n03-individual-d5abbbc6a37af935240339d7.webp",
+                            "subtitle": "Nº 3 · Grande",
+                            "liters": "",
+                            "description": "Nº 3: altura 20 cm · boca 26 cm · fundo 18 cm. Modelo 3 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "947d9d74700e90c16f2ce456",
+                "name": "Vaso Canudo",
+                "slug": "vaso-canudo",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso Canudo em cerâmica",
+                "seoDescription": "Uma silhueta alongada para arranjos e composições de destaque. Veja imagens e informações do produto. Consulte o comercial São Pedro para sua loja.",
+                "description": "Uma silhueta alongada para arranjos e composições de destaque.",
+                "body": "O Vaso Canudo explora a verticalidade da cerâmica. Seu formato alongado pode receber arranjos, folhagens e elementos decorativos, ou ser usado como peça de presença por si só.\n\nO desenho alongado cria um ponto de destaque em mesas e aparadores. Para planejar a exposição, considere a altura de 35 cm e a boca de 18 cm informadas no catálogo.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-canudo-capa-0be65f3addade6686bf49f78.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-canudo-modelo-unico-individual-084d9ae6c34c4df310b098f4.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Medida apresentada: altura 35 cm · boca 18 cm · fundo 15 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": false,
+                    "items": [
+                        {
+                            "id": "7a0aa0061993ad23d75a948a",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-canudo-modelo-unico-individual-084d9ae6c34c4df310b098f4.webp",
+                            "subtitle": "Modelo único",
+                            "liters": "",
+                            "description": "Medida apresentada: altura 35 cm · boca 18 cm · fundo 15 cm. O desenho alongado cria um ponto de destaque em mesas e aparadores. Para planejar a exposição, considere a altura de 35 cm e a boca de 18 cm informadas no catálogo."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "b11cf01ae110cce00c1d6c70",
+                "name": "Vaso Cachepô",
+                "slug": "vaso-cachepo",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso Cachepô em cerâmica",
+                "seoDescription": "Três numerações com formato arredondado e acabamento artesanal. Compare os 3 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Três numerações com formato arredondado e acabamento artesanal.",
+                "body": "O Vaso Cachepô combina contornos arredondados e detalhes de acabamento em uma peça de composição. As três numerações permitem trabalhar com diferentes alturas e aberturas.\n\nOs três tamanhos permitem compor uma linha coordenada de cachepôs. Na escolha, compare as medidas da peça com as do recipiente ou arranjo que será utilizado.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-cachepo-capa-fdd32b2f1de236968525d1ad.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-cachepo-n01-individual-c6f8108fdfd3ac3b56d24a8e.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-cachepo-n02-individual-16bb9bc14743de55d0f62f96.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-cachepo-n03-individual-1fbec769e843e08e47ba7b16.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 12 cm · boca 16 cm · fundo 12 cm\nNº 2: altura 18 cm · boca 22 cm · fundo 17 cm\nNº 3: altura 21 cm · boca 29 cm · fundo 23 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "1ceaa68b0574aadb1292723d",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-cachepo-n01-individual-c6f8108fdfd3ac3b56d24a8e.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "",
+                            "description": "Nº 1: altura 12 cm · boca 16 cm · fundo 12 cm. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "d56b9e5c3361679399ec19b8",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-cachepo-n02-individual-16bb9bc14743de55d0f62f96.webp",
+                            "subtitle": "Nº 2 · Médio",
+                            "liters": "",
+                            "description": "Nº 2: altura 18 cm · boca 22 cm · fundo 17 cm. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "4084f2ab71447b9d6cc7a457",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-cachepo-n03-individual-1fbec769e843e08e47ba7b16.webp",
+                            "subtitle": "Nº 3 · Grande",
+                            "liters": "",
+                            "description": "Nº 3: altura 21 cm · boca 29 cm · fundo 23 cm. Modelo 3 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "e7e08edc7cc43203603444a8",
+                "name": "Vaso Pilão Marajoara",
+                "slug": "pilao-marajoara",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso Pilão Marajoara em cerâmica",
+                "seoDescription": "Grafismos e presença para composições com identidade. Veja imagens e informações do produto. Consulte o comercial São Pedro para sua loja.",
+                "description": "Grafismos e presença para composições com identidade.",
+                "body": "O Vaso Pilão Marajoara apresenta acabamento com referências à arte marajoara. Seu formato e os detalhes da superfície fazem da peça um ponto de destaque em salas, entradas, recepções e ambientes comerciais.\n\nA forma de pilão e os grafismos trazem presença à exposição de cerâmica decorativa. Uma peça para composições de destaque; consulte as medidas antes de definir a posição no ambiente ou na loja.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-pilao-marajoara-capa-2e0731fd3b6c4aabac417f90.webp",
+                    "/imagens/sao-pedro-ceramica-pilao-marajoara-modelo-unico-individual-a37d6d2970fffa33475d5d4d.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Medida apresentada: altura 39 cm · boca 32 cm · fundo 19 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": true,
+                "active": true,
+                "staircase": {
+                    "enabled": false,
+                    "items": [
+                        {
+                            "id": "5d3769851333763e54b20a6b",
+                            "image": "/imagens/sao-pedro-ceramica-pilao-marajoara-modelo-unico-individual-a37d6d2970fffa33475d5d4d.webp",
+                            "subtitle": "Modelo único",
+                            "liters": "",
+                            "description": "Medida apresentada: altura 39 cm · boca 32 cm · fundo 19 cm. A forma de pilão e os grafismos trazem presença à exposição de cerâmica decorativa. Uma peça para composições de destaque; consulte as medidas antes de definir a posição no ambiente ou na loja."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "2c7e50783c956c23ab097014",
+                "name": "Cálice Marajoara",
+                "slug": "calice-marajoara",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Cálice Marajoara em cerâmica",
+                "seoDescription": "Formato de cálice e grafismos inspirados em referências marajoaras. Veja imagens e informações do produto. Consulte o comercial São Pedro para sua loja.",
+                "description": "Formato de cálice e grafismos inspirados em referências marajoaras.",
+                "body": "O Cálice Marajoara une uma silhueta de destaque aos desenhos do acabamento artesanal. É uma peça para aparadores, estantes, balcões e vitrines, com presença mesmo sem um arranjo.\n\nO formato de cálice combina base elevada e grafismos decorativos. Com 40 cm de altura, é uma opção de maior presença para a curadoria de peças e arranjos.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-calice-marajoara-capa-eb2a0e0d4d2e7a050fc6f301.webp",
+                    "/imagens/sao-pedro-ceramica-calice-marajoara-modelo-unico-individual-78a849a7b298abfe04e93057.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Altura: 40 cm\nBoca: 28 cm\nPé: 22 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": true,
+                "active": true,
+                "staircase": {
+                    "enabled": false,
+                    "items": [
+                        {
+                            "id": "e3d52f897bcd2eb1c75e3af8",
+                            "image": "/imagens/sao-pedro-ceramica-calice-marajoara-modelo-unico-individual-78a849a7b298abfe04e93057.webp",
+                            "subtitle": "Modelo único",
+                            "liters": "",
+                            "description": "Altura: 40 cm\nBoca: 28 cm\nPé: 22 cm. O formato de cálice combina base elevada e grafismos decorativos. Com 40 cm de altura, é uma opção de maior presença para a curadoria de peças e arranjos."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "63ddc529b84d524efe4e06c7",
+                "name": "Vaso Pilão Riscado",
+                "slug": "pilao-riscado",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso Pilão Riscado em cerâmica",
+                "seoDescription": "Uma peça de destaque com acabamento riscado e três alturas. Compare os 3 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Uma peça de destaque com acabamento riscado e três alturas.",
+                "body": "Os riscos desenhados na superfície caracterizam o Vaso Pilão Riscado. O formato cria uma presença vertical para arranjos, folhagens e composições decorativas.\n\nA sequência de três tamanhos permite construir uma exposição coordenada. Compare as alturas de 30, 35 e 39 cm para selecionar a composição adequada ao espaço.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-pilao-riscado-capa-7bea414d36130f1cfe4efcf5.webp",
+                    "/imagens/sao-pedro-ceramica-pilao-riscado-n01-individual-184ccd35193e2e234a341f8a.webp",
+                    "/imagens/sao-pedro-ceramica-pilao-riscado-n02-individual-e67ff5460d4ae520e9a3d1fd.webp",
+                    "/imagens/sao-pedro-ceramica-pilao-riscado-n03-individual-4e1733d75ad46815e36e1b39.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 30 cm · boca 25 cm · fundo 18 cm\nNº 2: altura 35 cm · boca 28 cm · fundo 20 cm\nNº 3: altura 39 cm · boca 30 cm · fundo 21 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "37e8e2173a2d5387ff9b7a02",
+                            "image": "/imagens/sao-pedro-ceramica-pilao-riscado-n01-individual-184ccd35193e2e234a341f8a.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "",
+                            "description": "Nº 1: altura 30 cm · boca 25 cm · fundo 18 cm. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "a5b0190947764ae153eb3f53",
+                            "image": "/imagens/sao-pedro-ceramica-pilao-riscado-n02-individual-e67ff5460d4ae520e9a3d1fd.webp",
+                            "subtitle": "Nº 2 · Médio",
+                            "liters": "",
+                            "description": "Nº 2: altura 35 cm · boca 28 cm · fundo 20 cm. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "8940bd3b70eb6e0cd2826fb5",
+                            "image": "/imagens/sao-pedro-ceramica-pilao-riscado-n03-individual-4e1733d75ad46815e36e1b39.webp",
+                            "subtitle": "Nº 3 · Grande",
+                            "liters": "",
+                            "description": "Nº 3: altura 39 cm · boca 30 cm · fundo 21 cm. Modelo 3 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "38668eb2d0da6d2bccf04713",
+                "name": "Bacia de Barro",
+                "slug": "bacia-barro",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Bacia de Barro em cerâmica",
+                "seoDescription": "Formato aberto para pequenos jardins, arranjos e centros de mesa. Compare os 2 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Formato aberto para pequenos jardins, arranjos e centros de mesa.",
+                "body": "A Bacia de Barro oferece uma superfície ampla para composições com flores, folhagens, suculentas e elementos decorativos. O formato também pode ser explorado como centro de mesa e suporte para arranjos.\n\nAs duas bacias mantêm 15 cm de altura e oferecem bocas de 32 e 34 cm. A diferença de largura permite comparar as possibilidades de composição sem alterar a altura da peça.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-bacia-barro-capa-ec0b30b3129b39b92ffd114c.webp",
+                    "/imagens/sao-pedro-ceramica-bacia-barro-n01-individual-a25603dc53d20609f6cb175f.webp",
+                    "/imagens/sao-pedro-ceramica-bacia-barro-n02-individual-bd8f91cfbd74a970b236eac6.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 15 cm · boca 32 cm · fundo 27 cm\nNº 2: altura 15 cm · boca 34 cm · fundo 28 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "61d0ec10ce853cbe15ebbdb2",
+                            "image": "/imagens/sao-pedro-ceramica-bacia-barro-n01-individual-a25603dc53d20609f6cb175f.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "",
+                            "description": "Nº 1: altura 15 cm · boca 32 cm · fundo 27 cm. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "288860bfcb4187c010a1ad12",
+                            "image": "/imagens/sao-pedro-ceramica-bacia-barro-n02-individual-bd8f91cfbd74a970b236eac6.webp",
+                            "subtitle": "Nº 2 · Grande",
+                            "liters": "",
+                            "description": "Nº 2: altura 15 cm · boca 34 cm · fundo 28 cm. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "dead4fcd6742aa82f8cfdbf1",
+                "name": "Vaso de Mesa",
+                "slug": "vaso-mesa",
+                "categoryId": "vasos-e-decoracao",
+                "seoTitle": "Vaso de Mesa em cerâmica",
+                "seoDescription": "Duas silhuetas para mesas, aparadores e bancadas. Compare os 2 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Duas silhuetas para mesas, aparadores e bancadas.",
+                "body": "O Vaso de Mesa foi apresentado no catálogo para valorizar composições com flores, arranjos secos e elementos naturais. As duas numerações têm proporções diferentes, ampliando as possibilidades de combinação.\n\nOs dois modelos têm desenhos e medidas próprios. Apresente cada formato individualmente ao planejar arranjos e composições para mesas, aparadores e exposições de loja.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-mesa-capa-7d122b26b5306acd64a0ca1e.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-mesa-n01-individual-034403d3f1fb52f183a4e063.webp",
+                    "/imagens/sao-pedro-ceramica-vaso-mesa-n02-individual-8a379df00ab4ce80f9713dc0.webp"
+                ],
+                "capacity": "",
+                "dimensions": "Nº 1: altura 28 cm · boca 16 cm · fundo 15 cm\nNº 2: altura 33 cm · boca 9 cm · fundo 12 cm",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "e54ba585b30870f48ca9f82b",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-mesa-n01-individual-034403d3f1fb52f183a4e063.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "",
+                            "description": "Nº 1: altura 28 cm · boca 16 cm · fundo 15 cm. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "a7184aa0f97355bacd078ef1",
+                            "image": "/imagens/sao-pedro-ceramica-vaso-mesa-n02-individual-8a379df00ab4ce80f9713dc0.webp",
+                            "subtitle": "Nº 2 · Grande",
+                            "liters": "",
+                            "description": "Nº 2: altura 33 cm · boca 9 cm · fundo 12 cm. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "2509e65e977becfe2b3dc21c",
+                "name": "Comedouro e Bebedouro de Barro",
+                "slug": "comedouro-bebedouro-barro",
+                "categoryId": "pet",
+                "seoTitle": "Comedouro e Bebedouro de Barro em cerâmica",
+                "seoDescription": "Uma família de cinco tamanhos para água ou alimento, com acabamento de cerâmica artesanal. Compare os 5 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "Uma família de cinco tamanhos para água ou alimento, com acabamento de cerâmica artesanal.",
+                "body": "O recipiente de barro pode fazer parte da rotina de alimentação e água de cães e gatos. O catálogo apresenta cinco numerações, que variam em altura, abertura e capacidade aproximada.\n\nOs cinco modelos, do nº 0 ao nº 4, permitem compor uma linha de tamanhos para o cuidado diário com cães e gatos. Compare medidas e capacidades aproximadas; a escolha deve considerar o porte e a rotina do animal.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-capa-109fb40ecd9e7e3c894f70e4.webp",
+                    "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-n00-individual-70ce2ca65de0d7f50d428d33.webp",
+                    "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-n01-individual-16139915051701140e1ebf0a.webp",
+                    "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-n02-individual-97d0f9b00f3a57ab8401ccb4.webp",
+                    "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-n03-individual-0328055c6d7c47eef57e27dc.webp",
+                    "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-n04-individual-c59a42f8d53c63e0cf3b9bec.webp"
+                ],
+                "capacity": "Capacidades aproximadas informadas no catálogo:\nNº 0: 1,2 L\nNº 1: 2,8 L\nNº 2: 4,8 L\nNº 3: 7,4 L\nNº 4: 13,3 L",
+                "dimensions": "Altura · boca · fundo, em cm:\nNº 0: 8 · 14 · 14\nNº 1: 10 · 19 · 19\nNº 2: 11 · 24 · 23\nNº 3: 13,5 · 27 · 26\nNº 4: 17 · 33 · 30",
+                "materials": "Cerâmica artesanal",
+                "specifications": "As capacidades são aproximadas e foram calculadas no catálogo com base nas medidas da peça.",
+                "launch": false,
+                "featured": true,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "f861691ddaf0f2aee6046780",
+                            "image": "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-n00-individual-70ce2ca65de0d7f50d428d33.webp",
+                            "subtitle": "Nº 0",
+                            "liters": "1.2",
+                            "description": "Nº 0: 8 · 14 · 14 Nº 0: 1,2 L. Modelo 0 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "4d65a76054cdb089969e61d2",
+                            "image": "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-n01-individual-16139915051701140e1ebf0a.webp",
+                            "subtitle": "Nº 1",
+                            "liters": "2.8",
+                            "description": "Nº 1: 10 · 19 · 19 Nº 1: 2,8 L. Modelo 1 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "35637b70cbd5bfd749306474",
+                            "image": "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-n02-individual-97d0f9b00f3a57ab8401ccb4.webp",
+                            "subtitle": "Nº 2",
+                            "liters": "4.8",
+                            "description": "Nº 2: 11 · 24 · 23 Nº 2: 4,8 L. Modelo 2 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "5f70bdef887daf08856a2673",
+                            "image": "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-n03-individual-0328055c6d7c47eef57e27dc.webp",
+                            "subtitle": "Nº 3",
+                            "liters": "7.4",
+                            "description": "Nº 3: 13,5 · 27 · 26 Nº 3: 7,4 L. Modelo 3 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        },
+                        {
+                            "id": "9fc81009381d35af007d337c",
+                            "image": "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-n04-individual-c59a42f8d53c63e0cf3b9bec.webp",
+                            "subtitle": "Nº 4",
+                            "liters": "13.3",
+                            "description": "Nº 4: 17 · 33 · 30 Nº 4: 13,3 L. Modelo 4 desta família. Compare as medidas com as demais opções para selecionar o tamanho adequado ao seu mix."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "f21343873f6f81fd3a6a988e",
+                "name": "Suporte para Galão em Cerâmica",
+                "slug": "suporte-galao-ceramica",
+                "categoryId": "suportes",
+                "seoTitle": "Suporte para Galão em Cerâmica",
+                "seoDescription": "O suporte de barro como parte da organização e da decoração da bancada. Compare os 2 tamanhos, veja medidas e imagens. Consulte o comercial São Pedro para sua loja.",
+                "description": "O suporte de barro como parte da organização e da decoração da bancada.",
+                "body": "O Suporte para Galão em Cerâmica reúne a função de servir água ao acabamento artesanal da linha. Seu desenho pode compor cozinhas, áreas gourmet, escritórios e recepções.\n\nA família tem versões para galões de 10 e 20 litros. A capacidade indicada corresponde ao galão compatível; confirme o modelo e a adequação da instalação antes da compra.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-suporte-galao-ceramica-capa-a78498cec78244eb833747db.webp",
+                    "/imagens/sao-pedro-ceramica-suporte-galao-ceramica-n01-individual-8d24fbf05777babfedda810b.webp",
+                    "/imagens/sao-pedro-ceramica-suporte-galao-ceramica-n02-individual-a0d20c5a951e9d8f641ba550.webp"
+                ],
+                "capacity": "Nº 1: para galão de 10 litros\nNº 2: para galão de 20 litros",
+                "dimensions": "",
+                "materials": "Cerâmica artesanal",
+                "specifications": "",
+                "launch": false,
+                "featured": true,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "3895b65ee0f076c51ba19e44",
+                            "image": "/imagens/sao-pedro-ceramica-suporte-galao-ceramica-n01-individual-8d24fbf05777babfedda810b.webp",
+                            "subtitle": "Nº 1 · Pequeno",
+                            "liters": "10",
+                            "description": "Nº 1: para galão de 10 litros. Modelo 1 desta família. Compare a configuração com as demais opções da família."
+                        },
+                        {
+                            "id": "2ecf00d5d1156fd3513c89cb",
+                            "image": "/imagens/sao-pedro-ceramica-suporte-galao-ceramica-n02-individual-a0d20c5a951e9d8f641ba550.webp",
+                            "subtitle": "Nº 2 · Grande",
+                            "liters": "20",
+                            "description": "Nº 2: para galão de 20 litros. Modelo 2 desta família. Compare a configuração com as demais opções da família."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "2bf55b0daf74b7f78af1d157",
+                "name": "Suporte Plástico com Cuba de Cerâmica",
+                "slug": "suporte-plastico-cuba-ceramica",
+                "categoryId": "suportes",
+                "seoTitle": "Suporte Plástico com Cuba de Cerâmica",
+                "seoDescription": "Uma alternativa de suporte com corpo plástico e cuba cerâmica. Veja imagens e informações do produto. Consulte o comercial São Pedro para sua loja.",
+                "description": "Uma alternativa de suporte com corpo plástico e cuba cerâmica.",
+                "body": "Este modelo combina a estrutura plástica com uma cuba de cerâmica. O conjunto foi apresentado para receber galões de 10 e 20 litros e deixar a água acessível em cozinhas, escritórios e recepções.\n\nA combinação de estrutura plástica e cuba de cerâmica integra o mix de utilidades para água. O catálogo indica compatibilidade com galões de 10 e 20 litros; consulte a equipe comercial sobre a configuração do conjunto.\n\nPara sua loja: fale com a equipe comercial São Pedro para consultar disponibilidade, composição do pedido e condições de atendimento à sua empresa.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-suporte-plastico-cuba-ceramica-capa-f9300bf2f41838bb43a1c0d4.webp",
+                    "/imagens/sao-pedro-ceramica-suporte-plastico-cuba-ceramica-modelo-unico-individual-1f86ee770b349a3ba0fc251e.webp"
+                ],
+                "capacity": "Para galões de 10 e 20 litros",
+                "dimensions": "",
+                "materials": "Estrutura plástica e cuba de cerâmica",
+                "specifications": "",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": false,
+                    "items": [
+                        {
+                            "id": "d4f0b591de8481cf0644bd1f",
+                            "image": "/imagens/sao-pedro-ceramica-suporte-plastico-cuba-ceramica-modelo-unico-individual-1f86ee770b349a3ba0fc251e.webp",
+                            "subtitle": "Modelo único",
+                            "liters": "20",
+                            "description": "Para galões de 10 e 20 litros. A combinação de estrutura plástica e cuba de cerâmica integra o mix de utilidades para água. O catálogo indica compatibilidade com galões de 10 e 20 litros; consulte a equipe comercial sobre a configuração do conjunto."
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "d100770d3e753d7313df9617",
+                "name": "Vela Tradicional",
+                "slug": "vela-tradicional",
+                "categoryId": "velas-e-acessorios",
+                "seoTitle": "",
+                "seoDescription": "",
+                "description": "Cerâmica microporosa.",
+                "body": "A versão Tradicional utiliza a parede cerâmica microporosa como elemento de filtração. É uma das quatro composições apresentadas no catálogo.\n\nPara o atendimento de reposição, identifique o modelo do filtro e consulte a compatibilidade, a instalação e as orientações de substituição com nossa equipe.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vela-tradicional-646b2d818a1f2c965a1b02de.webp"
+                ],
+                "capacity": "",
+                "dimensions": "",
+                "materials": "Cerâmica microporosa",
+                "specifications": "Consulte a compatibilidade com o filtro e as orientações de uso e substituição do fabricante.",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": false,
+                    "items": []
+                }
+            },
+            {
+                "id": "2612f96dc277b9c714b24c2d",
+                "name": "Vela com Carvão Ativado",
+                "slug": "vela-carvao-ativado",
+                "categoryId": "velas-e-acessorios",
+                "seoTitle": "",
+                "seoDescription": "",
+                "description": "Cerâmica e carvão ativado.",
+                "body": "A presença de carvão ativado diferencia esta versão. O catálogo a apresenta como uma opção para o tratamento de cloro, odores e sabores, conforme as características do elemento filtrante.\n\nPara o atendimento de reposição, identifique o modelo do filtro e consulte a compatibilidade, a instalação e as orientações de substituição com nossa equipe.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vela-carvao-ativado-031ecd4027ca612f6c93bc30.webp"
+                ],
+                "capacity": "",
+                "dimensions": "",
+                "materials": "Cerâmica e carvão ativado",
+                "specifications": "Consulte a compatibilidade com o filtro e as orientações de uso e substituição do fabricante.",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": false,
+                    "items": []
+                }
+            },
+            {
+                "id": "0a76bfa27fb98cc0ea799d00",
+                "name": "Vela Tripla Ação",
+                "slug": "vela-tripla-acao",
+                "categoryId": "velas-e-acessorios",
+                "seoTitle": "",
+                "seoDescription": "",
+                "description": "Cerâmica, carvão ativado e prata coloidal.",
+                "body": "A versão Tripla Ação reúne filtração mecânica, carvão ativado e prata coloidal na composição apresentada pelo fabricante.\n\nPara o atendimento de reposição, identifique o modelo do filtro e consulte a compatibilidade, a instalação e as orientações de substituição com nossa equipe.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vela-tripla-acao-71e57f94452ac61399a5b4cd.webp"
+                ],
+                "capacity": "",
+                "dimensions": "",
+                "materials": "Cerâmica, carvão ativado e prata coloidal",
+                "specifications": "Consulte a compatibilidade com o filtro e as orientações de uso e substituição do fabricante.",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": false,
+                    "items": []
+                }
+            },
+            {
+                "id": "b06cbdd488b49c2a6e1dcf0e",
+                "name": "Vela Tripla Ação com Magnésio",
+                "slug": "vela-magnesio",
+                "categoryId": "velas-e-acessorios",
+                "seoTitle": "",
+                "seoDescription": "",
+                "description": "Composição de tripla ação com adição de magnésio.",
+                "body": "Esta versão acrescenta magnésio à composição da Tripla Ação apresentada no catálogo. As características de cada modelo devem ser verificadas na ficha técnica correspondente.\n\nPara o atendimento de reposição, identifique o modelo do filtro e consulte a compatibilidade, a instalação e as orientações de substituição com nossa equipe.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vela-magnesio-9740ec0be551cd3bcb1d45c7.webp"
+                ],
+                "capacity": "",
+                "dimensions": "",
+                "materials": "Composição de tripla ação com adição de magnésio",
+                "specifications": "Consulte a compatibilidade com o filtro e as orientações de uso e substituição do fabricante.",
+                "launch": false,
+                "featured": false,
+                "active": true,
+                "staircase": {
+                    "enabled": false,
+                    "items": []
+                }
+            },
+            {
+                "id": "1cb72a69f66c5c4242eda6cb",
+                "name": "Filtro de Cerâmica Premium Elegance",
+                "slug": "filtro-premium-elegance-sao-pedro",
+                "categoryId": "premium-elegance",
+                "seoTitle": "Filtro Premium Elegance São Pedro | 4 a 20 litros",
+                "seoDescription": "Conheça os filtros São Pedro Premium Elegance nas capacidades de 4, 6, 10, 12, 16 e 20 litros. Compare os tamanhos e converse com o comercial para sua loja.",
+                "description": "O acabamento Elegance em seis capacidades: 4, 6, 10, 12, 16 e 20 litros.",
+                "body": "O filtro Premium Elegance São Pedro utiliza a gravidade para conduzir a água do reservatório superior ao inferior através da vela. Seu corpo de cerâmica, os detalhes do acabamento Elegance e a torneira metálica em tom rosé compõem a identidade da linha.\n\nOs tamanhos ficam reunidos nesta família para facilitar a escolha do mix. Compare as opções de 4, 6, 10, 12, 16 e 20 litros e consulte nossa equipe comercial para confirmar as medidas e a configuração de cada modelo.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-filtro-elegance-20l-dc741f1a158700d1f2e229a6.webp"
+                ],
+                "capacity": "Capacidades da linha Elegance: 4 L, 6 L, 10 L, 12 L, 16 L e 20 L.",
+                "dimensions": "",
+                "materials": "Cerâmica artesanal",
+                "specifications": "Acabamento Elegance e torneira metálica em tom rosé. Consulte nossa equipe para medidas, configuração e disponibilidade por capacidade.",
+                "launch": false,
+                "featured": true,
+                "active": true,
+                "staircase": {
+                    "enabled": true,
+                    "items": [
+                        {
+                            "id": "a16c43ae1cc9e7d43bbad42b",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-elegance-4l-d275027f43ab0f5c93f2245e.webp",
+                            "subtitle": "4 L",
+                            "liters": "4",
+                            "description": "Linha Premium Elegance"
+                        },
+                        {
+                            "id": "48e4086d672bc9a32a7ed9fe",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-elegance-6l-e14bfb1689feab87149e35c6.webp",
+                            "subtitle": "6 L",
+                            "liters": "6",
+                            "description": "Linha Premium Elegance"
+                        },
+                        {
+                            "id": "60ac5de90b6ce13fd6742de3",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-elegance-10l-3ac277181749871d606f57bc.webp",
+                            "subtitle": "10 L",
+                            "liters": "10",
+                            "description": "Linha Premium Elegance"
+                        },
+                        {
+                            "id": "42e8d03128b555f9f5f5387e",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-elegance-12l-e399abe81557f9c7a16a9c56.webp",
+                            "subtitle": "12 L",
+                            "liters": "12",
+                            "description": "Linha Premium Elegance"
+                        },
+                        {
+                            "id": "cbfb251540e6686ed61661dd",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-elegance-16l-99c4660a3da19b64004cf4cf.webp",
+                            "subtitle": "16 L",
+                            "liters": "16",
+                            "description": "Linha Premium Elegance"
+                        },
+                        {
+                            "id": "d39688b6a865587abf10b957",
+                            "image": "/imagens/sao-pedro-ceramica-filtro-elegance-20l-dc741f1a158700d1f2e229a6.webp",
+                            "subtitle": "20 L",
+                            "liters": "20",
+                            "description": "Linha Premium Elegance"
+                        }
+                    ]
+                }
+            }
+        ],
+        "categories": [
+            {
+                "id": "filtros",
+                "name": "Filtros",
+                "slug": "filtros",
+                "parentId": "",
+                "description": "Três linhas, uma tradição: o filtro de cerâmica como parte da casa e do dia a dia.",
+                "body": "A São Pedro reúne o desenho clássico do filtro de barro e a combinação de acrílico com cerâmica em um portfólio de diferentes tamanhos e configurações. A Linha Premium Elegance completa a apresentação das famílias, com lançamento em preparação.\n\nExplore cada linha para conhecer a composição, as capacidades e a quantidade de velas dos modelos. Para a sua loja, essa variedade permite apresentar opções para espaços e rotinas diferentes, com orientação do nosso comercial.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-filtros-capa-77f8d67a617dfbfccc7b22f1.webp"
+                ],
+                "active": true
+            },
+            {
+                "id": "talhas-e-moringas",
+                "name": "Talhas e Moringas",
+                "slug": "talhas-e-moringas",
+                "parentId": "",
+                "description": "Peças que unem o uso cotidiano da água à presença acolhedora da cerâmica artesanal.",
+                "body": "Mini talhas, talhas paulistas e moringas fazem parte de um repertório que atravessa gerações. São formatos que ocupam mesas, aparadores, varandas, cozinhas e espaços gourmet, acrescentando a textura e os tons naturais do barro.\n\nO catálogo apresenta a Mini Talha Paulista de 2 litros, a Talha Paulista de 8 litros e a Moringa Tradicional nas versões de 1 e 2 litros. Uma seleção para compor o mix de utilidades e decoração da sua loja.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-moringa-tradicional-capa-72664b0a71328ab60dd834bc.webp"
+                ],
+                "active": true
+            },
+            {
+                "id": "vasos-e-decoracao",
+                "name": "Vasos e Decoração",
+                "slug": "vasos-e-decoracao",
+                "parentId": "",
+                "description": "Da orquídea ao arranjo de mesa, a cerâmica encontra diferentes formas de fazer parte do ambiente.",
+                "body": "A linha reúne vasos para orquídeas, opções de parede, formatos tradicionais e peças decorativas de maior presença. Furos, contornos, superfícies lisas e detalhes riscados dão características próprias a cada família.\n\nPara jardinagem e composições verticais, explore os modelos de orquídea e de parede. Para mesas, aparadores e entradas, conheça os vasos Canudo, de Mesa, os Pilões e o Cálice Marajoara. Os tamanhos ficam reunidos em cada produto, facilitando a comparação e a conversa com o comercial.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-vaso-orquidea-tradicional-capa-e72dc09b26f949495cc1be40.webp"
+                ],
+                "active": true
+            },
+            {
+                "id": "pet",
+                "name": "Linha Pet",
+                "slug": "pet",
+                "parentId": "",
+                "description": "Comedouros e bebedouros de barro para compor o cuidado diário com cães e gatos.",
+                "body": "A cerâmica também está presente nos espaços dos animais. O catálogo apresenta uma família de recipientes de barro que pode ser utilizada com água ou alimento, em cinco numerações.\n\nO acabamento artesanal e a variedade de tamanhos permitem compor a exposição em pet shops, lojas de utilidades e espaços voltados aos animais. Consulte as medidas e capacidades aproximadas para selecionar os modelos do seu pedido.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-comedouro-bebedouro-barro-capa-109fb40ecd9e7e3c894f70e4.webp"
+                ],
+                "active": true
+            },
+            {
+                "id": "suportes",
+                "name": "Suporte para Galão",
+                "slug": "suportes",
+                "parentId": "",
+                "description": "Organização para a água, com opções que combinam com a casa e com o ambiente de trabalho.",
+                "body": "O suporte recebe o galão e deixa a água acessível na bancada. A linha inclui o modelo em cerâmica e a opção de suporte plástico com cuba de cerâmica, apresentados no catálogo para galões de 10 e 20 litros.\n\nAlém da função prática, o desenho e os materiais ajudam a compor cozinhas, áreas gourmet, escritórios e recepções. Compare as duas construções para escolher a que faz sentido para o mix da sua loja.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-suportes-capa-9e9cfed51368358251f4ea48.webp"
+                ],
+                "active": true
+            },
+            {
+                "id": "velas-e-acessorios",
+                "name": "Velas e Acessórios",
+                "slug": "velas-e-acessorios",
+                "parentId": "",
+                "description": "A escolha do elemento filtrante faz parte do cuidado com o filtro.",
+                "body": "O catálogo apresenta quatro tipos de vela: Tradicional, Carvão Ativado, Tripla Ação e Tripla Ação com Magnésio. Cada versão possui uma composição própria, que deve ser considerada junto ao modelo do filtro e às orientações do fabricante.\n\nReunimos essas opções para facilitar a apresentação ao lojista e o atendimento de reposição. Para acessórios, encaixes e compatibilidade com o filtro em uso, consulte o comercial com a identificação do produto.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-velas-e-acessorios-94607c7f516d40d75ec75422.webp"
+                ],
+                "active": true
+            },
+            {
+                "id": "reposicao",
+                "name": "Peças de Reposição",
+                "slug": "reposicao",
+                "parentId": "",
+                "description": "O primeiro passo para repor um componente é identificar corretamente o produto.",
+                "body": "Informe a linha, a numeração e a peça que precisa ser consultada. Se possível, envie ao comercial uma foto do conjunto e do componente: essas referências ajudam a verificar o encaixe e a disponibilidade.\n\nAs opções de reposição são confirmadas de acordo com cada modelo. Nossa equipe orienta a consulta para que sua loja possa atender o cliente com a informação correta e preservar o uso da peça.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-pecas-reposicao-capa-05698843ff6d2422eaa7b70c.webp"
+                ],
+                "active": true
+            },
+            {
+                "id": "tradicional",
+                "name": "Linha Tradicional",
+                "slug": "tradicional",
+                "parentId": "filtros",
+                "description": "O filtro de barro com o desenho que atravessa gerações, do nº 00 ao nº 6.",
+                "body": "Corpo cerâmico, dois reservatórios e filtração por gravidade formam a construção da Linha Tradicional São Pedro. As diferentes numerações permitem escolher entre conjuntos compactos e modelos de maior capacidade.\n\nPara comparar corretamente, observe a capacidade de cada reservatório e a capacidade total do conjunto. Por exemplo, o nº 00 possui dois reservatórios de 2 litros, totalizando 4 litros. O catálogo reúne dez configurações, com uma a quatro velas, conforme o modelo.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-linha-tradicional-capa-85111d36e4f56978ab6ecd68.webp"
+                ],
+                "active": true
+            },
+            {
+                "id": "acrilico",
+                "name": "Linha Acrílica",
+                "slug": "acrilico",
+                "parentId": "filtros",
+                "description": "A transparência do reservatório superior encontra a base de cerâmica.",
+                "body": "A Linha Acrílica combina cabeça de acrílico e base de barro. A construção deixa o reservatório superior e as velas aparentes, dando outra leitura visual ao filtro de cerâmica.\n\nO catálogo apresenta cinco configurações, com capacidades indicadas de 4, 5 e 8 litros e uma, duas ou três velas. Os componentes acrílicos são apresentados como BPA Free. Conheça as versões e converse com a equipe sobre a composição do seu pedido.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-linha-acrilico-capa-7c1dc2f5f02a635657b2e73e.webp"
+                ],
+                "active": true
+            },
+            {
+                "id": "premium-elegance",
+                "name": "Linha Premium Elegance",
+                "slug": "premium-elegance",
+                "parentId": "filtros",
+                "description": "O filtro de cerâmica com acabamento Elegance, em seis capacidades para compor o seu mix.",
+                "body": "Corpo cerâmico, dois reservatórios e filtração por gravidade formam a construção da Linha Premium Elegance São Pedro. As diferentes capacidades permitem escolher entre conjuntos compactos e modelos de maior capacidade.\n\nA linha reúne opções de 4, 6, 10, 12, 16 e 20 litros, com a identidade do barro e os detalhes de acabamento Elegance. Compare as capacidades lado a lado e converse com nossa equipe para planejar a seleção da sua loja.",
+                "images": [
+                    "/imagens/sao-pedro-ceramica-linha-premium-elegance-capa-d23e9237c0537ba09ad03c8f.webp"
+                ],
+                "active": true
+            }
+        ],
+        "title": "Cerâmica para a rotina.\nPresença para os ambientes.",
+        "intro": "Conheça as linhas São Pedro, compare as famílias e descubra possibilidades para o mix da sua loja."
+    },
+    "health": {
+        "blocks": [
+            {
+                "callout": "",
+                "id": "saude-pdf-filtracao",
+                "title": "Remove impurezas de verdade.",
+                "body": "A vela cerâmica microporosa funciona como uma peneira em escala microscópica, retendo partículas como sedimentos, barro em suspensão e ferrugem. Nas versões com carvão ativado, esse material ajuda a reduzir cloro, odores e sabores indesejados.\n\nSão etapas de filtragem reunidas numa só peça, sem motor, sem energia, sem pressa. Um cuidado que valoriza o sabor neutro e ‘redondo’ percebido no primeiro gole.",
+                "image": "/api/index.php?route=/media/7db741cbba583ce151ed3fc4",
+                "active": true
+            },
+            {
+                "callout": "",
+                "id": "saude-pdf-frescor",
+                "title": "Água naturalmente fresca e refrescante.",
+                "body": "O barro cozido ‘transpira’. Uma pequena quantidade de água atravessa a parede porosa, evapora na superfície externa e, nesse processo, retira calor do líquido de dentro: é o chamado resfriamento evaporativo.\n\nUm frescor suave e agradável, mesmo sem depender de geladeira, que convida a beber mais água ao longo do dia e a cultivar uma rotina de hidratação.",
+                "image": "/api/index.php?route=/media/a6d6f75feaeea8c282c90feb",
+                "active": true
+            },
+            {
+                "callout": "",
+                "id": "saude-pdf-bem-estar",
+                "title": "Bem-estar no copo de todo dia.",
+                "body": "Uma água fresca, leve e de sabor agradável transforma os pequenos momentos da rotina. Deixa o chá e o café com sabor mais limpo e torna o gesto de beber água mais convidativo para diferentes gerações.\n\nO filtro de barro não promete milagre nenhum. Ele devolve à água algo que a gente nem sabia que tinha perdido: a sensação de estar bebendo algo natural, em um pequeno ritual de bem-estar.",
+                "image": "/api/index.php?route=/media/2621f6023e8ea3a613ef785c",
+                "active": true
+            },
+            {
+                "callout": "",
+                "id": "saude-pdf-barro-ao-copo",
+                "title": "Do barro ao copo.",
+                "body": "O corpo cerâmico do filtro nasce da argila, da água e do fogo. É uma matéria-prima que acompanha o ser humano no hábito de guardar e beber água, trabalhada à mão, peça por peça, por quem conhece a argila.\n\nEsse caráter artesanal também tem um efeito afetivo em casa: o filtro de barro ocupa um lugar na cozinha, remete à casa de interior, à infância, à avó. E beber água vira, quase sem querer, um pequeno ritual de bem-estar.",
+                "image": "/api/index.php?route=/media/b23320763299375e1b038e0b",
+                "active": true
+            },
+            {
+                "callout": "",
+                "id": "saude-pdf-durabilidade",
+                "title": "Durabilidade que atravessa gerações.",
+                "body": "Um filtro de barro bem cuidado pode acompanhar a casa por muitos anos, passando de mãe para filha, de casa para casa. Não tem motor para queimar nem placa eletrônica para dar defeito.\n\nA manutenção faz parte desse cuidado: limpar e trocar o elemento filtrante no tempo certo ajuda a conservar o conjunto na rotina. É um objeto raro no mundo moderno: feito para durar, não para ser descartado.",
+                "image": "/api/index.php?route=/media/9c2082e3a13aa1fbae200236",
+                "active": true
+            },
+            {
+                "callout": "",
+                "id": "saude-pdf-sem-tomada",
+                "title": "Uma coisa a menos ligada na tomada.",
+                "body": "Há um detalhe silencioso no filtro de barro: ele não precisa ser ligado na tomada. Nada de motor zumbindo, nada de lâmpada piloto acesa dia e noite, nada de refrigeração elétrica gastando energia o tempo todo. É uma coisa a menos puxando força na sua casa.\n\nA vantagem vai além do bolso. Existe também um pensamento ambiental por trás dessa escolha: menos eletricidade consumida e um lembrete de que nem toda solução precisa depender de fio e corrente para funcionar bem.\n\nFresca por natureza, resfriada pela ‘respiração’ do barro, a água chega ao copo com sabor leve e limpo. É beber água e sentir que, por um instante, tudo ficou mais simples.",
+                "image": "/api/index.php?route=/media/ec1a37973e85491d4206ec1e",
+                "active": true
+            }
+        ],
+        "title": "5 benefícios do filtro de barro",
+        "intro": ""
+    },
+    "institutional": {
+        "steps": [
+            {
+                "imageSide": "left",
+                "id": "etapa-0",
+                "title": "Extração: a força da nossa terra.",
+                "body": "Nossa história começa no solo de Jaboticabal e região. As características da argila local são parte fundamental da massa que dá origem aos filtros São Pedro e à resistência que buscamos em cada peça.\n\nEsse primeiro cuidado tem gente por trás. O conhecimento dos profissionais envolvidos na extração e na seleção da matéria-prima prepara o caminho para todas as equipes que darão continuidade ao trabalho.",
+                "image": "/imagens/sao-pedro-ceramica-442660-d645e0eb8040c3f58cf079c6.webp",
+                "active": true
+            },
+            {
+                "imageSide": "right",
+                "id": "etapa-1",
+                "title": "Preparação: cinco etapas de cuidado.",
+                "body": "Com a massa bem úmida, nossa equipe inicia um processo de preparação e refinamento em cinco etapas. O objetivo é trabalhar o barro até alcançar a consistência adequada à modelagem, preservando as características que contribuem para a durabilidade das peças.\n\nÉ um trabalho de atenção, prática e conhecimento do material. Antes de ganhar forma no torno, cada filtro já carrega a dedicação de quem prepara sua matéria-prima.",
+                "image": "/imagens/sao-pedro-ceramica-691250-b0c74fe6c890cb396e3ff35b.webp",
+                "active": true
+            },
+            {
+                "imageSide": "left",
+                "id": "etapa-2",
+                "title": "Modelagem: a experiência ganha forma.",
+                "body": "Nossos filtros são modelados à mão por oleiros. No encontro entre o barro e o torno, a experiência desses profissionais define os contornos, as bordas mais espessas e o acabamento que fazem parte da identidade São Pedro.\n\nAnos de prática e de conhecimento compartilhado permitem produzir em escala sem abrir mão da tradição artesanal. Cada peça nasce de um gesto preciso e do trabalho de pessoas que conhecem seu ofício.",
+                "image": "/imagens/sao-pedro-ceramica-717818-739c8897cfcc258e07a7ba84.webp",
+                "active": true
+            },
+            {
+                "imageSide": "right",
+                "id": "etapa-3",
+                "title": "Secagem: respeitar o tempo do barro.",
+                "body": "Depois da modelagem, as peças seguem para a secagem natural, sem acelerar ou forçar esse processo. O clima quente e seco de Jaboticabal favorece uma etapa em que o tempo também participa do resultado.\n\nCabe à equipe acompanhar esse percurso e reconhecer o momento de seguir adiante. É um cuidado discreto, mas essencial: respeitar o comportamento do barro é valorizar o trabalho realizado até aqui.",
+                "image": "/imagens/sao-pedro-ceramica-128989-72610c53e43bc57261cb55a7.webp",
+                "active": true
+            },
+            {
+                "imageSide": "left",
+                "id": "etapa-4",
+                "title": "Refinamento: o cuidado nos detalhes.",
+                "body": "Com as peças secas, nossa equipe revisa o acabamento e trabalha os detalhes que fazem diferença no contato com o produto. Pequenos polimentos ajudam a tornar o manuseio mais agradável e a preparar cada peça para a próxima etapa.\n\nAqui, o olhar atento e a sensibilidade das mãos se encontram. É o trabalho de quem percebe no detalhe uma oportunidade de cuidar melhor de quem vai usar o filtro.",
+                "image": "/imagens/sao-pedro-ceramica-757341-b8e2c1b57579de0f2d642e75.webp",
+                "active": true
+            },
+            {
+                "imageSide": "right",
+                "id": "etapa-5",
+                "title": "Queima: a transformação no forno.",
+                "body": "Após o refinamento, as peças são levadas ao forno. A queima é o momento em que o trabalho construído nas etapas anteriores passa pela transformação que caracteriza a cerâmica.\n\nA equipe responsável pelo forno acompanha essa fase com o conhecimento e a atenção que o processo exige. Seu trabalho dá continuidade ao cuidado de oleiros e profissionais do acabamento, preparando as peças para receber a pintura.",
+                "image": "/imagens/sao-pedro-ceramica-624588-07bd2d6b2f8453e100053cc1.webp",
+                "active": true
+            },
+            {
+                "imageSide": "left",
+                "id": "etapa-6",
+                "title": "Pintura: a assinatura de muitas mãos.",
+                "body": "A pintura também é feita manualmente, com o auxílio do torno. Nossa equipe conduz cada acabamento com atenção aos movimentos, aos contornos e aos detalhes que tornam a peça reconhecível.\n\nQuem valoriza o trabalho artesanal encontra aqui mais do que uma aparência: encontra o resultado de muitas mãos envolvidas. A dedicação de quem pinta se soma à de quem preparou, modelou, secou e refinou o barro.",
+                "image": "/imagens/sao-pedro-ceramica-245477-567d880177d26f58f39ca4ac.webp",
+                "active": true
+            },
+            {
+                "imageSide": "right",
+                "id": "etapa-7",
+                "title": "Conferência: atenção antes de embalar.",
+                "body": "Antes da embalagem, cada produto passa por uma nova conferência. Nossa equipe observa a apresentação e o acabamento da peça, dando continuidade ao cuidado que acompanha sua produção.\n\nEsse olhar final valoriza o trabalho de todos os setores e prepara o produto para seguir viagem. São profissionais que ajudam a transformar a atenção de muitas etapas em confiança para lojistas e famílias.",
+                "image": "/imagens/sao-pedro-ceramica-411846-57e97c0d6ea23b387a16e662.webp",
+                "active": true
+            },
+            {
+                "imageSide": "left",
+                "id": "f3780ea3366e34ff3d7f581f",
+                "title": "Embalagem: proteção para seguir viagem.",
+                "body": "Cada produto recebe uma proteção individual em plástico, aplicada na seladora e empacotadora, antes de ser colocado em sua caixa. As caixas resistentes fazem parte do cuidado com o transporte, tanto em trajetos nacionais quanto internacionais.\n\nA equipe de embalagem cuida de um momento importante: proteger o resultado de todo o trabalho anterior. Em cada volume preparado, segue também a dedicação de quem produziu a peça.",
+                "image": "/imagens/sao-pedro-ceramica-821855-34ddea85410eb61a953abed7.webp",
+                "active": true
+            },
+            {
+                "imageSide": "right",
+                "id": "b60ce65c4133085d96a94090",
+                "title": "Transporte: de Jaboticabal para o mundo.",
+                "body": "Dos diferentes estados do Brasil aos destinos no exterior, os filtros São Pedro levam a identidade da nossa terra para novas lojas, casas e famílias. A logística conecta a produção artesanal de Jaboticabal a quem escolhe levar essa tradição adiante.\n\nPor trás de cada envio, há o trabalho das equipes que organizam e acompanham essa jornada. A peça chega ao seu destino carregando mais do que cerâmica: carrega a história, a experiência e o compromisso de muitas pessoas.",
+                "image": "/imagens/sao-pedro-ceramica-907533-d7bb570dd0b2b194216b6899.webp",
+                "active": true
+            }
+        ],
+        "closingBody": "Há mais de 40 anos, a São Pedro Cerâmica reúne o trabalho artesanal e a identidade do barro em Jaboticabal, no interior de São Paulo. Filtros, talhas, moringas, vasos e peças para diferentes usos fazem parte dessa história.\n\nPara quem revende, conhecer a origem do produto ajuda a apresentar sua proposta com clareza. Nosso portfólio reúne famílias com diferentes formatos e tamanhos, permitindo compor uma seleção de acordo com o público e o espaço de cada loja.\n\nAtendemos empresas com CNPJ. Do pequeno comerciante às grandes redes, a conversa com o comercial é o caminho para conhecer os modelos, consultar as configurações e planejar o mix para seu negócio.",
+        "closingImage": "/brand/institucional/sao-pedro-ceramica-fabrica-jaboticabal-58cf0410d539.webp",
+        "closingTitle": "São Pedro Cerâmica",
+        "closingImageAlt": "Fachada da fábrica São Pedro Cerâmica, com chaminé de tijolos e galpão azul em Jaboticabal, São Paulo",
+        "title": "Da argila à sua casa.",
+        "intro": "Dez etapas, muitas mãos e um mesmo compromisso com a qualidade. Conheça o trabalho das equipes que transformam a argila da nossa região em peças presentes na vida das famílias."
+    },
+    "catalog": {
+        "pdf": "/api/index.php?route=/media/991828c066e916976797fb25",
+        "cover": "/brand/catalogos-center-art.webp",
+        "edition": "Catálogo de Produtos São Pedro",
+        "buttonLabel": "Receber catálogo por e-mail",
+        "description": "Filtros, talhas, moringas, vasos, linha pet, suportes e velas: conheça as famílias, medidas e configurações apresentadas no catálogo São Pedro.",
+        "editionDate": "",
+        "title": "Nosso catálogo,\nno seu e-mail."
+    },
+    "quality": {
+        "blocks": [
+            {
+                "callout": "Consulte a certificação aplicável a cada modelo de filtro.",
+                "id": "0",
+                "title": "INMETRO",
+                "body": "A identificação de conformidade deve ser observada por modelo e versão do filtro. Para comparar as opções no balcão, confira a identificação do aparelho e as informações técnicas que o acompanham.\n\nNossa equipe comercial pode orientar a consulta da documentação correspondente ao produto que sua loja pretende revender.",
+                "image": "",
+                "active": true
+            },
+            {
+                "callout": "Licenciamento ambiental.",
+                "id": "1",
+                "title": "CETESB",
+                "body": "O licenciamento ambiental se refere à atividade de fabricação. Conhecer a origem dos produtos e a documentação do fornecedor ajuda a construir uma relação comercial mais transparente.\n\nPara sua loja, esse cuidado começa pela escolha de um fabricante identificado e pelo acesso às informações da operação. Converse com a equipe para consultar a documentação aplicável.",
+                "image": "",
+                "active": true
+            },
+            {
+                "callout": "Reposição florestal.",
+                "id": "2",
+                "title": "IBAMA",
+                "body": "A reposição florestal faz parte dos temas de responsabilidade ambiental relacionados à matéria-prima florestal utilizada em atividades produtivas. Sua documentação tem finalidade própria, diferente da identificação técnica de cada filtro.\n\nA equipe comercial pode encaminhar a consulta das informações de reposição florestal da empresa.",
+                "image": "",
+                "active": true
+            },
+            {
+                "callout": "Registro de propriedade industrial.",
+                "id": "3",
+                "title": "INPI",
+                "body": "A identificação da marca e a propriedade industrial ajudam a reconhecer a origem de um produto. Ao compor o mix da loja, observe o nome do fabricante, a identificação da peça e a documentação correspondente.\n\nPara esclarecer registros e identificar os produtos São Pedro, conte com a nossa equipe comercial.",
+                "image": "",
+                "active": true
+            },
+            {
+                "callout": "Componentes plásticos livres de bisfenol A.",
+                "id": "4",
+                "title": "BPA Free",
+                "body": "BPA Free identifica os componentes plásticos informados como livres de bisfenol A. Na escolha do produto, confira quais materiais compõem o conjunto e as orientações de uso de cada versão.\n\nPara reposição, a identificação correta do modelo ajuda a consultar a peça compatível e suas características.",
+                "image": "",
+                "active": true
+            }
+        ],
+        "title": "Qualidade e responsabilidade.",
+        "intro": "Conheça os cuidados e a documentação aplicáveis às nossas linhas."
+    },
+    "shop": {
+        "body": "A São Pedro Cerâmica tem capacidade para atender do pequeno comerciante às grandes redes, com uma seleção de produtos e um planejamento de ponto de venda que acompanham a realidade de cada negócio.\n\nPara mercados menores, começamos por entender quem compra na loja e quais são as necessidades do público local. A partir dessa conversa, podemos montar uma grade de produtos mais enxuta, com modelos e tamanhos que façam sentido para os clientes e para o espaço disponível.\n\nPodemos planejar juntos ações no ponto de venda para apresentar os produtos, aproximar a marca do consumidor e estimular as vendas. Cada proposta considera o perfil da loja e as oportunidades da região.\n\nPara grandes redes, oferecemos uma ampla variedade de SKUs, modelos e tamanhos, com opções para compor diferentes categorias e formatos de loja. Nossa equipe está à disposição para conversar sobre o mix e as necessidades de cada operação.\n\nQueremos planejar com você um PDV que valorize os produtos e convide o cliente a conhecer a São Pedro. Uma parceria pensada para acelerar as vendas, fortalecer o seu negócio e gerar bons resultados para todos.",
+        "mobile": "/brand/display-pdv.webp",
+        "desktop": "/brand/display-pdv.webp",
+        "heroText": "São Pedro Cerâmica: uma escolha com história, variedade e identidade para o mix do seu negócio. Atendimento comercial exclusivo para empresas com CNPJ.",
+        "title": "Da loja de bairro\nàs grandes redes."
+    },
+    "blog": {
+        "posts": [
+            {
+                "id": "04d1df27d6bc658586cf1660",
+                "title": "Filtros, moringas e talhas: conheça o papel de cada peça",
+                "slug": "filtros-moringas-e-talhas",
+                "summary": "Um guia para apresentar essas famílias ao cliente e compor um mix que conversa com diferentes rotinas.",
+                "body": "O barro pode estar presente em diferentes momentos da casa. No portfólio São Pedro, filtros, moringas e talhas compartilham a identidade da cerâmica, mas têm apresentações e usos próprios.\n\nO filtro de cerâmica tem dois reservatórios e utiliza a vela no caminho da água. A Linha Tradicional reúne dez configurações; a Linha Acrílica combina reservatório superior transparente e base de barro. Ao comparar os modelos tradicionais, vale explicar a diferença entre a capacidade de um compartimento e a capacidade total do conjunto.\n\nA moringa acompanha o momento de servir água e ocupa mesas, aparadores e bancadas. A versão apresentada no catálogo tem corpo cerâmico, base e tampa plásticas, em tamanhos de 1 e 2 litros.\n\nTalhas e mini talhas acrescentam outro desenho à composição. O catálogo apresenta a Mini Talha Paulista de 2 litros e a Talha Paulista de 8 litros, com possibilidades de uso e exposição em diferentes espaços.\n\nPara o lojista, apresentar essas diferenças é uma forma de ajudar o cliente a reconhecer a peça que procura. Um mix pode reunir funções cotidianas, tamanhos variados e a presença decorativa da cerâmica.\n\nExplore as categorias do site e converse com o comercial para organizar as linhas e os modelos do seu pedido.",
+                "image": "/brand/catalogo/moringa-tradicional.webp",
+                "status": "published",
+                "publishAt": "",
+                "featured": true,
+                "relatedIds": [
+                    "e342855ec6ac519d18711c00"
+                ]
+            },
+            {
+                "id": "e342855ec6ac519d18711c00",
+                "title": "Da varanda à vitrine: a cerâmica na decoração",
+                "slug": "ceramica-na-decoracao",
+                "summary": "Vasos de parede, peças de mesa e formatos de destaque ajudam a criar composições com a textura do barro.",
+                "body": "Uma composição pode começar pelo lugar que a peça vai ocupar. Na parede, na mesa, no jardim ou em uma entrada, cada formato de vaso cria uma relação diferente com o espaço.\n\nOs vasos para orquídeas aparecem no catálogo nas versões Tradicional, Tipo Cuia, de Parede e de Parede Liso. A família de parede também inclui o modelo Riscado, ampliando as opções de superfície e desenho.\n\nPara organizar uma exposição por tamanho, o Vaso Tradicional oferece cinco numerações. Gominho, Índio e Cachepô acrescentam outros contornos e acabamentos, que podem ser apresentados em conjuntos.\n\nNas composições de maior destaque, entram os vasos Canudo, os Pilões e o Cálice Marajoara. Para mesas e aparadores, o catálogo também reúne o Vaso de Mesa e a Bacia de Barro, com propostas de arranjos e elementos decorativos.\n\nNa vitrine da loja, variar altura, abertura e textura ajuda a mostrar a amplitude da categoria. A mesma família pode ser apresentada em diferentes numerações, sem perder sua identidade.\n\nConheça as medidas de cada produto e selecione com o comercial as famílias que fazem sentido para seu público e para a sua exposição.",
+                "image": "/brand/catalogo/vaso-orquidea-tradicional.webp",
+                "status": "published",
+                "publishAt": "",
+                "featured": false,
+                "relatedIds": [
+                    "04d1df27d6bc658586cf1660"
+                ]
+            },
+            {
+                "id": "82ac805c452b406fbefb6a94a80b532d",
+                "title": "Filtro de barro: uma tradição brasileira que a ciência ajuda a explicar",
+                "slug": "filtro-de-barro-tradicao-brasileira-e-qualidade-da-agua",
+                "summary": "A filtragem por gravidade e a vela cerâmica ajudam a explicar por que o filtro de barro continua presente nas casas brasileiras.",
+                "body": "Saúde & Bem-Estar\n\nPresente nas casas brasileiras há gerações, o filtro de barro representa um encontro singular entre tradição e conhecimento científico. Embora sua aparência remeta às antigas cozinhas do interior, seu princípio de funcionamento permanece atual e relevante para quem busca mais qualidade no consumo diário de água.\n\nA filtragem ocorre naturalmente pela ação da gravidade. A água atravessa uma vela cerâmica microporosa, capaz de reter partículas e, dependendo das características do elemento filtrante, determinados microrganismos. Esse processo acontece sem a necessidade de energia elétrica, utilizando um princípio físico relativamente simples.\n\nA eficiência do sistema está diretamente relacionada à qualidade da vela, à procedência da água e aos cuidados com a manutenção. A escolha de componentes certificados e a higienização adequada são fundamentais para preservar o desempenho da filtragem.\n\nEm uma sociedade cada vez mais interessada em soluções sustentáveis, o filtro de barro demonstra que inovação nem sempre significa incorporar novas tecnologias. Muitas vezes, significa reconhecer o valor de soluções tradicionais que continuam fazendo sentido no presente.\n\nFonte de referência\nEscola Politécnica da USP — A eficiência do filtro de barro brasileiro\nhttps://www.poli.usp.br/noticias/polinamidia/folha-de-s-paulo-porque-o-filtro-de-barro-brasileiro-e-tao-bom/?utm_source=chatgpt.com",
+                "image": "",
+                "status": "draft",
+                "publishAt": "",
+                "featured": false,
+                "relatedIds": []
+            },
+            {
+                "id": "414bd24b506b4c12a0cc2937e6ee50fc",
+                "title": "O coração do filtro de barro: por que a qualidade da vela faz tanta diferença?",
+                "slug": "importancia-da-qualidade-da-vela-do-filtro-de-barro",
+                "summary": "Entenda como a escolha e a manutenção da vela filtrante influenciam o desempenho do filtro de barro.",
+                "body": "Tecnologia & Qualidade\n\nAo escolher um filtro de barro, muitas pessoas observam sua capacidade, acabamento e design. Entretanto, um dos componentes mais importantes para o desempenho do produto está justamente em seu interior: a vela filtrante. É ela que estabelece a principal barreira entre a água recebida e a água disponibilizada para consumo.\n\nFabricadas com materiais porosos, as velas cerâmicas permitem a passagem da água enquanto retêm determinadas impurezas. Alguns modelos também incorporam carvão ativado, que pode contribuir para a redução do cloro, de odores e de sabores indesejáveis. Cada configuração possui características e níveis de desempenho específicos.\n\nPor isso, é importante observar a procedência do elemento filtrante, suas certificações e as informações técnicas fornecidas pelo fabricante. A aparência externa de uma vela não é suficiente para determinar sua eficiência.\n\nA manutenção também merece atenção especial. Respeitar as orientações de limpeza e os intervalos recomendados para substituição ajuda a preservar o funcionamento do sistema. Investir em uma vela de qualidade é valorizar um componente essencial do cuidado diário com a água.\n\nFonte de referência\nUOL VivaBem — Funcionamento e cuidados com o filtro de barro, outubro de 2026\nhttps://www.uol.com.br/vivabem/noticias/redacao/2026/10/06/filtro-de-barro-como-funciona-e-cuidados-para-manter-a-agua-segura.amp.htm?utm_source=chatgpt.com",
+                "image": "/api/index.php?route=/media/c804d1913e70d8aebea0475d",
+                "status": "published",
+                "publishAt": "2026-11-25T08:00:00-03:00",
+                "featured": false,
+                "relatedIds": [
+                    "04d1df27d6bc658586cf1660",
+                    "6f72341cbf9245b89ef07a00cc2a7287",
+                    "e342855ec6ac519d18711c00"
+                ]
+            },
+            {
+                "id": "6f72341cbf9245b89ef07a00cc2a7287",
+                "title": "Água potável ainda é um privilégio para milhões de brasileiros",
+                "slug": "acesso-a-agua-potavel-desafios-do-saneamento-no-brasil",
+                "summary": "O acesso desigual à água tratada mostra a importância do saneamento e de soluções adequadas à realidade de cada comunidade.",
+                "body": "Responsabilidade Social\n\nEmbora o Brasil possua uma das maiores reservas de água doce do planeta, a distribuição desse recurso permanece profundamente desigual. Segundo informações divulgadas pela Fundação Nacional de Saúde em março de 2026, apenas 86,3% dos domicílios brasileiros estavam conectados à rede geral de abastecimento de água em 2024.\n\nA situação merece atenção especial nas comunidades rurais, nas populações ribeirinhas da Amazônia e nos municípios do Semiárido nordestino. Nessas localidades, a distância dos grandes centros urbanos e as limitações de infraestrutura dificultam o acesso regular à água tratada.\n\nSoluções domésticas de filtragem, associadas a métodos adequados de tratamento e armazenamento, podem contribuir para a melhoria das condições sanitárias dessas comunidades. O filtro de barro apresenta características relevantes nesse contexto, como funcionamento por gravidade, independência de energia elétrica e simplicidade operacional.\n\nEntretanto, democratizar o acesso à água potável exige muito mais do que disponibilizar equipamentos. Investimentos em saneamento, educação ambiental e acompanhamento da qualidade da água são indispensáveis para transformar essa realidade. Ter água segura dentro de casa não deveria ser um privilégio, mas um direito universal.\n\nFonte de referência\nFunasa — Milhões ainda vivem sem água tratada no Brasil, março de 2026\nhttps://www.gov.br/funasa/pt-br/assuntos/noticias/2026/marco/milhoes-ainda-vivem-sem-agua-tratada-no-brasil-apesar-da-abundancia-hidrica?utm_source=chatgpt.com",
+                "image": "",
+                "status": "draft",
+                "publishAt": "",
+                "featured": false,
+                "relatedIds": []
+            },
+            {
+                "id": "2614fbf4f2944582b7c48d2b928ab894",
+                "title": "A inteligência natural do barro: água fresca sem consumir energia",
+                "slug": "filtro-de-barro-agua-fresca-sem-energia-eletrica",
+                "summary": "A porosidade da cerâmica favorece a evaporação e ajuda a refrescar a água sem depender de eletricidade.",
+                "body": "Sustentabilidade & Meio Ambiente\n\nEm tempos de temperaturas cada vez mais elevadas e crescente preocupação com o consumo energético, uma antiga solução doméstica brasileira merece ser redescoberta. O filtro de barro utiliza propriedades naturais da cerâmica para contribuir com o resfriamento da água, sem depender de eletricidade ou sistemas mecânicos de refrigeração.\n\nO segredo está na porosidade da argila. Pequenas quantidades de umidade atravessam as paredes cerâmicas e evaporam em contato com o ambiente. Durante esse processo, ocorre uma transferência de calor que ajuda a reduzir a temperatura da água armazenada. A intensidade desse resfriamento varia conforme as condições climáticas e as características do material.\n\nEsse mesmo princípio físico tem inspirado iniciativas contemporâneas de conforto térmico e arquitetura sustentável. Em diferentes partes do mundo, estruturas cerâmicas são estudadas como alternativas complementares para amenizar os efeitos do calor.\n\nO filtro de barro nos convida a repensar nossa relação com os recursos naturais. Sua simplicidade revela uma inteligência construtiva que atravessa gerações e permanece alinhada aos conceitos contemporâneos de sustentabilidade, consumo consciente e eficiência energética.\n\nFonte de referência\nFolha de S.Paulo — A tecnologia do filtro de barro no combate ao calor extremo, junho de 2024\nhttps://www1.folha.uol.com.br/ambiente/2024/06/como-a-tecnologia-do-filtro-de-barro-esta-ajudando-a-combater-o-calor-extremo.shtml?utm_source=chatgpt.com",
+                "image": "",
+                "status": "draft",
+                "publishAt": "",
+                "featured": false,
+                "relatedIds": []
+            },
+            {
+                "id": "7c69234f736742bbb9041add72d60781",
+                "title": "Filtros de barro ajudam a transformar a realidade de comunidades rurais brasileiras",
+                "slug": "filtros-de-barro-transformacao-social-comunidades-rurais",
+                "summary": "Iniciativas da Funasa combinam filtragem, desinfecção e orientação para ampliar o acesso à água segura em comunidades rurais.",
+                "body": "Impacto Social\n\nUma iniciativa desenvolvida pela Fundação Nacional de Saúde demonstra como soluções tradicionais podem contribuir para importantes transformações sociais. Em setembro de 2026, a instituição divulgou experiências realizadas em comunidades rurais e tradicionais do Amapá e do Tocantins que associam filtros de barro, sistemas de desinfecção e educação ambiental.\n\nNo município de Tartarugalzinho, no Amapá, o Projeto Filtro Rural busca ampliar a segurança da água consumida por famílias residentes em localidades de difícil acesso. No Tocantins, iniciativas semelhantes contemplam comunidades quilombolas, respeitando suas particularidades culturais e condições de infraestrutura.\n\nA proposta vai além da disponibilização de equipamentos. As comunidades recebem orientações sobre conservação dos reservatórios, manutenção dos filtros e cuidados com a água destinada ao consumo humano. O trabalho também envolve o acompanhamento de indicadores de qualidade para avaliar os resultados das intervenções.\n\nExperiências como essas evidenciam o potencial social de tecnologias acessíveis quando integradas a políticas públicas de saúde e saneamento. Mais do que um objeto presente nas cozinhas brasileiras, o filtro de barro pode fazer parte de estratégias que promovem dignidade, autonomia e melhores condições de vida.\n\nFontes de referência\nFunasa — Projeto Filtro Rural no Amapá, abril de 2026\nhttps://www.gov.br/funasa/pt-br/assuntos/noticias/2026/abril/capacitacao-amplia-acesso-a-agua-segura-em-comunidades-rurais-do-amapa?utm_source=chatgpt.com\n\nFunasa — Experiências no Tocantins e Amapá, setembro de 2026\nhttps://www.gov.br/funasa/pt-br/assuntos/noticias/2026/setembro/dialogo-com-comunidades-orienta-cuidados-com-a-agua-para-consumo-humano?utm_source=chatgpt.com",
+                "image": "",
+                "status": "draft",
+                "publishAt": "",
+                "featured": false,
+                "relatedIds": []
+            },
+            {
+                "id": "c8b0e45cd6934b019195139598c93e78",
+                "title": "Como montar um mix de cerâmica para sua loja",
+                "slug": "como-montar-mix-ceramica-para-loja",
+                "summary": "Um roteiro para escolher famílias, comparar tamanhos e apresentar a cerâmica de acordo com o perfil dos seus clientes.",
+                "body": "Um bom mix começa pelo público da loja. Antes de definir os modelos, observe o espaço disponível, as dúvidas mais frequentes no balcão e os tipos de peça que já fazem parte da procura dos seus clientes. A seleção pode combinar uso cotidiano e decoração, mantendo uma apresentação fácil de compreender.\n\nOrganize a escolha por famílias. Filtros, talhas e moringas trazem propostas diferentes para a rotina com a água. Vasos de parede, peças de mesa e formatos de maior presença ampliam as possibilidades de composição. Linha pet, suportes para galão, velas e acessórios completam o portfólio apresentado pela São Pedro.\n\nDentro de cada família, compare os tamanhos e as configurações. Nos filtros, observe também a quantidade de velas e a descrição da capacidade. Essas informações ajudam a explicar as versões ao consumidor e a fazer uma consulta comercial mais precisa.\n\nNa exposição, reúna peças de usos próximos e mantenha a identificação dos modelos visível. Variar alturas e formatos pode valorizar o conjunto, enquanto a organização por família facilita a escolha. Comece por uma seleção coerente com a loja e acompanhe o interesse dos clientes para orientar as próximas consultas.\n\nPara conversar com a equipe São Pedro, informe o nome da empresa, cidade, perfil da loja e famílias de interesse. O atendimento é exclusivo para empresas com CNPJ. Consulte o catálogo e peça orientação sobre modelos, configurações e condições para o seu pedido.",
+                "image": "/brand/catalogos-center-art.webp",
+                "status": "published",
+                "publishAt": "",
+                "featured": false,
+                "relatedIds": [
+                    "04d1df27d6bc658586cf1660"
+                ]
+            },
+            {
+                "id": "0a0622dcfed141ac86a29a74ee7bb3dd",
+                "title": "Cerâmica no ponto de venda: uma exposição que ajuda a escolher",
+                "slug": "ceramica-no-ponto-de-venda-exposicao",
+                "summary": "Famílias bem organizadas, identificação clara e variação de alturas tornam a apresentação dos produtos mais fácil de entender.",
+                "body": "Uma exposição bem pensada permite que o cliente reconheça as diferenças entre os produtos antes mesmo de iniciar a conversa no balcão. Na cerâmica, forma, tamanho e função oferecem bons caminhos para organizar essa apresentação.\n\nReúna as peças por família e mantenha espaço para observar o desenho de cada uma. Filtros podem ser apresentados com identificação de linha, modelo e capacidade. Nos vasos, a comparação entre formatos de parede, de mesa e de maior porte ajuda a mostrar possibilidades para diferentes ambientes.\n\nUse alturas variadas sem esconder os produtos menores. Uma moringa, uma talha ou um vaso de mesa pode participar de uma composição com peças maiores, desde que cada modelo permaneça identificado e acessível para a apresentação da equipe. A organização deve acompanhar as condições do espaço e a segurança da exposição.\n\nAs imagens de expositores apresentadas no site são referências visuais de composição. Para avaliar possibilidades de apresentação da marca no seu ponto de venda, converse com o comercial e informe as características do local.\n\nMais do que reunir muitos itens, a proposta é facilitar a escolha. Conheça as famílias do catálogo São Pedro, selecione as que conversam com seu público e mantenha as informações dos produtos próximas de quem vai apresentá-los.",
+                "image": "/brand/display-pdv.webp",
+                "status": "published",
+                "publishAt": "",
+                "featured": false,
+                "relatedIds": [
+                    "04d1df27d6bc658586cf1660"
+                ]
+            },
+            {
+                "id": "b222b0fbd8ba43eba5991bbbdba4213e",
+                "title": "Peças de reposição: o que informar ao comercial",
+                "slug": "pecas-reposicao-o-que-informar-ao-comercial",
+                "summary": "Identificar o modelo e enviar boas referências facilita a consulta de velas, torneiras e outros componentes para a sua loja.",
+                "body": "O atendimento de reposição começa pela identificação do produto. Duas peças com aparência próxima podem ter características diferentes, por isso reunir as informações do conjunto ajuda a fazer uma consulta mais objetiva.\n\nInforme o nome da linha, o modelo e a numeração do filtro ou da peça. Se houver identificação na embalagem, no manual ou no próprio produto, mantenha essa referência disponível. Fotografias do conjunto e do componente também podem ajudar a equipe a compreender a solicitação.\n\nPara consultar velas e acessórios, descreva o produto no qual serão utilizados e o componente procurado. A confirmação de compatibilidade deve acompanhar as informações do fabricante e da versão correspondente. A escolha envolve o conjunto, e não apenas a aparência da peça isolada.\n\nSe sua loja está organizando uma seleção de reposição, apresente ao comercial os modelos que atende com mais frequência. A equipe poderá orientar a consulta das opções e das informações técnicas disponíveis. Siga as orientações próprias de instalação, uso e manutenção de cada produto.\n\nA São Pedro mantém um canal comercial exclusivo para empresas com CNPJ. Ao preencher o formulário, informe a empresa, sua cidade e as referências do produto para iniciar o atendimento.",
+                "image": "/brand/catalogo/funcionamento-filtro.webp",
+                "status": "published",
+                "publishAt": "",
+                "featured": false,
+                "relatedIds": [
+                    "04d1df27d6bc658586cf1660"
+                ]
+            }
+        ],
+        "title": "Blog",
+        "intro": "Histórias, novidades e inspiração da São Pedro Cerâmica."
+    },
+    "architecture": {
+        "items": [
+            {
+                "id": "2709afa4634c472593ca07e780e5ccbc",
+                "title": "O natural é o novo sofisticado",
+                "description": "A verdadeira sofisticação está na capacidade de criar ambientes que despertam sensações. A madeira com seus veios aparentes, a cerâmica com sua textura singular e a luz natural que percorre as superfícies estabelecem uma conexão genuína com o espaço. Nesse contexto, o filtro de barro deixa de ser apenas um elemento funcional e assume seu lugar na composição arquitetônica. Uma peça que traduz autenticidade, equilíbrio e identidade, demonstrando que o luxo contemporâneo também se manifesta na simplicidade dos materiais naturais.",
+                "image": "/api/index.php?route=/media/50cb6868eb58aae11b2d6751",
+                "active": true
+            },
+            {
+                "id": "47eb98496e8d36a4394ed779",
+                "title": "Terracota, flores e luz natural",
+                "description": "A cor do barro aproxima vasos, flores e folhagens em uma composição acolhedora. Render ilustrativo para inspirar vitrines, jardins e áreas de convivência.",
+                "image": "/imagens/sao-pedro-ceramica-443528-82f176fca21fefb97c6fd5c9.webp",
+                "active": true
+            }
+        ],
+        "title": "A arte de habitar naturalmente",
+        "intro": "Cerâmica artesanal, texturas naturais e formas orgânicas para ambientes acolhedores, com personalidade e brasilidade."
+    },
+    "settings": {
+        "siteName": "São Pedro Cerâmica",
+        "logo": "/brand/emblema-colorido.webp",
+        "phone": "(16) 3202-5251",
+        "whatsapp": "(16) 99124-2260",
+        "email": "contato@saopedroceramica.com.br",
+        "factoryAddress": "Rua Dr. Abel Sader, 155 – Parque Jaqueline · Jaboticabal, SP",
+        "instagram": "",
+        "facebook": "",
+        "youtube": "",
+        "notificationEmail": "contato@saopedroceramica.com.br",
+        "formTitle": "Fale com a São Pedro",
+        "formIntro": "Nosso atendimento comercial é exclusivo para empresas com CNPJ."
+    }
+}

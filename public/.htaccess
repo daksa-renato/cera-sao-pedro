@@ -1,0 +1,13 @@
+DirectoryIndex index.php index.html
+Options -Indexes
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^imagens/(sao-pedro-ceramica-[0-9]{6}-[a-f0-9]{24}\.webp)$ api/index.php?route=/images/$1 [L,QSA]
+RewriteRule ^robots\.txt$ api/index.php?route=/seo/robots [L,QSA]
+RewriteRule ^llms\.txt$ api/index.php?route=/seo/llms [L,QSA]
+RewriteRule ^sitemap\.xml$ api/index.php?route=/seo/sitemap [L,QSA]
+RewriteRule ^api/(?!index\.php$) - [F,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]
+</IfModule>

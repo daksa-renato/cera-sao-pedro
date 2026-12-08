@@ -1,0 +1,810 @@
+{
+  "products": {
+    "title": "Cerâmica para a rotina.\nPresença para os ambientes.",
+    "intro": "Conheça as linhas São Pedro, compare as famílias e descubra possibilidades para o mix da sua loja.",
+    "categories": [
+      {
+        "id": "filtros",
+        "name": "Filtros",
+        "slug": "filtros",
+        "parentId": "",
+        "description": "Três linhas, uma tradição: o filtro de cerâmica como parte da casa e do dia a dia.",
+        "body": "A São Pedro reúne o desenho clássico do filtro de barro e a combinação de acrílico com cerâmica em um portfólio de diferentes tamanhos e configurações. A Linha Premium Elegance completa a apresentação das famílias, com lançamento em preparação.\n\nExplore cada linha para conhecer a composição, as capacidades e a quantidade de velas dos modelos. Para a sua loja, essa variedade permite apresentar opções para espaços e rotinas diferentes, com orientação do nosso comercial.",
+        "images": [
+          "/brand/catalogo/filtros-tradicionais.webp"
+        ],
+        "active": true
+      },
+      {
+        "id": "talhas-e-moringas",
+        "name": "Talhas e Moringas",
+        "slug": "talhas-e-moringas",
+        "parentId": "",
+        "description": "Peças que unem o uso cotidiano da água à presença acolhedora da cerâmica artesanal.",
+        "body": "Mini talhas, talhas paulistas e moringas fazem parte de um repertório que atravessa gerações. São formatos que ocupam mesas, aparadores, varandas, cozinhas e espaços gourmet, acrescentando a textura e os tons naturais do barro.\n\nO catálogo apresenta a Mini Talha Paulista de 2 litros, a Talha Paulista de 8 litros e a Moringa Tradicional nas versões de 1 e 2 litros. Uma seleção para compor o mix de utilidades e decoração da sua loja.",
+        "images": [
+          "/brand/catalogo/moringa-tradicional.webp"
+        ],
+        "active": true
+      },
+      {
+        "id": "vasos-e-decoracao",
+        "name": "Vasos e Decoração",
+        "slug": "vasos-e-decoracao",
+        "parentId": "",
+        "description": "Da orquídea ao arranjo de mesa, a cerâmica encontra diferentes formas de fazer parte do ambiente.",
+        "body": "A linha reúne vasos para orquídeas, opções de parede, formatos tradicionais e peças decorativas de maior presença. Furos, contornos, superfícies lisas e detalhes riscados dão características próprias a cada família.\n\nPara jardinagem e composições verticais, explore os modelos de orquídea e de parede. Para mesas, aparadores e entradas, conheça os vasos Canudo, de Mesa, os Pilões e o Cálice Marajoara. Os tamanhos ficam reunidos em cada produto, facilitando a comparação e a conversa com o comercial.",
+        "images": [
+          "/brand/catalogo/vaso-orquidea-tradicional.webp"
+        ],
+        "active": true
+      },
+      {
+        "id": "pet",
+        "name": "Linha Pet",
+        "slug": "pet",
+        "parentId": "",
+        "description": "Comedouros e bebedouros de barro para compor o cuidado diário com cães e gatos.",
+        "body": "A cerâmica também está presente nos espaços dos animais. O catálogo apresenta uma família de recipientes de barro que pode ser utilizada com água ou alimento, em cinco numerações.\n\nO acabamento artesanal e a variedade de tamanhos permitem compor a exposição em pet shops, lojas de utilidades e espaços voltados aos animais. Consulte as medidas e capacidades aproximadas para selecionar os modelos do seu pedido.",
+        "images": [
+          "/brand/catalogo/comedouro-bebedouro-pet.webp"
+        ],
+        "active": true
+      },
+      {
+        "id": "suportes",
+        "name": "Suporte para Galão",
+        "slug": "suportes",
+        "parentId": "",
+        "description": "Organização para a água, com opções que combinam com a casa e com o ambiente de trabalho.",
+        "body": "O suporte recebe o galão e deixa a água acessível na bancada. A linha inclui o modelo em cerâmica e a opção de suporte plástico com cuba de cerâmica, apresentados no catálogo para galões de 10 e 20 litros.\n\nAlém da função prática, o desenho e os materiais ajudam a compor cozinhas, áreas gourmet, escritórios e recepções. Compare as duas construções para escolher a que faz sentido para o mix da sua loja.",
+        "images": [
+          "/brand/catalogo/suporte-galao-ceramica.webp"
+        ],
+        "active": true
+      },
+      {
+        "id": "velas-e-acessorios",
+        "name": "Velas e Acessórios",
+        "slug": "velas-e-acessorios",
+        "parentId": "",
+        "description": "A escolha do elemento filtrante faz parte do cuidado com o filtro.",
+        "body": "O catálogo apresenta quatro tipos de vela: Tradicional, Carvão Ativado, Tripla Ação e Tripla Ação com Magnésio. Cada versão possui uma composição própria, que deve ser considerada junto ao modelo do filtro e às orientações do fabricante.\n\nReunimos essas opções para facilitar a apresentação ao lojista e o atendimento de reposição. Para acessórios, encaixes e compatibilidade com o filtro em uso, consulte o comercial com a identificação do produto.",
+        "images": [
+          "/brand/catalogo/vela-tradicional.webp"
+        ],
+        "active": true
+      },
+      {
+        "id": "reposicao",
+        "name": "Peças de Reposição",
+        "slug": "reposicao",
+        "parentId": "",
+        "description": "O primeiro passo para repor um componente é identificar corretamente o produto.",
+        "body": "Informe a linha, a numeração e a peça que precisa ser consultada. Se possível, envie ao comercial uma foto do conjunto e do componente: essas referências ajudam a verificar o encaixe e a disponibilidade.\n\nAs opções de reposição são confirmadas de acordo com cada modelo. Nossa equipe orienta a consulta para que sua loja possa atender o cliente com a informação correta e preservar o uso da peça.",
+        "images": [
+          "/brand/catalogo/funcionamento-filtro.webp"
+        ],
+        "active": true
+      },
+      {
+        "id": "tradicional",
+        "name": "Linha Tradicional",
+        "slug": "tradicional",
+        "parentId": "filtros",
+        "description": "O filtro de barro com o desenho que atravessa gerações, do nº 00 ao nº 6.",
+        "body": "Corpo cerâmico, dois reservatórios e filtração por gravidade formam a construção da Linha Tradicional São Pedro. As diferentes numerações permitem escolher entre conjuntos compactos e modelos de maior capacidade.\n\nPara comparar corretamente, observe a capacidade de cada reservatório e a capacidade total do conjunto. Por exemplo, o nº 00 possui dois reservatórios de 2 litros, totalizando 4 litros. O catálogo reúne dez configurações, com uma a quatro velas, conforme o modelo.",
+        "images": [
+          "/brand/catalogo/filtros-tradicionais.webp"
+        ],
+        "active": true
+      },
+      {
+        "id": "acrilico",
+        "name": "Linha Acrílica",
+        "slug": "acrilico",
+        "parentId": "filtros",
+        "description": "A transparência do reservatório superior encontra a base de cerâmica.",
+        "body": "A Linha Acrílica combina cabeça de acrílico e base de barro. A construção deixa o reservatório superior e as velas aparentes, dando outra leitura visual ao filtro de cerâmica.\n\nO catálogo apresenta cinco configurações, com capacidades indicadas de 4, 5 e 8 litros e uma, duas ou três velas. Os componentes acrílicos são apresentados como BPA Free. Conheça as versões e converse com a equipe sobre a composição do seu pedido.",
+        "images": [
+          "/brand/catalogo/filtros-acrilicos.webp"
+        ],
+        "active": true
+      },
+      {
+        "id": "premium-elegance",
+        "name": "Linha Premium Elegance",
+        "slug": "premium-elegance",
+        "parentId": "filtros",
+        "description": "Novidade. Aguarde, em breve uma linha premium.",
+        "body": "Uma nova interpretação do filtro de cerâmica está a caminho. A Linha Premium Elegance será apresentada em breve.\n\nConverse com o comercial para acompanhar as novidades e a futura disponibilidade da linha.",
+        "images": [],
+        "active": true
+      }
+    ],
+    "products": [
+      {
+        "id": "6bda3f58d7a5b29ef8a8151a",
+        "slug": "filtro-tradicional-sao-pedro",
+        "name": "Filtro de Cerâmica Tradicional",
+        "categoryId": "tradicional",
+        "description": "O desenho clássico do filtro de barro, em dez configurações de tamanho e quantidade de velas.",
+        "body": "O filtro Tradicional São Pedro utiliza a gravidade para conduzir a água do reservatório superior ao inferior através da vela. Seu corpo de cerâmica e o acabamento em tons de barro mantêm a identidade da linha.\n\nOs tamanhos ficam reunidos nesta família para facilitar a escolha do mix. Na apresentação ao cliente, diferencie o volume de um reservatório da soma dos dois: o nº 2, por exemplo, possui 6 litros em cada compartimento e 12 litros de capacidade total.",
+        "images": [
+          "/brand/catalogo/filtro-tradicional.webp",
+          "/brand/catalogo/filtros-tradicionais.webp"
+        ],
+        "capacity": "Capacidade total = reservatório superior + reservatório inferior.\nNº 00: 4 L (2 + 2 L)\nNº 0: 6 L (3 + 3 L)\nNº 0X: 8 L (4 + 4 L)\nNº 1: 10 L (5 + 5 L)\nNº 2 e 2X: 12 L (6 + 6 L)\nNº 3: 16 L (8 + 8 L)\nNº 4 e 5: 20 L (10 + 10 L)\nNº 6: 25 L (12,5 + 12,5 L)",
+        "dimensions": "Altura × comprimento × largura, em cm:\nNº 00: 40 × 17 × 17\nNº 0: 43 × 19 × 19\nNº 0X: 47 × 21 × 21\nNº 1: 50 × 21 × 21\nNº 2 e 2X: 53 × 23 × 23\nNº 3: 60 × 24 × 24\nNº 4 e 5: 61 × 26 × 26\nNº 6: 65 × 28 × 28",
+        "materials": "Cerâmica artesanal",
+        "specifications": "Quantidade de velas por modelo:\nNº 00, 0, 0X, 1 e 2: 1 vela\nNº 2X, 3 e 4: 2 velas\nNº 5: 3 velas\nNº 6: 4 velas",
+        "launch": false,
+        "featured": true,
+        "active": true
+      },
+      {
+        "id": "4a2a7027d9b333427723ce28",
+        "slug": "filtro-cabeca-acrilica",
+        "name": "Filtro com Cabeça Acrílica e Base de Barro",
+        "categoryId": "acrilico",
+        "description": "Reservatório superior transparente, base cerâmica e cinco configurações apresentadas no catálogo.",
+        "body": "A combinação de acrílico e cerâmica permite visualizar o reservatório superior e as velas, preservando a base de barro na composição do filtro. Uma opção para quem procura uma apresentação diferente para a água na bancada.\n\nA linha reúne modelos com uma, duas ou três velas. Consulte as versões abaixo para organizar o pedido por capacidade e configuração.",
+        "images": [
+          "/brand/catalogo/filtro-acrilico.webp",
+          "/brand/catalogo/filtros-acrilicos.webp"
+        ],
+        "capacity": "Capacidades e configurações indicadas no catálogo:\nNº 1: 4 L · 1 vela\nNº 2: 5 L · 1 vela\nNº 3: 5 L · 2 velas\nNº 4: 8 L · 2 velas\nNº 5: 8 L · 3 velas",
+        "dimensions": "",
+        "materials": "Reservatório superior de acrílico e base de cerâmica",
+        "specifications": "Componentes acrílicos apresentados como BPA Free no catálogo.\nConfirme a configuração e a disponibilidade do modelo com o comercial.",
+        "launch": false,
+        "featured": true,
+        "active": true
+      },
+      {
+        "id": "b9b92ef55c55fab7cce92791",
+        "slug": "mini-talha-paulista",
+        "name": "Mini Talha Paulista",
+        "categoryId": "talhas-e-moringas",
+        "description": "O formato tradicional da talha em uma peça compacta de 2 litros.",
+        "body": "A Mini Talha Paulista leva o desenho clássico da cerâmica para mesas, aparadores, nichos e prateleiras. O corpo de barro, a tampa e a torneira compõem a apresentação da peça.\n\nSeu tamanho permite criar conjuntos em espaços menores e aproximar o cliente do universo das talhas. Também aparece no catálogo em propostas de composição decorativa para áreas gourmet, escritórios e recepções.",
+        "images": [
+          "/brand/catalogo/mini-talha-paulista.webp"
+        ],
+        "capacity": "2 litros",
+        "dimensions": "",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": true,
+        "active": true
+      },
+      {
+        "id": "903b913082fc61e313a577ca",
+        "slug": "talha-paulista",
+        "name": "Talha Paulista",
+        "categoryId": "talhas-e-moringas",
+        "description": "Uma peça de presença, com corpo cerâmico e capacidade de 8 litros.",
+        "body": "A Talha Paulista reúne o formato tradicional, o acabamento artesanal e os tons naturais do barro. É uma peça que pode fazer parte da composição de varandas, espaços gourmet, entradas e ambientes comerciais.\n\nNa exposição da loja, funciona como uma referência da tradição cerâmica brasileira e combina com moringas, vasos e outras peças da linha.",
+        "images": [
+          "/brand/catalogo/talha-paulista.webp"
+        ],
+        "capacity": "8 litros",
+        "dimensions": "",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "58bec0cd63416899b203552a",
+        "slug": "moringa-tradicional",
+        "name": "Moringa Tradicional",
+        "categoryId": "talhas-e-moringas",
+        "description": "Corpo de cerâmica, base e tampa plásticas, em versões de 1 e 2 litros.",
+        "body": "A Moringa Tradicional aproxima a cerâmica da rotina de servir água. O corpo de barro recebe acabamento artesanal e é acompanhado por base e tampa de plástico, conforme a apresentação do catálogo.\n\nSeu desenho combina com cozinhas, áreas gourmet, quartos, escritórios e recepções. Além do uso cotidiano, pode participar de composições decorativas em mesas e aparadores.",
+        "images": [
+          "/brand/catalogo/moringa-tradicional.webp"
+        ],
+        "capacity": "Nº 1: 1 litro\nNº 2: 2 litros",
+        "dimensions": "",
+        "materials": "Corpo cerâmico, com base e tampa de plástico",
+        "specifications": "",
+        "launch": false,
+        "featured": true,
+        "active": true
+      },
+      {
+        "id": "750e3cbbf8233840b3d98979",
+        "slug": "vaso-orquidea-tradicional",
+        "name": "Vaso de Orquídea Tradicional",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Furos, formato clássico e três tamanhos para compor a linha de orquídeas.",
+        "body": "O Vaso de Orquídea Tradicional reúne a textura do barro e as aberturas características dessa família. O formato é apresentado no catálogo para cultivo de orquídeas e composição de jardins e varandas.\n\nOs três tamanhos permitem organizar uma exposição por porte e criar conjuntos com as versões de cuia e de parede.",
+        "images": [
+          "/brand/catalogo/vaso-orquidea-tradicional.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 11 cm · boca 18 cm · fundo 16 cm\nNº 2: altura 14 cm · boca 22 cm · fundo 21 cm\nNº 3: altura 17 cm · boca 27 cm · fundo 25 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": true,
+        "active": true
+      },
+      {
+        "id": "b2f2ab01f3158fb902a27bf5",
+        "slug": "vaso-orquidea-cuia",
+        "name": "Vaso de Orquídea Tipo Cuia",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Formato baixo e arredondado, com duas opções de boca.",
+        "body": "O desenho tipo cuia cria uma composição mais aberta para orquídeas e plantas ornamentais. A cerâmica artesanal e o perfil arredondado dão à peça uma presença própria na bancada, na varanda ou no jardim.\n\nA família é apresentada em duas numerações, ambas com 12 cm de altura, diferenciadas pela abertura e pelo fundo.",
+        "images": [
+          "/brand/catalogo/vaso-orquidea-cuia.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 12 cm · boca 19 cm · fundo 10 cm\nNº 2: altura 12 cm · boca 24 cm · fundo 12 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "10188fe06937742dab1bfcf3",
+        "slug": "vaso-orquidea-parede",
+        "name": "Vaso de Orquídea de Parede",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Cerâmica para levar a composição com plantas aos planos verticais.",
+        "body": "O formato de parede permite criar conjuntos em varandas, jardins verticais e áreas gourmet. As aberturas fazem parte do desenho dessa família de vasos para orquídeas.\n\nO catálogo apresenta dois tamanhos. A escolha da instalação e da fixação deve considerar a peça, o local e o conjunto que será montado.",
+        "images": [
+          "/brand/catalogo/vaso-orquidea-parede.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 12 cm · boca 15 cm · fundo 9 cm\nNº 2: altura 15 cm · boca 16 cm · fundo 10 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "f6b0253dd229a839751d6d42",
+        "slug": "vaso-orquidea-parede-liso",
+        "name": "Vaso de Orquídea de Parede Liso",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Superfície lisa e linhas simples para compor paredes e jardins verticais.",
+        "body": "A versão lisa dá outra leitura ao vaso de parede, com acabamento que destaca a cor e o contorno da cerâmica. É apresentada para composições com orquídeas e plantas ornamentais.\n\nOs dois tamanhos permitem variar a escala da composição em varandas, corredores, muros e ambientes internos.",
+        "images": [
+          "/brand/catalogo/vaso-orquidea-parede-liso.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 16 cm · boca 16 cm · fundo 10 cm\nNº 2: altura 20 cm · boca 19 cm · fundo 11 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "62d32d6519413c8fe3c0a9e3",
+        "slug": "vaso-parede-riscado",
+        "name": "Vaso de Parede Riscado",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Textura marcada e formato para composições verticais.",
+        "body": "Os detalhes riscados diferenciam esta versão de vaso de parede. O desenho combina a cor natural da cerâmica com uma superfície que ganha presença em jardins verticais, varandas e espaços gourmet.\n\nO catálogo apresenta uma numeração, que pode ser combinada com as opções lisas e de orquídea para criar diferentes ritmos na exposição.",
+        "images": [
+          "/brand/catalogo/vaso-parede-riscado.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 14 cm · boca 18 cm · fundo 10 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "c29ab9f691625962146c3a4f",
+        "slug": "vaso-tradicional",
+        "name": "Vaso Tradicional",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Uma família de cinco tamanhos para flores, folhagens e composições decorativas.",
+        "body": "O Vaso Tradicional trabalha com um desenho simples e reconhecível. A linha reúne cinco numerações, facilitando a montagem de conjuntos por tamanho e a composição de diferentes propostas de jardinagem.\n\nÉ uma opção para jardins, varandas, áreas gourmet e ambientes comerciais que pedem a presença do barro e de suas cores naturais.",
+        "images": [
+          "/brand/catalogo/vaso-tradicional.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 12 cm · boca 13 cm · fundo 9 cm\nNº 2: altura 14 cm · boca 19 cm · fundo 15 cm\nNº 3: altura 18 cm · boca 23 cm · fundo 15 cm\nNº 4: altura 22 cm · boca 28 cm · fundo 24 cm\nNº 5: altura 25 cm · boca 33 cm · fundo 29 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "f72f380456f42269c37d8b30",
+        "slug": "vaso-indio",
+        "name": "Vaso Índio",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Um contorno marcante para plantas, flores e pontos de destaque.",
+        "body": "O Vaso Índio aparece no catálogo como uma peça de desenho artesanal e presença decorativa. A borda e o corpo criam um conjunto que combina com plantas ornamentais e composições de estilo natural.\n\nAs duas numerações permitem trabalhar diferentes escalas em jardins, varandas, salas e espaços comerciais.",
+        "images": [
+          "/brand/catalogo/vaso-indio.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 24 cm · boca 26 cm · fundo 21 cm\nNº 2: altura 28 cm · boca 30 cm · fundo 25 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "8686fffcc33744c7720f9222",
+        "slug": "vaso-gominho",
+        "name": "Vaso Gominho",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Gomos e textura em três tamanhos de cerâmica artesanal.",
+        "body": "O relevo do Vaso Gominho cria movimento na superfície da peça e destaca o acabamento artesanal. O formato pode compor tanto propostas de jardinagem quanto ambientes decorativos.\n\nAs três numerações ajudam a montar conjuntos de tamanhos diferentes na vitrine ou na exposição da loja.",
+        "images": [
+          "/brand/catalogo/vaso-gominho.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 10 cm · boca 13 cm · fundo 9 cm\nNº 2: altura 15 cm · boca 19 cm · fundo 14 cm\nNº 3: altura 20 cm · boca 26 cm · fundo 18 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "947d9d74700e90c16f2ce456",
+        "slug": "vaso-canudo",
+        "name": "Vaso Canudo",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Uma silhueta alongada para arranjos e composições de destaque.",
+        "body": "O Vaso Canudo explora a verticalidade da cerâmica. Seu formato alongado pode receber arranjos, folhagens e elementos decorativos, ou ser usado como peça de presença por si só.\n\nO catálogo propõe sua utilização em entradas, corredores, salas, recepções e espaços comerciais, em composições de diferentes estilos.",
+        "images": [
+          "/brand/catalogo/vaso-canudo.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Medida apresentada: altura 35 cm · boca 18 cm · fundo 15 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "b11cf01ae110cce00c1d6c70",
+        "slug": "vaso-cachepo",
+        "name": "Vaso Cachepô",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Três numerações com formato arredondado e acabamento artesanal.",
+        "body": "O Vaso Cachepô combina contornos arredondados e detalhes de acabamento em uma peça de composição. As três numerações permitem trabalhar com diferentes alturas e aberturas.\n\nNo catálogo, a família aparece em propostas para flores, folhagens, pequenos arranjos e espaços decorativos, de varandas a recepções.",
+        "images": [
+          "/brand/catalogo/vaso-cachepo.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 12 cm · boca 16 cm · fundo 12 cm\nNº 2: altura 18 cm · boca 22 cm · fundo 17 cm\nNº 3: altura 21 cm · boca 29 cm · fundo 23 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "e7e08edc7cc43203603444a8",
+        "slug": "pilao-marajoara",
+        "name": "Vaso Pilão Marajoara",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Grafismos e presença para composições com identidade.",
+        "body": "O Vaso Pilão Marajoara apresenta acabamento com referências à arte marajoara. Seu formato e os detalhes da superfície fazem da peça um ponto de destaque em salas, entradas, recepções e ambientes comerciais.\n\nPode participar de conjuntos com folhagens, arranjos secos e outros elementos decorativos, valorizando o desenho artesanal da cerâmica.",
+        "images": [
+          "/brand/catalogo/pilao-marajoara.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Medida apresentada: altura 39 cm · boca 32 cm · fundo 19 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": true,
+        "active": true
+      },
+      {
+        "id": "2c7e50783c956c23ab097014",
+        "slug": "calice-marajoara",
+        "name": "Cálice Marajoara",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Formato de cálice e grafismos inspirados em referências marajoaras.",
+        "body": "O Cálice Marajoara une uma silhueta de destaque aos desenhos do acabamento artesanal. É uma peça para aparadores, estantes, balcões e vitrines, com presença mesmo sem um arranjo.\n\nO catálogo também apresenta a proposta de uso com arranjos secos, galhos ornamentais e composições temáticas com outras peças de barro.",
+        "images": [
+          "/brand/catalogo/calice-marajoara.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Altura: 40 cm\nBoca: 28 cm\nPé: 22 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": true,
+        "active": true
+      },
+      {
+        "id": "63ddc529b84d524efe4e06c7",
+        "slug": "pilao-riscado",
+        "name": "Vaso Pilão Riscado",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Uma peça de destaque com acabamento riscado e três alturas.",
+        "body": "Os riscos desenhados na superfície caracterizam o Vaso Pilão Riscado. O formato cria uma presença vertical para arranjos, folhagens e composições decorativas.\n\nAs três numerações permitem variar a altura e a abertura da peça, compondo entradas, recepções, salas e espaços comerciais.",
+        "images": [
+          "/brand/catalogo/pilao-riscado.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 30 cm · boca 25 cm · fundo 18 cm\nNº 2: altura 35 cm · boca 28 cm · fundo 20 cm\nNº 3: altura 39 cm · boca 30 cm · fundo 21 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "38668eb2d0da6d2bccf04713",
+        "slug": "bacia-barro",
+        "name": "Bacia de Barro",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Formato aberto para pequenos jardins, arranjos e centros de mesa.",
+        "body": "A Bacia de Barro oferece uma superfície ampla para composições com flores, folhagens, suculentas e elementos decorativos. O formato também pode ser explorado como centro de mesa e suporte para arranjos.\n\nO catálogo reúne duas numerações com a mesma altura e diferentes aberturas, adequadas a propostas de composição em jardins, varandas e áreas gourmet.",
+        "images": [
+          "/brand/catalogo/bacia-barro.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 15 cm · boca 32 cm · fundo 27 cm\nNº 2: altura 15 cm · boca 34 cm · fundo 28 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "dead4fcd6742aa82f8cfdbf1",
+        "slug": "vaso-mesa",
+        "name": "Vaso de Mesa",
+        "categoryId": "vasos-e-decoracao",
+        "description": "Duas silhuetas para mesas, aparadores e bancadas.",
+        "body": "O Vaso de Mesa foi apresentado no catálogo para valorizar composições com flores, arranjos secos e elementos naturais. As duas numerações têm proporções diferentes, ampliando as possibilidades de combinação.\n\nA peça pode compor mesas de jantar, aparadores, recepções e espaços comerciais, mantendo a textura e a identidade da cerâmica artesanal.",
+        "images": [
+          "/brand/catalogo/vaso-mesa.webp"
+        ],
+        "capacity": "",
+        "dimensions": "Nº 1: altura 28 cm · boca 16 cm · fundo 15 cm\nNº 2: altura 33 cm · boca 9 cm · fundo 12 cm",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "2509e65e977becfe2b3dc21c",
+        "slug": "comedouro-bebedouro-barro",
+        "name": "Comedouro e Bebedouro de Barro",
+        "categoryId": "pet",
+        "description": "Uma família de cinco tamanhos para água ou alimento, com acabamento de cerâmica artesanal.",
+        "body": "O recipiente de barro pode fazer parte da rotina de alimentação e água de cães e gatos. O catálogo apresenta cinco numerações, que variam em altura, abertura e capacidade aproximada.\n\nCompare as medidas para compor o mix e orientar a escolha conforme o espaço e a necessidade de uso. A família pode ser apresentada em pet shops, lojas de utilidades e espaços voltados aos animais.",
+        "images": [
+          "/brand/catalogo/comedouro-bebedouro-pet.webp"
+        ],
+        "capacity": "Capacidades aproximadas informadas no catálogo:\nNº 0: 1,2 L\nNº 1: 2,8 L\nNº 2: 4,8 L\nNº 3: 7,4 L\nNº 4: 13,3 L",
+        "dimensions": "Altura · boca · fundo, em cm:\nNº 0: 8 · 14 · 14\nNº 1: 10 · 19 · 19\nNº 2: 11 · 24 · 23\nNº 3: 13,5 · 27 · 26\nNº 4: 17 · 33 · 30",
+        "materials": "Cerâmica artesanal",
+        "specifications": "As capacidades são aproximadas e foram calculadas no catálogo com base nas medidas da peça.",
+        "launch": false,
+        "featured": true,
+        "active": true
+      },
+      {
+        "id": "f21343873f6f81fd3a6a988e",
+        "slug": "suporte-galao-ceramica",
+        "name": "Suporte para Galão em Cerâmica",
+        "categoryId": "suportes",
+        "description": "O suporte de barro como parte da organização e da decoração da bancada.",
+        "body": "O Suporte para Galão em Cerâmica reúne a função de servir água ao acabamento artesanal da linha. Seu desenho pode compor cozinhas, áreas gourmet, escritórios e recepções.\n\nO catálogo apresenta duas numerações para galões de 10 e 20 litros. A escolha deve acompanhar o galão e a configuração do conjunto desejado.",
+        "images": [
+          "/brand/catalogo/suporte-galao-ceramica.webp"
+        ],
+        "capacity": "Nº 1: para galão de 10 litros\nNº 2: para galão de 20 litros",
+        "dimensions": "",
+        "materials": "Cerâmica artesanal",
+        "specifications": "",
+        "launch": false,
+        "featured": true,
+        "active": true
+      },
+      {
+        "id": "2bf55b0daf74b7f78af1d157",
+        "slug": "suporte-plastico-cuba-ceramica",
+        "name": "Suporte Plástico com Cuba de Cerâmica",
+        "categoryId": "suportes",
+        "description": "Uma alternativa de suporte com corpo plástico e cuba cerâmica.",
+        "body": "Este modelo combina a estrutura plástica com uma cuba de cerâmica. O conjunto foi apresentado para receber galões de 10 e 20 litros e deixar a água acessível em cozinhas, escritórios e recepções.\n\nO formato amplia as opções de apresentação da linha de suportes. Consulte o comercial para definir a composição do pedido e confirmar a disponibilidade.",
+        "images": [
+          "/brand/catalogo/suporte-plastico-cuba-ceramica.webp"
+        ],
+        "capacity": "Para galões de 10 e 20 litros",
+        "dimensions": "",
+        "materials": "Estrutura plástica e cuba de cerâmica",
+        "specifications": "",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "d100770d3e753d7313df9617",
+        "slug": "vela-tradicional",
+        "name": "Vela Tradicional",
+        "categoryId": "velas-e-acessorios",
+        "description": "Cerâmica microporosa.",
+        "body": "A versão Tradicional utiliza a parede cerâmica microporosa como elemento de filtração. É uma das quatro composições apresentadas no catálogo.\n\nPara o atendimento de reposição, identifique o modelo do filtro e consulte a compatibilidade, a instalação e as orientações de substituição com nossa equipe.",
+        "images": [
+          "/brand/catalogo/vela-tradicional.webp"
+        ],
+        "capacity": "",
+        "dimensions": "",
+        "materials": "Cerâmica microporosa",
+        "specifications": "Consulte a compatibilidade com o filtro e as orientações de uso e substituição do fabricante.",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "2612f96dc277b9c714b24c2d",
+        "slug": "vela-carvao-ativado",
+        "name": "Vela com Carvão Ativado",
+        "categoryId": "velas-e-acessorios",
+        "description": "Cerâmica e carvão ativado.",
+        "body": "A presença de carvão ativado diferencia esta versão. O catálogo a apresenta como uma opção para o tratamento de cloro, odores e sabores, conforme as características do elemento filtrante.\n\nPara o atendimento de reposição, identifique o modelo do filtro e consulte a compatibilidade, a instalação e as orientações de substituição com nossa equipe.",
+        "images": [
+          "/brand/catalogo/vela-carvao-ativado.webp"
+        ],
+        "capacity": "",
+        "dimensions": "",
+        "materials": "Cerâmica e carvão ativado",
+        "specifications": "Consulte a compatibilidade com o filtro e as orientações de uso e substituição do fabricante.",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "0a76bfa27fb98cc0ea799d00",
+        "slug": "vela-tripla-acao",
+        "name": "Vela Tripla Ação",
+        "categoryId": "velas-e-acessorios",
+        "description": "Cerâmica, carvão ativado e prata coloidal.",
+        "body": "A versão Tripla Ação reúne filtração mecânica, carvão ativado e prata coloidal na composição apresentada pelo fabricante.\n\nPara o atendimento de reposição, identifique o modelo do filtro e consulte a compatibilidade, a instalação e as orientações de substituição com nossa equipe.",
+        "images": [
+          "/brand/catalogo/vela-tripla-acao.webp"
+        ],
+        "capacity": "",
+        "dimensions": "",
+        "materials": "Cerâmica, carvão ativado e prata coloidal",
+        "specifications": "Consulte a compatibilidade com o filtro e as orientações de uso e substituição do fabricante.",
+        "launch": false,
+        "featured": false,
+        "active": true
+      },
+      {
+        "id": "b06cbdd488b49c2a6e1dcf0e",
+        "slug": "vela-magnesio",
+        "name": "Vela Tripla Ação com Magnésio",
+        "categoryId": "velas-e-acessorios",
+        "description": "Composição de tripla ação com adição de magnésio.",
+        "body": "Esta versão acrescenta magnésio à composição da Tripla Ação apresentada no catálogo. As características de cada modelo devem ser verificadas na ficha técnica correspondente.\n\nPara o atendimento de reposição, identifique o modelo do filtro e consulte a compatibilidade, a instalação e as orientações de substituição com nossa equipe.",
+        "images": [
+          "/brand/catalogo/vela-magnesio.webp"
+        ],
+        "capacity": "",
+        "dimensions": "",
+        "materials": "Composição de tripla ação com adição de magnésio",
+        "specifications": "Consulte a compatibilidade com o filtro e as orientações de uso e substituição do fabricante.",
+        "launch": false,
+        "featured": false,
+        "active": true
+      }
+    ]
+  },
+  "home": {
+    "filters": {
+      "eyebrow": "O FILTRO DE CERÂMICA, EM DIFERENTES LINHAS",
+      "title": "Nossos filtros.",
+      "description": "Conheça o desenho tradicional, a combinação com acrílico e a próxima linha premium.",
+      "linkLabel": "Conhecer as linhas",
+      "link": "/produtos/filtros",
+      "cards": [
+        {
+          "id": "tradicional",
+          "title": "Linha Tradicional",
+          "description": "Dez configurações, do nº 00 ao nº 6. A identidade do filtro de barro em diferentes tamanhos.",
+          "kicker": "01 / FILTROS",
+          "destination": "/produtos/filtros/tradicional",
+          "sketch": "/brand/filtro-sao-pedro-esboco.webp",
+          "render": "/brand/catalogo/filtro-tradicional.webp",
+          "buttonLabel": "Conhecer a linha",
+          "active": true
+        },
+        {
+          "id": "acrilico",
+          "title": "Linha Acrílica",
+          "description": "Cabeça transparente e base cerâmica, com cinco configurações apresentadas no catálogo.",
+          "kicker": "02 / FILTROS",
+          "destination": "/produtos/filtros/acrilico",
+          "sketch": "/brand/catalogo/filtro-acrilico.webp",
+          "render": "/brand/catalogo/filtro-acrilico.webp",
+          "buttonLabel": "Conhecer a linha",
+          "active": true
+        },
+        {
+          "id": "elegance",
+          "title": "Linha Premium Elegance",
+          "description": "Novidade. Aguarde, em breve uma linha premium.",
+          "kicker": "03 / EM BREVE",
+          "destination": "/produtos/filtros/premium-elegance",
+          "sketch": "",
+          "render": "",
+          "buttonLabel": "Acompanhar as novidades",
+          "active": true
+        }
+      ]
+    },
+    "others": {
+      "eyebrow": "UM FORNECEDOR. MUITAS POSSIBILIDADES.",
+      "title": "Além do filtro.",
+      "description": "Cerâmica para servir, cultivar, decorar e fazer parte do dia a dia.",
+      "cards": [
+        {
+          "id": "talhas-e-moringas",
+          "title": "Talhas e Moringas",
+          "description": "Peças que unem o uso cotidiano da água à presença acolhedora da cerâmica artesanal.",
+          "kicker": "01 / CERÂMICA SÃO PEDRO",
+          "destination": "/produtos/talhas-e-moringas",
+          "sketch": "/brand/vitrine/moringa-sketch.webp",
+          "render": "/brand/vitrine/moringa-render.webp",
+          "buttonLabel": "Explorar a categoria",
+          "active": true
+        },
+        {
+          "id": "vasos-e-decoracao",
+          "title": "Vasos e Decoração",
+          "description": "Da orquídea ao arranjo de mesa, a cerâmica encontra diferentes formas de fazer parte do ambiente.",
+          "kicker": "02 / CERÂMICA SÃO PEDRO",
+          "destination": "/produtos/vasos-e-decoracao",
+          "sketch": "/brand/vitrine/vaso-sketch.webp",
+          "render": "/brand/vitrine/vaso-render.webp",
+          "buttonLabel": "Explorar a categoria",
+          "active": true
+        },
+        {
+          "id": "pet",
+          "title": "Linha Pet",
+          "description": "Comedouros e bebedouros de barro para compor o cuidado diário com cães e gatos.",
+          "kicker": "03 / CERÂMICA SÃO PEDRO",
+          "destination": "/produtos/pet",
+          "sketch": "/brand/vitrine/pet-sketch.webp",
+          "render": "/brand/vitrine/pet-render.webp",
+          "buttonLabel": "Explorar a categoria",
+          "active": true
+        },
+        {
+          "id": "suportes",
+          "title": "Suporte para Galão",
+          "description": "Organização para a água, com opções que combinam com a casa e com o ambiente de trabalho.",
+          "kicker": "04 / CERÂMICA SÃO PEDRO",
+          "destination": "/produtos/suportes",
+          "sketch": "/brand/vitrine/suporte-sketch.webp",
+          "render": "/brand/vitrine/suporte-render.webp",
+          "buttonLabel": "Explorar a categoria",
+          "active": true
+        },
+        {
+          "id": "velas-e-acessorios",
+          "title": "Velas e Acessórios",
+          "description": "A escolha do elemento filtrante faz parte do cuidado com o filtro.",
+          "kicker": "05 / CERÂMICA SÃO PEDRO",
+          "destination": "/produtos/velas-e-acessorios",
+          "sketch": "/brand/vitrine/vela-sketch.webp",
+          "render": "/brand/vitrine/vela-render.webp",
+          "buttonLabel": "Explorar a categoria",
+          "active": true
+        },
+        {
+          "id": "reposicao",
+          "title": "Peças de Reposição",
+          "description": "O primeiro passo para repor um componente é identificar corretamente o produto.",
+          "kicker": "06 / CERÂMICA SÃO PEDRO",
+          "destination": "/produtos/reposicao",
+          "sketch": "/brand/vitrine/torneira-sketch.webp",
+          "render": "/brand/vitrine/torneira-render.webp",
+          "buttonLabel": "Explorar a categoria",
+          "active": true
+        }
+      ]
+    }
+  },
+  "health": {
+    "title": "Saúde & Bem-Estar",
+    "intro": "Entender o caminho da água e os componentes do filtro ajuda a fazer escolhas mais informadas.",
+    "blocks": [
+      {
+        "id": "caminho-da-agua",
+        "title": "A água percorre um caminho.",
+        "callout": "Do reservatório superior ao inferior, pela gravidade.",
+        "image": "/brand/catalogo/funcionamento-filtro.webp",
+        "body": "No filtro de barro, a água é colocada no reservatório superior e passa pela vela até chegar ao compartimento inferior. O processo ilustrado no catálogo ajuda a compreender a função de cada parte do conjunto.\n\nAo escolher um modelo, observe a capacidade dos reservatórios e a quantidade de velas. Esses dados mudam de acordo com a numeração do filtro.",
+        "active": true
+      },
+      {
+        "id": "composicao-das-velas",
+        "title": "Cada vela tem uma composição.",
+        "callout": "Tradicional, Carvão Ativado, Tripla Ação e Tripla Ação com Magnésio.",
+        "image": "/brand/catalogo/vela-tripla-acao.webp",
+        "body": "As quatro opções apresentadas no catálogo utilizam composições diferentes. Conhecer o elemento filtrante é parte da escolha do filtro e do atendimento de reposição.\n\nConverse com o comercial sobre a compatibilidade com seu modelo e consulte as orientações de instalação e substituição do fabricante.",
+        "active": true
+      },
+      {
+        "id": "ceramica-no-cotidiano",
+        "title": "A cerâmica também está nos pequenos hábitos.",
+        "callout": "Moringas e talhas aproximam o barro da rotina.",
+        "image": "/brand/catalogo/moringa-tradicional.webp",
+        "body": "A moringa acompanha o momento de servir água em mesas, bancadas e aparadores. Talhas e mini talhas ampliam esse repertório, com formatos e tamanhos que também participam da decoração.\n\nConheça a função de cada peça e siga as orientações próprias de uso e conservação. A escolha começa pelo produto que faz sentido para o espaço e para a rotina.",
+        "active": true
+      },
+      {
+        "id": "cuidados",
+        "title": "O cuidado continua depois da escolha.",
+        "callout": "Identifique o modelo e siga as orientações do fabricante.",
+        "image": "/brand/catalogo/filtro-tradicional.webp",
+        "body": "Guarde a identificação do filtro e da vela para facilitar futuras consultas. Antes de substituir um componente, confirme a compatibilidade e as orientações de montagem e limpeza.\n\nNossa equipe pode orientar a loja na identificação do produto e na consulta das informações técnicas aplicáveis a cada versão.",
+        "active": true
+      }
+    ]
+  },
+  "blog": {
+    "posts": [
+      {
+        "id": "04d1df27d6bc658586cf1660",
+        "title": "Filtros, moringas e talhas: conheça o papel de cada peça",
+        "slug": "filtros-moringas-e-talhas",
+        "summary": "Um guia para apresentar essas famílias ao cliente e compor um mix que conversa com diferentes rotinas.",
+        "image": "/brand/catalogo/moringa-tradicional.webp",
+        "body": "O barro pode estar presente em diferentes momentos da casa. No portfólio São Pedro, filtros, moringas e talhas compartilham a identidade da cerâmica, mas têm apresentações e usos próprios.\n\nO filtro de cerâmica tem dois reservatórios e utiliza a vela no caminho da água. A Linha Tradicional reúne dez configurações; a Linha Acrílica combina reservatório superior transparente e base de barro. Ao comparar os modelos tradicionais, vale explicar a diferença entre a capacidade de um compartimento e a capacidade total do conjunto.\n\nA moringa acompanha o momento de servir água e ocupa mesas, aparadores e bancadas. A versão apresentada no catálogo tem corpo cerâmico, base e tampa plásticas, em tamanhos de 1 e 2 litros.\n\nTalhas e mini talhas acrescentam outro desenho à composição. O catálogo apresenta a Mini Talha Paulista de 2 litros e a Talha Paulista de 8 litros, com possibilidades de uso e exposição em diferentes espaços.\n\nPara o lojista, apresentar essas diferenças é uma forma de ajudar o cliente a reconhecer a peça que procura. Um mix pode reunir funções cotidianas, tamanhos variados e a presença decorativa da cerâmica.\n\nExplore as categorias do site e converse com o comercial para organizar as linhas e os modelos do seu pedido.",
+        "status": "published",
+        "publishAt": "",
+        "featured": true,
+        "relatedIds": [
+          "e342855ec6ac519d18711c00"
+        ]
+      },
+      {
+        "id": "e342855ec6ac519d18711c00",
+        "title": "Da varanda à vitrine: a cerâmica na decoração",
+        "slug": "ceramica-na-decoracao",
+        "summary": "Vasos de parede, peças de mesa e formatos de destaque ajudam a criar composições com a textura do barro.",
+        "image": "/brand/catalogo/vaso-orquidea-tradicional.webp",
+        "body": "Uma composição pode começar pelo lugar que a peça vai ocupar. Na parede, na mesa, no jardim ou em uma entrada, cada formato de vaso cria uma relação diferente com o espaço.\n\nOs vasos para orquídeas aparecem no catálogo nas versões Tradicional, Tipo Cuia, de Parede e de Parede Liso. A família de parede também inclui o modelo Riscado, ampliando as opções de superfície e desenho.\n\nPara organizar uma exposição por tamanho, o Vaso Tradicional oferece cinco numerações. Gominho, Índio e Cachepô acrescentam outros contornos e acabamentos, que podem ser apresentados em conjuntos.\n\nNas composições de maior destaque, entram os vasos Canudo, os Pilões e o Cálice Marajoara. Para mesas e aparadores, o catálogo também reúne o Vaso de Mesa e a Bacia de Barro, com propostas de arranjos e elementos decorativos.\n\nNa vitrine da loja, variar altura, abertura e textura ajuda a mostrar a amplitude da categoria. A mesma família pode ser apresentada em diferentes numerações, sem perder sua identidade.\n\nConheça as medidas de cada produto e selecione com o comercial as famílias que fazem sentido para seu público e para a sua exposição.",
+        "status": "published",
+        "publishAt": "",
+        "featured": false,
+        "relatedIds": [
+          "04d1df27d6bc658586cf1660"
+        ]
+      }
+    ]
+  },
+  "shop": {
+    "body": "Um mix de cerâmica pode reunir o cuidado com a água, a presença das plantas e os detalhes da decoração. A São Pedro apresenta filtros, talhas, moringas, vasos, peças da linha pet e suportes para galão, além das opções de velas e da consulta de reposição.\n\nPara montar a seleção da sua loja, comece pelas famílias que conversam com seu público. Compare os tamanhos dentro de cada produto e combine usos, alturas e acabamentos na exposição.\n\nDesde 1985, a marca desenvolve em Jaboticabal um portfólio voltado também a lojistas, representantes e distribuidores. Converse com o comercial para conhecer as configurações e organizar o próximo pedido."
+  },
+  "catalog": {
+    "description": "Filtros, talhas, moringas, vasos, linha pet, suportes e velas: conheça as famílias, medidas e configurações apresentadas no catálogo São Pedro.",
+    "edition": "Catálogo de Produtos São Pedro"
+  }
+}

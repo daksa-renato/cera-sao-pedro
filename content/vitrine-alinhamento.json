@@ -1,0 +1,229 @@
+[
+  {
+    "id": "talhas-e-moringas",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "objectBox": [
+      247,
+      60,
+      530,
+      900
+    ],
+    "sources": {
+      "render": "Jarra de barro com tampa e pires-6.png",
+      "sketch": "Ilustração técnica de filtros e peças cerâmicas-2.png",
+      "sketchArea": [
+        70,
+        0,
+        450,
+        560
+      ]
+    },
+    "sketch": "/brand/vitrine/moringa-sketch.webp",
+    "render": "/brand/vitrine/moringa-render.webp"
+  },
+  {
+    "id": "vasos-e-decoracao",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "objectBox": [
+      92,
+      122,
+      840,
+      838
+    ],
+    "sources": {
+      "render": "Vaso de terracota com furos de drenagem-5.png",
+      "sketch": "Ilustração técnica de filtros e peças cerâmicas-2.png",
+      "sketchArea": [
+        520,
+        40,
+        980,
+        455
+      ]
+    },
+    "sketch": "/brand/vitrine/vaso-sketch.webp",
+    "render": "/brand/vitrine/vaso-render.webp"
+  },
+  {
+    "id": "pet",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "objectBox": [
+      92,
+      225,
+      840,
+      735
+    ],
+    "sources": {
+      "render": "Vaso de terracota texturizado em fundo transparente-4.png",
+      "sketch": "Ilustração técnica de filtros e peças cerâmicas-2.png",
+      "sketchArea": [
+        60,
+        580,
+        505,
+        980
+      ]
+    },
+    "sketch": "/brand/vitrine/pet-sketch.webp",
+    "render": "/brand/vitrine/pet-render.webp"
+  },
+  {
+    "id": "suportes",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "objectBox": [
+      223,
+      60,
+      577,
+      900
+    ],
+    "sources": {
+      "render": "Filtro de barro terracota brasileiro-3.png",
+      "sketch": "Esboço técnico de filtro de barro cerâmico-5.png",
+      "sketchArea": null
+    },
+    "sketch": "/brand/vitrine/suporte-sketch.webp",
+    "render": "/brand/vitrine/suporte-render.webp"
+  },
+  {
+    "id": "velas-e-acessorios",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "objectBox": [
+      297,
+      60,
+      430,
+      900
+    ],
+    "sources": {
+      "render": "Cartucho Filtrante de Cerâmica Porosa-1.png",
+      "sketch": "Ilustração técnica de cartucho filtrante detalhado-1.png",
+      "sketchArea": null
+    },
+    "sketch": "/brand/vitrine/vela-sketch.webp",
+    "render": "/brand/vitrine/vela-render.webp"
+  },
+  {
+    "id": "reposicao",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "objectBox": [
+      92,
+      133,
+      840,
+      827
+    ],
+    "sources": {
+      "render": "Torneira de barro terracota Stéfani-2.png",
+      "sketch": "Ilustração técnica de filtros e peças cerâmicas-2.png",
+      "sketchArea": [
+        90,
+        990,
+        550,
+        1510
+      ]
+    },
+    "sketch": "/brand/vitrine/torneira-sketch.webp",
+    "render": "/brand/vitrine/torneira-render.webp"
+  },
+  {
+    "id": "tradicional",
+    "canvas": [
+      1290,
+      1568
+    ],
+    "layers": {
+      "/imagens/sao-pedro-ceramica-828590-229f9559236f1cbfb01cd830.webp": [
+        338,
+        97,
+        606,
+        1380
+      ],
+      "/imagens/sao-pedro-ceramica-941656-754eabd0d556b746375fed27.webp": [
+        260,
+        31,
+        756,
+        1521
+      ]
+    },
+    "sketch": "/imagens/sao-pedro-ceramica-828590-229f9559236f1cbfb01cd830.webp",
+    "render": "/imagens/sao-pedro-ceramica-941656-754eabd0d556b746375fed27.webp",
+    "objectBox": [
+      338,
+      97,
+      606,
+      1380
+    ]
+  },
+  {
+    "id": "acrilico",
+    "canvas": [
+      1290,
+      1568
+    ],
+    "layers": {
+      "/imagens/sao-pedro-ceramica-497914-9236cc22ca881539fd96a70a.webp": [
+        293,
+        109,
+        705,
+        1348
+      ],
+      "/imagens/sao-pedro-ceramica-280999-5bab4582bd47615c9fdf12fa.webp": [
+        289,
+        135,
+        711,
+        1333
+      ]
+    },
+    "sketch": "/imagens/sao-pedro-ceramica-497914-9236cc22ca881539fd96a70a.webp",
+    "render": "/imagens/sao-pedro-ceramica-280999-5bab4582bd47615c9fdf12fa.webp",
+    "objectBox": [
+      293,
+      109,
+      705,
+      1348
+    ]
+  },
+  {
+    "id": "elegance",
+    "canvas": [
+      600,
+      900
+    ],
+    "layers": {
+      "/imagens/sao-pedro-ceramica-filtro-elegance-20l-dc741f1a158700d1f2e229a6.webp": [
+        111,
+        30,
+        377,
+        840
+      ],
+      "/api/index.php?route=/media/217ca5214920818214ebb69e": [
+        102.539,
+        19.336,
+        390.234,
+        853.125
+      ]
+    },
+    "sketch": "/api/index.php?route=/media/217ca5214920818214ebb69e",
+    "render": "/imagens/sao-pedro-ceramica-filtro-elegance-20l-dc741f1a158700d1f2e229a6.webp",
+    "objectBox": [
+      111,
+      30,
+      377,
+      840
+    ]
+  }
+]

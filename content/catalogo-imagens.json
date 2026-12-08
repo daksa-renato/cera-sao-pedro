@@ -1,0 +1,436 @@
+[
+  {
+    "name": "capa",
+    "page": 1,
+    "rect": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "width": 1400,
+    "height": 919,
+    "bytes": 207244,
+    "url": "/brand/catalogo/capa.webp"
+  },
+  {
+    "name": "filtros-tradicionais",
+    "page": 3,
+    "rect": [
+      0.025,
+      0.205,
+      0.98,
+      0.755
+    ],
+    "width": 1400,
+    "height": 529,
+    "bytes": 118724,
+    "url": "/brand/catalogo/filtros-tradicionais.webp"
+  },
+  {
+    "name": "filtro-tradicional",
+    "page": 5,
+    "rect": [
+      0.7,
+      0.14,
+      0.99,
+      0.89
+    ],
+    "width": 449,
+    "height": 762,
+    "bytes": 52354,
+    "url": "/brand/catalogo/filtro-tradicional.webp"
+  },
+  {
+    "name": "filtros-acrilicos",
+    "page": 11,
+    "rect": [
+      0.135,
+      0.325,
+      0.875,
+      0.87
+    ],
+    "width": 1145,
+    "height": 554,
+    "bytes": 98148,
+    "url": "/brand/catalogo/filtros-acrilicos.webp"
+  },
+  {
+    "name": "filtro-acrilico",
+    "page": 12,
+    "rect": [
+      0.69,
+      0.14,
+      0.995,
+      0.89
+    ],
+    "width": 472,
+    "height": 762,
+    "bytes": 64170,
+    "url": "/brand/catalogo/filtro-acrilico.webp"
+  },
+  {
+    "name": "funcionamento-filtro",
+    "page": 8,
+    "rect": [
+      0.54,
+      0.22,
+      0.79,
+      0.95
+    ],
+    "width": 387,
+    "height": 741,
+    "bytes": 57610,
+    "url": "/brand/catalogo/funcionamento-filtro.webp"
+  },
+  {
+    "name": "vela-tradicional",
+    "page": 13,
+    "rect": [
+      0.024,
+      0.515,
+      0.118,
+      0.958
+    ],
+    "width": 146,
+    "height": 450,
+    "bytes": 15694,
+    "url": "/brand/catalogo/vela-tradicional.webp"
+  },
+  {
+    "name": "vela-carvao-ativado",
+    "page": 13,
+    "rect": [
+      0.266,
+      0.515,
+      0.358,
+      0.958
+    ],
+    "width": 142,
+    "height": 450,
+    "bytes": 12636,
+    "url": "/brand/catalogo/vela-carvao-ativado.webp"
+  },
+  {
+    "name": "vela-tripla-acao",
+    "page": 13,
+    "rect": [
+      0.498,
+      0.515,
+      0.591,
+      0.958
+    ],
+    "width": 144,
+    "height": 450,
+    "bytes": 18616,
+    "url": "/brand/catalogo/vela-tripla-acao.webp"
+  },
+  {
+    "name": "vela-magnesio",
+    "page": 13,
+    "rect": [
+      0.73,
+      0.515,
+      0.824,
+      0.958
+    ],
+    "width": 146,
+    "height": 450,
+    "bytes": 18476,
+    "url": "/brand/catalogo/vela-magnesio.webp"
+  },
+  {
+    "name": "suporte-galao-ceramica",
+    "page": 14,
+    "rect": [
+      0.575,
+      0.19,
+      0.992,
+      0.79
+    ],
+    "width": 646,
+    "height": 610,
+    "bytes": 60824,
+    "url": "/brand/catalogo/suporte-galao-ceramica.webp"
+  },
+  {
+    "name": "suporte-plastico-cuba-ceramica",
+    "page": 15,
+    "rect": [
+      0.62,
+      0.195,
+      0.97,
+      0.88
+    ],
+    "width": 542,
+    "height": 696,
+    "bytes": 33604,
+    "url": "/brand/catalogo/suporte-plastico-cuba-ceramica.webp"
+  },
+  {
+    "name": "mini-talha-paulista",
+    "page": 16,
+    "rect": [
+      0.62,
+      0.19,
+      0.975,
+      0.94
+    ],
+    "width": 549,
+    "height": 762,
+    "bytes": 78276,
+    "url": "/brand/catalogo/mini-talha-paulista.webp"
+  },
+  {
+    "name": "talha-paulista",
+    "page": 17,
+    "rect": [
+      0.6,
+      0.19,
+      0.975,
+      0.94
+    ],
+    "width": 580,
+    "height": 762,
+    "bytes": 46280,
+    "url": "/brand/catalogo/talha-paulista.webp"
+  },
+  {
+    "name": "moringa-tradicional",
+    "page": 18,
+    "rect": [
+      0.504,
+      0.205,
+      0.998,
+      0.84
+    ],
+    "width": 765,
+    "height": 645,
+    "bytes": 57484,
+    "url": "/brand/catalogo/moringa-tradicional.webp"
+  },
+  {
+    "name": "comedouro-bebedouro-pet",
+    "page": 19,
+    "rect": [
+      0.44,
+      0.435,
+      0.995,
+      0.65
+    ],
+    "width": 859,
+    "height": 218,
+    "bytes": 26466,
+    "url": "/brand/catalogo/comedouro-bebedouro-pet.webp"
+  },
+  {
+    "name": "vaso-orquidea-tradicional",
+    "page": 20,
+    "rect": [
+      0.49,
+      0.22,
+      0.995,
+      0.755
+    ],
+    "width": 781,
+    "height": 543,
+    "bytes": 59946,
+    "url": "/brand/catalogo/vaso-orquidea-tradicional.webp"
+  },
+  {
+    "name": "vaso-orquidea-cuia",
+    "page": 21,
+    "rect": [
+      0.49,
+      0.28,
+      0.995,
+      0.68
+    ],
+    "width": 781,
+    "height": 407,
+    "bytes": 45772,
+    "url": "/brand/catalogo/vaso-orquidea-cuia.webp"
+  },
+  {
+    "name": "vaso-orquidea-parede",
+    "page": 22,
+    "rect": [
+      0.49,
+      0.28,
+      0.995,
+      0.66
+    ],
+    "width": 781,
+    "height": 387,
+    "bytes": 40878,
+    "url": "/brand/catalogo/vaso-orquidea-parede.webp"
+  },
+  {
+    "name": "vaso-orquidea-parede-liso",
+    "page": 23,
+    "rect": [
+      0.49,
+      0.28,
+      0.995,
+      0.66
+    ],
+    "width": 781,
+    "height": 387,
+    "bytes": 38192,
+    "url": "/brand/catalogo/vaso-orquidea-parede-liso.webp"
+  },
+  {
+    "name": "vaso-indio",
+    "page": 24,
+    "rect": [
+      0.51,
+      0.245,
+      0.995,
+      0.72
+    ],
+    "width": 751,
+    "height": 483,
+    "bytes": 50660,
+    "url": "/brand/catalogo/vaso-indio.webp"
+  },
+  {
+    "name": "vaso-gominho",
+    "page": 25,
+    "rect": [
+      0.49,
+      0.255,
+      0.995,
+      0.59
+    ],
+    "width": 781,
+    "height": 340,
+    "bytes": 48986,
+    "url": "/brand/catalogo/vaso-gominho.webp"
+  },
+  {
+    "name": "vaso-parede-riscado",
+    "page": 26,
+    "rect": [
+      0.53,
+      0.25,
+      0.98,
+      0.72
+    ],
+    "width": 697,
+    "height": 478,
+    "bytes": 49358,
+    "url": "/brand/catalogo/vaso-parede-riscado.webp"
+  },
+  {
+    "name": "vaso-tradicional",
+    "page": 27,
+    "rect": [
+      0.49,
+      0.19,
+      0.995,
+      0.55
+    ],
+    "width": 781,
+    "height": 366,
+    "bytes": 38544,
+    "url": "/brand/catalogo/vaso-tradicional.webp"
+  },
+  {
+    "name": "vaso-canudo",
+    "page": 28,
+    "rect": [
+      0.55,
+      0.23,
+      0.755,
+      0.83
+    ],
+    "width": 318,
+    "height": 609,
+    "bytes": 13628,
+    "url": "/brand/catalogo/vaso-canudo.webp"
+  },
+  {
+    "name": "vaso-cachepo",
+    "page": 29,
+    "rect": [
+      0.59,
+      0.18,
+      0.97,
+      0.42
+    ],
+    "width": 589,
+    "height": 244,
+    "bytes": 22478,
+    "url": "/brand/catalogo/vaso-cachepo.webp"
+  },
+  {
+    "name": "pilao-marajoara",
+    "page": 30,
+    "rect": [
+      0.58,
+      0.16,
+      0.99,
+      0.77
+    ],
+    "width": 635,
+    "height": 619,
+    "bytes": 73278,
+    "url": "/brand/catalogo/pilao-marajoara.webp"
+  },
+  {
+    "name": "calice-marajoara",
+    "page": 31,
+    "rect": [
+      0.57,
+      0.16,
+      0.99,
+      0.89
+    ],
+    "width": 651,
+    "height": 741,
+    "bytes": 77898,
+    "url": "/brand/catalogo/calice-marajoara.webp"
+  },
+  {
+    "name": "pilao-riscado",
+    "page": 32,
+    "rect": [
+      0.59,
+      0.16,
+      0.99,
+      0.71
+    ],
+    "width": 620,
+    "height": 558,
+    "bytes": 62612,
+    "url": "/brand/catalogo/pilao-riscado.webp"
+  },
+  {
+    "name": "bacia-barro",
+    "page": 33,
+    "rect": [
+      0.49,
+      0.28,
+      0.995,
+      0.69
+    ],
+    "width": 781,
+    "height": 417,
+    "bytes": 27682,
+    "url": "/brand/catalogo/bacia-barro.webp"
+  },
+  {
+    "name": "vaso-mesa",
+    "page": 34,
+    "rect": [
+      0.51,
+      0.28,
+      0.995,
+      0.78
+    ],
+    "width": 751,
+    "height": 508,
+    "bytes": 50520,
+    "url": "/brand/catalogo/vaso-mesa.webp"
+  }
+]

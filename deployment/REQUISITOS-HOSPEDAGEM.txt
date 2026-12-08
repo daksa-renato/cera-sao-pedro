@@ -1,0 +1,209 @@
+SÃO PEDRO CERÂMICA — REQUISITOS DA HOSPEDAGEM
+Referência de versões: 26/11/2026
+
+1. ARQUITETURA
+
+Site público e painel: React, compilado em JavaScript e CSS.
+API, autenticação, metadados e entrega do PDF: PHP.
+Conteúdos, configurações, produtos, variações, usuários e contatos: PostgreSQL.
+E-mails transacionais: API HTTPS do Resend.
+Imagens e PDFs: arquivos persistentes em pasta privada, com referências no banco.
+
+O servidor de produção precisa executar PHP e conectar ao PostgreSQL. Os arquivos
+React são compilados antes da publicação. Node.js não precisa permanecer rodando
+na hospedagem; pode ficar somente no computador ou na automação de publicação.
+Um plano que oferece somente MySQL/MariaDB não atende ao banco atual sem adaptação.
+
+2. VERSÕES
+
+Ambiente local efetivamente usado:
+- PHP 8.2.35.
+- PostgreSQL 15.18.
+- Node.js 24.14.1.
+- React e React DOM 19.3.1.
+- Vite 6.4.5.
+
+Configuração recomendada para nova implantação, sujeita à homologação:
+- Linux de 64 bits mantido. Debian 13.x é uma opção; a atualização consultada é 13.8.
+- PHP-FPM 8.4.x com o patch de segurança mais recente.
+- PostgreSQL 17.x com o patch mais recente; a versão consultada é 17.12.
+- Apache 2.4.x atualizado, ou Nginx estável 1.30.x.
+- Versões publicadas na consulta: Apache 2.4.71 e Nginx 1.30.8.
+- Node.js 24.x LTS na etapa de compilação; usar npm ci e o package-lock.json.
+
+As versões recomendadas não substituem os testes de homologação. O projeto foi
+executado localmente nas versões da primeira lista. Não atualizar dependências
+de JavaScript automaticamente durante uma publicação.
+
+PHP 8.2 encerra o suporte oficial de segurança em 31/12/2026. PHP 8.4 recebe
+correções de segurança até 31/12/2028. PostgreSQL 17 tem suporte previsto até
+08/11/2029. Manter os patches de segurança do sistema operacional e dos serviços.
+
+3. PHP
+
+Extensões/recursos necessários:
+- PDO e pdo_pgsql, para PostgreSQL.
+- mbstring, para textos e limites de caracteres.
+- curl, para o Resend.
+- fileinfo, para conferir o tipo real dos uploads.
+- json, session, openssl, hash e recursos criptográficos padrão do PHP.
+- getimagesize(), para validar imagens.
+- OPcache recomendado para desempenho.
+
+As extensões acompanham a versão de PHP escolhida. GD com suporte a WebP é
+obrigatório (imagewebp, PNG e JPEG). EXIF é recomendado para corrigir a orientação
+das fotos. AVIF, GIF e BMP dependem dos decodificadores disponíveis no GD.
+Os uploads são convertidos para WebP, qualidade 82, lado máximo de 2400 px,
+sem ampliar imagens pequenas e preservando transparência. PDFs mantêm o formato. Composer não é necessário para as dependências atuais da API.
+
+Valores iniciais recomendados no php.ini:
+memory_limit = 256M
+upload_max_filesize = 20M
+post_max_size = 32M
+max_execution_time = 60
+max_input_time = 120
+file_uploads = On
+display_errors = Off
+log_errors = On
+
+A aplicação aceita imagens de até 12 MB e PDFs de até 20 MB. O servidor web e
+eventuais proxies também devem aceitar esses tamanhos. No Nginx, configurar um
+client_max_body_size compatível, por exemplo 32m. Definir limites coerentes no
+Apache/painel do provedor e no PHP-FPM.
+
+O PHP deve conseguir abrir conexões HTTPS de saída, com validação normal de
+certificados e autoridades certificadoras atualizadas, e acessar a pasta privada.
+Os arquivos de sessão precisam de armazenamento gravável pelo processo PHP.
+Em mais de um servidor, alinhar armazenamento/sessões ou afinidade entre nós.
+
+4. POSTGRESQL
+
+- Banco e usuário exclusivos da São Pedro Cerâmica.
+- Codificação UTF-8.
+- Recursos PostgreSQL usados: JSONB, índices, transações, chaves estrangeiras,
+  timestamps com fuso, bloqueios de registros/tabela e bloqueios consultivos.
+- Porta usual: 5432. Não publicar o banco na internet quando a conexão for local.
+- Se o banco for externo, restringir acesso ao servidor da aplicação e proteger
+  a conexão com TLS conforme o provedor.
+- O usuário de instalação precisa executar as migrações. O usuário de execução
+  precisa ler/gravar os dados e usar as sequências correspondentes.
+- Manter horários do servidor sincronizados. Datas são persistidas em UTC e
+  apresentadas no fuso da aplicação.
+- Ferramentas pg_dump/pg_restore compatíveis para backup e restauração.
+
+5. ARQUIVOS E PERMISSÕES
+
+Publicar a distribuição compilada, incluindo index.php, index.html, assets,
+brand, api e as regras do servidor. Manter uma pasta privada fora da raiz web.
+
+Exemplo de organização:
+/caminho/da-conta/public_html/       arquivos públicos da distribuição
+/caminho/da-conta/sao-pedro-private/ configuração, sessões, uploads e backups
+
+A pasta privada deve ser acessível somente ao responsável e ao processo PHP,
+com permissão de escrita para uploads e sessões. Ela não deve ser substituída
+durante atualizações do código. Não servir essa pasta como um diretório público.
+
+As imagens públicas são servidas pelo endpoint de mídia. O PDF é entregue por
+link temporário e permanece fora dos arquivos estáticos. Os downloads dependem
+do banco e da pasta privada, portanto ambos devem ser preservados.
+
+6. DOMÍNIO, HTTPS E ROTAS
+
+- Certificado HTTPS válido com renovação automática.
+- TLS 1.2 ou superior; TLS 1.3 recomendado quando disponível.
+- Redirecionamento de HTTP para HTTPS e padronização de www/sem www.
+- Domínio do SITE_URL coerente com o domínio público cadastrado em Configurações.
+- index.php como entrada das páginas públicas e administrativas, para os
+  metadados dinâmicos. Arquivos existentes de assets e brand são estáticos.
+- Rotas diretas e atualização de página devem funcionar: /produtos, /catalogo,
+  /contato, /admin e /admin/configuracoes, por exemplo.
+- /api/index.php deve ser executado pelo PHP.
+- /robots.txt, /llms.txt e /sitemap.xml são respostas dinâmicas da API.
+- /imagens/*.webp entrega a mídia otimizada pela aplicação; mantenha o fallback
+  para index.php, inclusive nessas URLs.
+- Arquivos auxiliares da API e listagem de diretórios não devem ficar acessíveis.
+- Não compartilhar cache de sessões, API ou páginas administrativas.
+- Usar cache para os assets com nome versionado. Configurações públicas e HTML
+  dinâmico precisam refletir o último salvamento.
+
+Apache: ativar mod_rewrite e permitir as regras .htaccess da distribuição.
+Nginx: configurar as regras equivalentes; arquivos .htaccess não têm efeito nele.
+Há um exemplo de Nginx junto deste documento, que exige adaptar domínio,
+caminhos, certificado e socket do PHP-FPM.
+
+7. CONFIGURAÇÃO PRIVADA DO SERVIDOR
+
+Definir CMS_STORAGE_DIR como caminho absoluto para a pasta privada.
+Guardar nesta pasta o config.php baseado em deployment/config.example.php,
+ou fornecer os mesmos valores como variáveis do ambiente PHP:
+
+CMS_DATABASE_DSN = pgsql:host=SERVIDOR;port=5432;dbname=BANCO
+CMS_DATABASE_USER = usuário exclusivo do banco
+CMS_DATABASE_PASSWORD = senha definida no servidor
+SITE_URL = https://www.saopedroceramica.com.br
+RESEND_API_KEY = chave privada do cliente
+RESEND_FROM = São Pedro Cerâmica <formularios@saopedroceramica.com.br>
+
+O domínio e o remetente acima devem ser confirmados com o responsável. Não
+incluir senhas ou chaves na distribuição, no GitHub ou no navegador. Os códigos
+de Analytics, GTM e verificação são identificadores públicos editáveis no painel.
+
+8. RESEND E DNS
+
+- Saída HTTPS para api.resend.com, porta 443.
+- Conta do cliente, domínio verificado e remetente autorizado no Resend.
+- Configurar exatamente os registros DNS pedidos pelo serviço, incluindo SPF
+  e DKIM. Recomenda-se configurar DMARC com o responsável pelo domínio.
+- Manter os registros do serviço atual de caixas postais ao configurar o envio.
+- O projeto usa a API HTTPS; o fluxo atual não depende de PHP mail() nem SMTP.
+- Dimensionar o plano de envio considerando o PDF ao visitante e as notificações
+  aos destinatários internos. Uma solicitação pode gerar mais de uma mensagem.
+- Conferir entrega real após publicar. Aceite da API não confirma a chegada à
+  caixa postal; acompanhar o resultado final no Resend.
+
+O contato e a fila são gravados antes da tentativa de e-mail. O painel permite
+reenvio das pendências e mostra o destinatário efetivo. Os destinos de mensagens
+já enfileiradas permanecem os originais, mesmo após mudar as configurações.
+
+Cron não é obrigatório para o reenvio manual atual. Será necessário se for
+implantado um trabalhador automático para processar a fila. O agendamento de
+artigos é considerado na leitura pública do banco.
+
+9. CAPACIDADE INICIAL
+
+Estimativa para uma VPS com aplicação e banco no mesmo servidor, com tráfego
+institucional moderado: 2 vCPU, 4 GB de RAM e 20 GB de SSD, com expansão possível.
+Não é um mínimo aferido por teste de carga. O consumo real depende do tráfego,
+quantidade de imagens, tamanho dos PDFs, volume de contatos e política de backup.
+
+Hospedagem compartilhada pode atender se oferecer os recursos descritos. Como
+referência de planejamento, reservar ao menos 5 GB disponíveis para os arquivos
+e crescimento, além de acompanhar o espaço do banco e dos backups.
+
+10. PUBLICAÇÃO E MANUTENÇÃO
+
+- Acesso SFTP ou implantação assistida.
+- Acesso a PHP CLI/SSH, ou suporte do provedor para executar as migrações.
+- Gerar o build fora da hospedagem quando ela não oferecer Node.js.
+- Publicar o conteúdo compilado sem apagar a pasta privada nem o banco.
+- Conferir migrações, login, Editor/Administrador, upload, catálogo, formulário,
+  reenvio, links temporários, metadados e navegação direta.
+- Manter ambiente de homologação.
+- Backup automático diário do PostgreSQL e da pasta privada de arquivos.
+- Guardar cópias fora do servidor e testar restauração.
+- Monitorar disponibilidade, erros do PHP, espaço livre e falhas de envio.
+
+Pergunta objetiva para o provedor:
+“O plano oferece PHP 8.4 com PDO PostgreSQL, banco PostgreSQL 17, pasta privada
+fora da raiz pública, uploads de 20 MB, regras de reescrita, execução de migrações
+PHP e saída HTTPS para a API do Resend?”
+
+FONTES DAS VERSÕES E DO SERVIÇO
+PHP: https://www.php.net/supported-versions.php
+PostgreSQL: https://www.postgresql.org/support/versioning/
+Node.js: https://nodejs.org/en/about/previous-releases
+Apache: https://httpd.apache.org/download.cgi
+Nginx: https://nginx.org/en/download.html
+Debian: https://www.debian.org/releases/
+Resend: https://resend.com/docs/dashboard/domains/introduction

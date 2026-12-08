@@ -1,38 +1,39 @@
-# São Pedro Cerâmica — versão provisória
+# São Pedro Cerâmica — site completo
 
-Página provisória em React + Vite, com apresentação das linhas de produtos,
-contatos comerciais e catálogo em PDF.
-
-## Executar localmente
+Site institucional e painel de conteúdo conectados a uma API PHP e PostgreSQL.
 
 ```sh
 npm ci
-npm run dev
+npm run local
 ```
 
-Acesse http://127.0.0.1:5173/. O endereço /beta também exibe esta versão no servidor local.
+Site: http://localhost:5173/ · Painel: http://localhost:5173/admin
 
-## Publicar
+Consulte **[PAINEL-LEIA-ME.md](PAINEL-LEIA-ME.md)** para os campos de cada página,
+instalação, banco, publicação e configuração do Resend.
 
-```sh
-npm run build
-```
+As nove seções globais ficam em `/admin/configuracoes`. Produtos possuem uma
+Escadinha opcional de 2 a 30 variações, editada no modal centralizado.
+O Catálogo utiliza somente o campo **Capa do catálogo**.
 
-Publique o conteúdo da pasta `dist` na raiz do domínio. A página inicial já
-é a versão provisória. Os arquivos de `public` são incluídos na compilação.
+Os requisitos detalhados da hospedagem estão em
+[deployment/REQUISITOS-HOSPEDAGEM.txt](deployment/REQUISITOS-HOSPEDAGEM.txt).
+Para navegar, `npm run local` compila a versão atual antes de iniciar o site e o painel.
+Para editar com atualização automática, use `npm run dev`.
+A prévia compilada pode ser reiniciada com `npm run local` após mudanças no código.
+Uploads de imagem são otimizados em WebP no servidor (GD com WebP obrigatório).
+Categorias, produtos e artigos são gravados pelo botão Salvar do próprio editor;
+setas e publicação também persistem imediatamente. Textos gerais da página
+continuam usando o botão Salvar alterações.
 
-## Catálogo
+Esta é a versão completa atual do site, com o conteúdo do painel incluído em
+`public/api/seed.json`, configurações editoriais em `public/api/seed-company.json`
+e mídias em `content/media/`. Uma instalação nova recebe esse conteúdo ao preparar
+o banco. Instalações existentes preservam as edições já feitas no painel.
 
-Arquivo em `public/downloads/Catalogo-Ceramica-SaoPedro.pdf`.
-A imagem e os dois botões de catálogo baixam esse mesmo PDF.
-
-## Contatos e formulário
-
-- Telefone comercial: (16) 3202-5251.
-- WhatsApp: (16) 99124-2260.
-- E-mail: contato@saopedroceramica.com.br.
-
-O formulário prepara uma mensagem no aplicativo de e-mail do visitante.
-O envio direto pelo servidor ainda depende de integração com um serviço de e-mail.
-
-A versão completa anterior foi preservada localmente fora deste repositório.
+Antes de sincronizar novas edições do painel com o Git, execute
+`php scripts/export-content.php`. O exportador inclui textos, catálogo, configurações
+visuais e arquivos usados pelo site. Usuários, senhas, contatos recebidos e chaves de
+integração permanecem fora do repositório; o destinatário inicial dos formulários
+é o e-mail comercial público. Configure o acesso ao painel e o envio de e-mails
+conforme o guia de instalação.

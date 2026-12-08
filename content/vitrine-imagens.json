@@ -1,0 +1,26 @@
+{
+  "talhas-e-moringas": {
+    "sketch": "/brand/vitrine/moringa-sketch.webp",
+    "render": "/brand/vitrine/moringa-render.webp"
+  },
+  "vasos-e-decoracao": {
+    "sketch": "/brand/vitrine/vaso-sketch.webp",
+    "render": "/brand/vitrine/vaso-render.webp"
+  },
+  "pet": {
+    "sketch": "/brand/vitrine/pet-sketch.webp",
+    "render": "/brand/vitrine/pet-render.webp"
+  },
+  "suportes": {
+    "sketch": "/brand/vitrine/suporte-sketch.webp",
+    "render": "/brand/vitrine/suporte-render.webp"
+  },
+  "velas-e-acessorios": {
+    "sketch": "/brand/vitrine/vela-sketch.webp",
+    "render": "/brand/vitrine/vela-render.webp"
+  },
+  "reposicao": {
+    "sketch": "/brand/vitrine/torneira-sketch.webp",
+    "render": "/brand/vitrine/torneira-render.webp"
+  }
+}

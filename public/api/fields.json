@@ -1,0 +1,994 @@
+{
+  "home": [
+    {
+      "key": "hero.slides",
+      "label": "Banners da Home",
+      "type": "list",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título do banner",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "subtitle",
+          "label": "Texto de apoio",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "desktop",
+          "label": "Imagem desktop",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp",
+          "required": true
+        },
+        {
+          "key": "mobile",
+          "label": "Imagem mobile",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp",
+          "required": true
+        },
+        {
+          "key": "alt",
+          "label": "Descrição da imagem (Alt)",
+          "type": "text"
+        },
+        {
+          "key": "primaryLabel",
+          "label": "Rótulo do primeiro botão",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "primaryUrl",
+          "label": "Link do primeiro botão",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "minItems": 1,
+      "maxItems": 4,
+      "hint": "De 1 a 4 banners. Use as setas para definir a sequência. O segundo botão será sempre Falar com o comercial e apontará para o formulário."
+    },
+    {
+      "key": "highlights",
+      "label": "Ícones e chamadas",
+      "type": "list",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Chamada",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "image",
+          "label": "Ícone PNG",
+          "type": "upload",
+          "accept": "image/png"
+        }
+      ],
+      "fixed": true,
+      "hint": "São seis posições. Use as setas para alterar a ordem."
+    },
+    {
+      "key": "filters.eyebrow",
+      "label": "Chamada superior",
+      "type": "text"
+    },
+    {
+      "key": "filters.title",
+      "label": "Título da seção",
+      "type": "text"
+    },
+    {
+      "key": "filters.description",
+      "label": "Texto de apoio",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "filters.linkLabel",
+      "label": "Texto do link da seção",
+      "type": "text"
+    },
+    {
+      "key": "filters.link",
+      "label": "Destino do link",
+      "type": "text"
+    },
+    {
+      "key": "filters.cards",
+      "label": "Blocos de filtros",
+      "type": "list",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "kicker",
+          "label": "Identificação acima do título",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "label": "Descrição",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "buttonLabel",
+          "label": "Texto do botão",
+          "type": "text"
+        },
+        {
+          "key": "destination",
+          "label": "Link de destino",
+          "type": "text",
+          "hint": "Ex.: /produtos/filtros/tradicional"
+        },
+        {
+          "key": "sketch",
+          "label": "Imagem sketch (rabiscos)",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp"
+        },
+        {
+          "key": "render",
+          "label": "Render 3D (ao passar o mouse)",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp"
+        },
+        {
+          "key": "active",
+          "label": "Publicado",
+          "type": "switch"
+        }
+      ]
+    },
+    {
+      "key": "others.eyebrow",
+      "label": "Chamada superior",
+      "type": "text"
+    },
+    {
+      "key": "others.title",
+      "label": "Título da seção",
+      "type": "text"
+    },
+    {
+      "key": "others.description",
+      "label": "Texto de apoio",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "others.cards",
+      "label": "Vitrine de outros produtos",
+      "type": "list",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "kicker",
+          "label": "Identificação acima do título",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "label": "Descrição",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "buttonLabel",
+          "label": "Texto do botão",
+          "type": "text"
+        },
+        {
+          "key": "destination",
+          "label": "Link de destino",
+          "type": "text",
+          "hint": "Ex.: /produtos/filtros/tradicional"
+        },
+        {
+          "key": "sketch",
+          "label": "Imagem sketch (rabiscos)",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp"
+        },
+        {
+          "key": "render",
+          "label": "Render 3D (ao passar o mouse)",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp"
+        },
+        {
+          "key": "active",
+          "label": "Publicado",
+          "type": "switch"
+        }
+      ]
+    },
+    {
+      "key": "editorial",
+      "label": "Blocos de apresentação",
+      "type": "list",
+      "fields": [
+        {
+          "key": "eyebrow",
+          "label": "Chamada superior",
+          "type": "text"
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "callout",
+          "label": "Chamada",
+          "type": "text"
+        },
+        {
+          "key": "image",
+          "label": "Imagem",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp"
+        },
+        {
+          "key": "body",
+          "label": "Texto livre",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "active",
+          "label": "Publicado",
+          "type": "switch"
+        },
+        {
+          "key": "buttonLabel",
+          "label": "Texto do botão",
+          "type": "text"
+        },
+        {
+          "key": "destination",
+          "label": "Link do botão",
+          "type": "text"
+        },
+        {
+          "key": "imageSide",
+          "label": "Posição da imagem",
+          "type": "select",
+          "options": [
+            [
+              "left",
+              "Esquerda"
+            ],
+            [
+              "right",
+              "Direita"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reach.eyebrow",
+      "label": "Chamada do bloco de alcance",
+      "type": "text"
+    },
+    {
+      "key": "reach.title",
+      "label": "Título do bloco de alcance",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "reach.items",
+      "label": "Destaques de alcance",
+      "type": "list",
+      "fields": [
+        {
+          "key": "kicker",
+          "label": "Chamada superior",
+          "type": "text"
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "description",
+          "label": "Texto",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "active",
+          "label": "Publicado",
+          "type": "switch"
+        }
+      ]
+    },
+    {
+      "key": "quality.eyebrow",
+      "label": "Chamada da qualidade",
+      "type": "text"
+    },
+    {
+      "key": "quality.title",
+      "label": "Título da qualidade",
+      "type": "text"
+    },
+    {
+      "key": "quality.image",
+      "label": "Foto da qualidade",
+      "type": "upload",
+      "accept": "image/png,image/jpeg,image/webp"
+    },
+    {
+      "key": "quality.items",
+      "label": "Destaques de qualidade",
+      "type": "list",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "description",
+          "label": "Descrição",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "contact.eyebrow",
+      "label": "Chamada superior",
+      "type": "text"
+    },
+    {
+      "key": "contact.title",
+      "label": "Título do formulário",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "contact.description",
+      "label": "Apresentação",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "contact.notice",
+      "label": "Aviso de atendimento exclusivo a empresas",
+      "type": "text"
+    },
+    {
+      "key": "contact.buttonLabel",
+      "label": "Texto do botão",
+      "type": "text"
+    }
+  ],
+  "products": [
+    {
+      "key": "title",
+      "label": "Título da página",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "intro",
+      "label": "Apresentação",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "categories",
+      "label": "Categorias e subcategorias",
+      "type": "list",
+      "fields": [
+        {
+          "key": "name",
+          "label": "Nome",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "slug",
+          "label": "Endereço (sem acentos)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "parentId",
+          "label": "Categoria superior",
+          "type": "category",
+          "allowEmpty": true
+        },
+        {
+          "key": "description",
+          "label": "Texto de apresentação",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "body",
+          "label": "Conteúdo da categoria",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "images",
+          "label": "Fotos da categoria",
+          "type": "gallery"
+        },
+        {
+          "key": "active",
+          "label": "Publicado",
+          "type": "switch"
+        }
+      ],
+      "nameKey": "name",
+      "hint": "Deixe a categoria superior vazia para criar uma categoria principal. A ordem da lista define a exibição."
+    },
+    {
+      "key": "products",
+      "label": "Produtos",
+      "type": "list",
+      "fields": [
+        {
+          "key": "name",
+          "label": "Nome do produto",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "slug",
+          "label": "Endereço (sem acentos)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "seoTitle",
+          "label": "Título para buscadores",
+          "type": "text"
+        },
+        {
+          "key": "seoDescription",
+          "label": "Descrição para buscadores",
+          "type": "textarea",
+          "rows": 3
+        },
+        {
+          "key": "categoryId",
+          "label": "Categoria ou subcategoria",
+          "type": "category",
+          "required": true
+        },
+        {
+          "key": "description",
+          "label": "Apresentação",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "body",
+          "label": "Descrição completa",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "images",
+          "label": "Fotos",
+          "type": "gallery"
+        },
+        {
+          "key": "staircase",
+          "label": "Escadinha de Produtos",
+          "type": "staircase"
+        },
+        {
+          "key": "capacity",
+          "label": "Capacidades / variações",
+          "type": "textarea",
+          "rows": 4
+        },
+        {
+          "key": "dimensions",
+          "label": "Medidas",
+          "type": "textarea",
+          "rows": 4
+        },
+        {
+          "key": "materials",
+          "label": "Materiais",
+          "type": "text"
+        },
+        {
+          "key": "specifications",
+          "label": "Outras informações técnicas",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "launch",
+          "label": "Tag de lançamento",
+          "type": "switch"
+        },
+        {
+          "key": "featured",
+          "label": "Produto em destaque",
+          "type": "switch"
+        },
+        {
+          "key": "active",
+          "label": "Publicado",
+          "type": "switch"
+        }
+      ],
+      "nameKey": "name"
+    }
+  ],
+  "health": [
+    {
+      "key": "title",
+      "label": "Título da página",
+      "type": "text"
+    },
+    {
+      "key": "intro",
+      "label": "Apresentação",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "blocks",
+      "label": "Conteúdos",
+      "type": "list",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "callout",
+          "label": "Chamada",
+          "type": "text"
+        },
+        {
+          "key": "image",
+          "label": "Imagem",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp"
+        },
+        {
+          "key": "body",
+          "label": "Texto livre",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "active",
+          "label": "Publicado",
+          "type": "switch"
+        }
+      ]
+    }
+  ],
+  "institutional": [
+    {
+      "key": "title",
+      "label": "Título da página",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "intro",
+      "label": "Apresentação",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "steps",
+      "label": "Etapas",
+      "type": "list",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título da etapa",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "image",
+          "label": "Imagem da etapa",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp"
+        },
+        {
+          "key": "body",
+          "label": "Texto da etapa",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "imageSide",
+          "label": "Posição da imagem",
+          "type": "select",
+          "options": [
+            [
+              "left",
+              "Esquerda"
+            ],
+            [
+              "right",
+              "Direita"
+            ]
+          ]
+        },
+        {
+          "key": "active",
+          "label": "Publicado",
+          "type": "switch"
+        }
+      ]
+    },
+    {
+      "key": "closingTitle",
+      "label": "Título",
+      "type": "text"
+    },
+    {
+      "key": "closingBody",
+      "label": "Texto institucional",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "closingImage",
+      "label": "Foto institucional",
+      "type": "upload",
+      "accept": "image/png,image/jpeg,image/webp"
+    },
+    {
+      "key": "closingImageAlt",
+      "label": "Descrição da foto (Alt)",
+      "type": "text"
+    }
+  ],
+  "catalog": [
+    {
+      "key": "title",
+      "label": "Título da página",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "description",
+      "label": "Apresentação",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "cover",
+      "label": "Capa do catálogo",
+      "type": "upload",
+      "accept": "image/png,image/jpeg,image/webp"
+    },
+    {
+      "key": "pdf",
+      "label": "Arquivo PDF",
+      "type": "upload",
+      "accept": "application/pdf"
+    },
+    {
+      "key": "edition",
+      "label": "Identificação da edição",
+      "type": "text"
+    },
+    {
+      "key": "editionDate",
+      "label": "Data da edição",
+      "type": "date"
+    },
+    {
+      "key": "buttonLabel",
+      "label": "Texto do botão",
+      "type": "text"
+    }
+  ],
+  "quality": [
+    {
+      "key": "title",
+      "label": "Título da página",
+      "type": "text"
+    },
+    {
+      "key": "intro",
+      "label": "Apresentação",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "blocks",
+      "label": "Conteúdos de qualidade",
+      "type": "list",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "callout",
+          "label": "Chamada",
+          "type": "text"
+        },
+        {
+          "key": "image",
+          "label": "Imagem",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp"
+        },
+        {
+          "key": "body",
+          "label": "Texto livre",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "active",
+          "label": "Publicado",
+          "type": "switch"
+        }
+      ]
+    }
+  ],
+  "shop": [
+    {
+      "key": "title",
+      "label": "Título",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "heroText",
+      "label": "Texto do fullbanner",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "desktop",
+      "label": "Imagem para computador",
+      "type": "upload",
+      "accept": "image/png,image/jpeg,image/webp"
+    },
+    {
+      "key": "mobile",
+      "label": "Imagem para celular",
+      "type": "upload",
+      "accept": "image/png,image/jpeg,image/webp"
+    },
+    {
+      "key": "body",
+      "label": "Texto da página",
+      "type": "textarea",
+      "rows": 7
+    }
+  ],
+  "blog": [
+    {
+      "key": "title",
+      "label": "Título da página",
+      "type": "text"
+    },
+    {
+      "key": "intro",
+      "label": "Apresentação",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "posts",
+      "label": "Artigos",
+      "type": "list",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "slug",
+          "label": "Endereço do artigo",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "summary",
+          "label": "Resumo",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "image",
+          "label": "Imagem principal",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp"
+        },
+        {
+          "key": "body",
+          "label": "Texto do artigo",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "status",
+          "label": "Publicação",
+          "type": "select",
+          "options": [
+            [
+              "draft",
+              "Rascunho"
+            ],
+            [
+              "published",
+              "Publicado"
+            ],
+            [
+              "scheduled",
+              "Agendado"
+            ]
+          ]
+        },
+        {
+          "key": "publishAt",
+          "label": "Data e hora do agendamento",
+          "type": "datetime-local"
+        },
+        {
+          "key": "featured",
+          "label": "Artigo em destaque",
+          "type": "switch"
+        },
+        {
+          "key": "relatedIds",
+          "label": "Artigos relacionados",
+          "type": "related"
+        }
+      ]
+    }
+  ],
+  "architecture": [
+    {
+      "key": "title",
+      "label": "Título da página",
+      "type": "text"
+    },
+    {
+      "key": "intro",
+      "label": "Apresentação",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "items",
+      "label": "Renders e ambientes",
+      "type": "list",
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "image",
+          "label": "Foto ou render",
+          "type": "upload",
+          "accept": "image/png,image/jpeg,image/webp"
+        },
+        {
+          "key": "description",
+          "label": "Descrição curta",
+          "type": "textarea",
+          "rows": 7
+        },
+        {
+          "key": "active",
+          "label": "Publicado",
+          "type": "switch"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "key": "phone",
+      "label": "Telefone comercial",
+      "type": "text"
+    },
+    {
+      "key": "whatsapp",
+      "label": "WhatsApp com DDD",
+      "type": "text"
+    },
+    {
+      "key": "email",
+      "label": "E-mail de contato",
+      "type": "email",
+      "required": true
+    },
+    {
+      "key": "factoryAddress",
+      "label": "Endereço da fábrica",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "notificationEmail",
+      "label": "E-mail que recebe os contatos comerciais",
+      "type": "email",
+      "required": true
+    },
+    {
+      "key": "formTitle",
+      "label": "Título da página de contato",
+      "type": "text"
+    },
+    {
+      "key": "formIntro",
+      "label": "Texto da página de contato",
+      "type": "textarea",
+      "rows": 7
+    },
+    {
+      "key": "instagram",
+      "label": "Instagram",
+      "type": "url"
+    },
+    {
+      "key": "facebook",
+      "label": "Facebook",
+      "type": "url"
+    },
+    {
+      "key": "youtube",
+      "label": "YouTube",
+      "type": "url"
+    },
+    {
+      "key": "siteName",
+      "label": "Nome do site",
+      "type": "text"
+    },
+    {
+      "key": "logo",
+      "label": "Logotipo",
+      "type": "upload",
+      "accept": "image/png,image/jpeg,image/webp"
+    }
+  ]
+}

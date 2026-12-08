@@ -1,0 +1,130 @@
+{
+    "brand": {
+        "brandName": "São Pedro Cerâmica",
+        "slogan": "Tradição que transforma",
+        "legalName": "Cerâmica Center Art Ltda.",
+        "cnpj": "",
+        "foundationYear": "1985",
+        "description": "Desde 1985, a São Pedro Cerâmica fabrica filtros de barro e peças de cerâmica em Jaboticabal (SP). Sua linha inclui moringas e vasos e atende lojistas, representantes e distribuidores em todo o Brasil.",
+        "colorPrimary": "#A16D50",
+        "colorDark": "#3D3027",
+        "colorAccent": "#BED1CE",
+        "copyright": "© {ano} São Pedro Cerâmica. Todos os direitos reservados.",
+        "developmentCredit": "Desenvolvido por Agência Daksa",
+        "logoColor": "/brand/emblema-colorido.webp",
+        "logoWhite": "/api/index.php?route=/media/2b1f94762f3c6ae014048bae",
+        "symbol": "/brand/emblema-colorido.webp",
+        "favicon": "/brand/emblema-colorido.webp"
+    },
+    "contact": {
+        "phone": "551632025251",
+        "commercialEmail": "contato@saopedroceramica.com.br",
+        "careersEmail": "",
+        "whatsappEnabled": true,
+        "whatsappNumber": "5516991242260",
+        "whatsappMessage": "Olá! Gostaria de falar com a equipe comercial da São Pedro Cerâmica.",
+        "subjectPrefix": "Contato comercial — São Pedro Cerâmica",
+        "successMessage": "Mensagem recebida! Nossa equipe comercial entrará em contato.",
+        "pageTitle": "Fale com a São Pedro",
+        "pageIntro": "Nosso atendimento comercial é exclusivo para empresas com CNPJ.",
+        "recipients": [
+            {
+                "id": "3f20c28309b17666ad6a070e",
+                "email": "contato@saopedroceramica.com.br"
+            }
+        ]
+    },
+    "addresses": {
+        "locations": [
+            {
+                "id": "160e2fd1dac621520b45b504",
+                "name": "Fábrica",
+                "streetAddress": "Rua Dr. Abel Sader, 155 – Parque Jaqueline",
+                "city": "Jaboticabal",
+                "state": "SP",
+                "postalCode": "",
+                "phone": "551632025251",
+                "mapsLink": "https://www.google.com/maps/dir/?api=1&destination=Rua%20Dr.%20Abel%20Sader%2C%20155%2C%20Parque%20Jaqueline%2C%20Jaboticabal%20-%20SP",
+                "mapsEmbedUrl": "",
+                "legacyAddressText": "Rua Dr. Abel Sader, 155 · Jaboticabal, SP"
+            }
+        ]
+    },
+    "social": {
+        "linkedin": "",
+        "instagram": "",
+        "youtube": "",
+        "facebook": "",
+        "x": "",
+        "tiktok": ""
+    },
+    "links": {
+        "catalogUrl": "/catalogo",
+        "privacyUrl": "",
+        "careersUrl": "",
+        "footerLinks": [
+            {
+                "id": "9a1d5067db54849af449fc1e",
+                "label": "Pedidos Vendedor",
+                "url": "https://ceramicacenterart.com.br/pedidos/"
+            },
+            {
+                "id": "a76c47347929261554838f5d",
+                "label": "CRM",
+                "url": "https://ceramicacenterart.com.br/crm"
+            },
+            {
+                "id": "d2119d8ffdc0dd73bcecad14",
+                "label": "Produção",
+                "url": "https://ceramicacenterart.com.br/producao"
+            }
+        ]
+    },
+    "certifications": {
+        "items": [
+            {
+                "id": "471d9531b5929a06dc7fc7b1",
+                "name": "INMETRO",
+                "description": "Consulte a certificação aplicável a cada modelo de filtro.",
+                "image": ""
+            },
+            {
+                "id": "f292d0d73485eb9927a12c13",
+                "name": "CETESB",
+                "description": "Licenciamento ambiental.",
+                "image": ""
+            },
+            {
+                "id": "b14e7f710bbbdf30944cffc8",
+                "name": "IBAMA",
+                "description": "Reposição florestal.",
+                "image": ""
+            },
+            {
+                "id": "14bcac5ed8aa40575d9d3d9e",
+                "name": "INPI",
+                "description": "Registro de propriedade industrial.",
+                "image": ""
+            },
+            {
+                "id": "27e75256863b7dd50c1ad80b",
+                "name": "BPA Free",
+                "description": "Componentes plásticos livres de bisfenol A.",
+                "image": ""
+            }
+        ]
+    },
+    "seo": {
+        "canonicalOrigin": "https://www.saopedroceramica.com.br",
+        "defaultTitle": "Filtros de barro e cerâmica artesanal",
+        "defaultDescription": "Desde 1985, a São Pedro Cerâmica fabrica filtros de barro, moringas e vasos em Jaboticabal (SP) para lojistas e distribuidores de todo o Brasil.",
+        "titleSuffix": "São Pedro Cerâmica",
+        "aiAllowed": true,
+        "aiSummary": "A São Pedro Cerâmica é a marca de filtros de barro da Cerâmica Center Art Ltda., fundada em 1985 e sediada em Jaboticabal, no interior de São Paulo. A linha inclui filtros de barro, moringas, vasos de cerâmica e acessórios de reposição. A empresa atende lojistas, representantes e distribuidores em diferentes regiões do Brasil. O catálogo está disponível na página /catalogo.",
+        "ga4Id": "",
+        "gtmId": "",
+        "googleVerification": "",
+        "bingVerification": "",
+        "shareImage": "/brand/display-pdv.webp"
+    }
+}

@@ -1,0 +1,16 @@
+Modo: ferramenta image_gen integrada.
+
+SAÚDE — EXTRAÇÃO DE FUNDO
+Use case: background-extraction.
+Asset type: transparent PNG ink drawing for a website displayed on beige.
+Edit target: the attached existing black pen sketch. Remove EVERY white paper pixel and every white fill, including the white negative spaces INSIDE objects and inside all hatching. Retain ONLY the black/dark gray pen strokes with alpha transparency everywhere else, like a layer of ink alone. The beige page must show through the gaps between the strokes. Do not keep an opaque white silhouette or gray wash. No checkerboard pattern baked into pixels.
+Keep the exact scene, arrangement, black pen crosshatching, all objects, anatomy, details and dimensions. Do not add or remove any objects, text or colors. Keep landscape 4:3. Actual transparent alpha PNG background.
+
+ELEGANCE — RABISCO
+Use case: style-transfer.
+Asset type: transparent PNG for the Premium Elegance product card on a ceramics manufacturer's website.
+Input image 1 is the EXACT product to depict: São Pedro Premium Elegance 20L ceramic filter. Input image 2 is ONLY a pen sketch style reference; do not copy that traditional product's shape.
+Create a meticulous black-and-gray pen draft / hand drawn crosshatching version of image 1, maintaining its front-on geometry, tall cylinder, rounded ball lid knob, three thin dark horizontal rings together at mid height, pedestal base, rose gold metal tap shape and São Pedro seal.
+CRITICAL visible text: write "Elegance" (E-l-e-g-a-n-c-e) as a clear elegant flowing cursive inscription directly beneath the São Pedro seal, precisely as on photo 1. It must be readily legible, not omitted, not replaced by another word. Render it in black ink. Keep the recognizable "FILTRO" and "SÃO PEDRO" label.
+Match the fine hatching and monochrome style of image 2, but match only image 1's exact Elegance silhouette and details. One complete single filter, centered, full lid and base visible, portrait canvas 2:3 with margins.
+Actual transparent alpha background, no paper rectangle, no scene, no ground, no added typography outside the product. Do not draw traditional thick red-style bands.
